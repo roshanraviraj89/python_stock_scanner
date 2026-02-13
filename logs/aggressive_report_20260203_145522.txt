@@ -1,0 +1,29 @@
+================================================================================
+📊 AGGRESSIVE SUPERTREND SCANNER REPORT
+Generated: 2026-02-03 14:55:22
+Total Signals: 2
+================================================================================
+
+📌 POSITIONS TO MONITOR
+--------------------------------------------------------------------------------
+
+MA: Price $554.52 | Strength: 90/100
+  📈 In uptrend (1 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $554.52
+    Support: $517.93
+    Status: Between Tier 1 & 2 (+7.1%)
+
+AAPL: Price $271.19 | Strength: 90/100
+  📈 In uptrend (1 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $271.19
+    Support: $250.37
+    Status: Strong move (+8.3%)
+
+================================================================================
+
+📊 SUMMARY: 2 BUY signals | 0 SELL signals
+================================================================================

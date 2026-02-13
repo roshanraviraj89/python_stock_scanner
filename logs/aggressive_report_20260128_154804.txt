@@ -1,0 +1,45 @@
+================================================================================
+📊 AGGRESSIVE SUPERTREND SCANNER REPORT
+Generated: 2026-01-28 15:48:04
+Total Signals: 4
+================================================================================
+
+📌 POSITIONS TO MONITOR
+--------------------------------------------------------------------------------
+
+META: Price $670.84 | Strength: 90/100
+  📈 In uptrend (3 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $670.84
+    Support: $620.33
+    Status: Strong move (+8.1%)
+
+MSFT: Price $479.17 | Strength: 75/100
+  📈 In uptrend (1 days since signal)
+  Strength: 75/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $479.17
+    Support: $447.27
+    Status: Between Tier 1 & 2 (+7.1%)
+
+QQQ: Price $633.44 | Strength: 90/100
+  📈 In uptrend (1 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $633.44
+    Support: $609.05
+    Status: Approaching Tier 1 (+4.0%)
+
+MCD: Price $315.25 | Strength: 90/100
+  📈 In uptrend (2 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $315.25
+    Support: $302.75
+    Status: Approaching Tier 1 (+4.1%)
+
+================================================================================
+
+📊 SUMMARY: 4 BUY signals | 0 SELL signals
+================================================================================

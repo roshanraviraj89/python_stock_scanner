@@ -1,0 +1,24 @@
+SUPERTREND DAILY SCANNER - TOP OPPORTUNITIES
+================================================================================
+
+UNH: SELL (Strength: 95%)
+  Price: $282.87 | ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Exit: $282.87 | Stop: $335.83
+
+MSFT: BUY (Strength: 95%)
+  Price: $477.07 | ✅ Supertrend BUY signal (trend reversed to UP) • Entry: $477.07 | Stop: $440.93 | Target: $549.34
+
+MCD: RECENT BUY - HOLD (Strength: 65%)
+  Price: $313.78 | 📈 Strong uptrend (1 days since buy signal) • 💪 Bullish strength: 90/100 • Support at: $300.37
+
+CSPX.L: RECENT BUY - HOLD (Strength: 65%)
+  Price: $746.39 | 📈 Strong uptrend (0 days since buy signal) • 💪 Bullish strength: 75/100 • Support at: $636.80
+
+ORCL: RECENT SELL - AVOID (Strength: 65%)
+  Price: $174.98 | 📉 Strong downtrend (5 days since sell signal) • Resistance at: $200.40
+
+INTC: RECENT SELL - AVOID (Strength: 65%)
+  Price: $43.62 | 📉 Strong downtrend (1 days since sell signal) • Resistance at: $54.44
+
+META: RECENT BUY - HOLD (Strength: 65%)
+  Price: $669.08 | 📈 Strong uptrend (2 days since buy signal) • 💪 Bullish strength: 90/100 • Support at: $615.81
+

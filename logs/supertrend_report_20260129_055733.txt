@@ -1,0 +1,29 @@
+================================================================================
+📊 SUPERTREND DAILY SCANNER REPORT
+Generated: 2026-01-29 05:57:33
+Total Signals: 6
+================================================================================
+
+🔥 IMMEDIATE ACTION REQUIRED (Official Supertrend Signals)
+--------------------------------------------------------------------------------
+
+DHR: SELL ⭐ Strength: 95% | Quality: 100/100
+  💰 Price: $224.54 (-4.76% today)
+  📍 Supertrend: $247.26
+  📊 Volume: 3,412,800 avg | 2.3x surge
+  🎯 Entry: $224.54 | Stop: $247.26
+     Target: $179.09 (R/R: 2.0:1)
+  📋 ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Signal Quality: 100/100 • Exit: $224.54 | Stop: $247.26
+
+📌 MONITORING (Recent Signals - Track These)
+--------------------------------------------------------------------------------
+MSFT: RECENT BUY - HOLD | Score: 85/100 | Price: $481.63 | RSI: 48.9
+UNH: RECENT SELL - AVOID | Score: 10/100 | Price: $294.02 | RSI: 33.1
+META: RECENT BUY - HOLD | Score: 100/100 | Price: $668.73 | RSI: 57.0
+MCD: RECENT BUY - HOLD | Score: 90/100 | Price: $312.80 | RSI: 64.5
+QQQ: RECENT BUY - HOLD | Score: 90/100 | Price: $633.22 | RSI: 57.8
+
+================================================================================
+
+📈 BUY Signals: 4 | 📉 SELL Signals: 2
+================================================================================

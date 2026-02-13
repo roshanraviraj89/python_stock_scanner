@@ -1,0 +1,45 @@
+================================================================================
+📊 SUPERTREND DAILY SCANNER REPORT
+Generated: 2026-01-31 09:11:19
+Total Signals: 11
+================================================================================
+
+🔥 IMMEDIATE ACTION REQUIRED (Official Supertrend Signals)
+--------------------------------------------------------------------------------
+
+TMO: SELL ⭐ Strength: 95% | Quality: 100/100
+  💰 Price: $578.61 (-2.29% today)
+  📍 Supertrend: $629.25
+  📊 Volume: 2,702,755 avg | 1.4x surge
+  🎯 Entry: $578.61 | Stop: $629.25
+     Target: $477.33 (R/R: 2.0:1)
+  📋 ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Signal Quality: 100/100 • Exit: $578.61 | Stop: $629.25
+
+⚠️  EARLY WARNING SIGNALS (Prepare to Act)
+--------------------------------------------------------------------------------
+
+VEA: EARLY SELL WARNING ⭐ Strength: 75% | Quality: 85/100
+  💰 Price: $66.20 (-1.30% today)
+  📊 RSI: 62.4 | MACD: 1.031 | Volume: 1.3x
+  📋 ⚡ Price near resistance: $65.12 (1.6% away) • 📊 RSI: 62.4 (overbought, turning down) • 📉 MACD histogram turning negative • 🔊 Volume: 1.3x average • Quality Score: 85/100
+
+VXUS: EARLY SELL WARNING ⭐ Strength: 75% | Quality: 85/100
+  💰 Price: $79.66 (-1.59% today)
+  📊 RSI: 61.7 | MACD: 1.171 | Volume: 1.2x
+  📋 ⚡ Price near resistance: $78.70 (1.2% away) • 📊 RSI: 61.7 (overbought, turning down) • 📉 MACD histogram turning negative • 🔊 Volume: 1.2x average • Quality Score: 85/100
+
+📌 MONITORING (Recent Signals - Track These)
+--------------------------------------------------------------------------------
+META: RECENT BUY - HOLD | Score: 100/100 | Price: $716.50 | RSI: 64.2
+ARKK: RECENT SELL - AVOID | Score: 10/100 | Price: $74.87 | RSI: 34.3
+MSFT: RECENT SELL - AVOID | Score: 10/100 | Price: $430.29 | RSI: 31.2
+QQQ: RECENT BUY - HOLD | Score: 70/100 | Price: $621.87 | RSI: 46.1
+DHR: RECENT SELL - AVOID | Score: 10/100 | Price: $218.89 | RSI: 29.8
+MCD: RECENT BUY - HOLD | Score: 90/100 | Price: $315.00 | RSI: 64.4
+XLV: RECENT SELL - AVOID | Score: 0/100 | Price: $154.74 | RSI: 40.7
+UNH: RECENT SELL - AVOID | Score: 10/100 | Price: $286.93 | RSI: 29.7
+
+================================================================================
+
+📈 BUY Signals: 3 | 📉 SELL Signals: 8
+================================================================================

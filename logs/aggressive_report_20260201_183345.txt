@@ -1,0 +1,70 @@
+================================================================================
+📊 AGGRESSIVE SUPERTREND SCANNER REPORT
+Generated: 2026-02-01 18:33:45
+Total Signals: 5
+================================================================================
+
+🔥 IMMEDIATE ACTION REQUIRED
+--------------------------------------------------------------------------------
+
+████████████████████████████████████████████████████████████████████████████████
+🎯 TMO: SELL ⭐ STRENGTH: 95% | QUALITY: 100/100
+████████████████████████████████████████████████████████████████████████████████
+
+💰 CURRENT PRICE: $578.61 (-2.29% today)
+📊 Volume: 2,702,755 avg | 1.4x surge | RSI: 33.0
+
+────────────────────────────────────────────────────────────────────────────────
+📝 NOTES:
+   ⚠️ SUPERTREND SELL SIGNAL - Trend reversed to DOWN
+   Exit all positions in TMO
+   Price: $578.61
+   Supertrend: $629.25
+
+
+████████████████████████████████████████████████████████████████████████████████
+🎯 GLD: SELL ⭐ STRENGTH: 95% | QUALITY: 30/100
+████████████████████████████████████████████████████████████████████████████████
+
+💰 CURRENT PRICE: $444.95 (-10.27% today)
+📊 Volume: 26,195,240 avg | 3.3x surge | RSI: 60.7
+
+────────────────────────────────────────────────────────────────────────────────
+📝 NOTES:
+   ⚠️ SUPERTREND SELL SIGNAL - Trend reversed to DOWN
+   Exit all positions in GLD
+   Price: $444.95
+   Supertrend: $510.96
+
+
+📌 POSITIONS TO MONITOR
+--------------------------------------------------------------------------------
+
+META: Price $716.50 | Strength: 100/100
+  📈 In uptrend (5 days since signal)
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $716.50
+    Support: $655.51
+    Status: Strong move (+9.3%)
+
+QQQ: Price $621.87 | Strength: 70/100
+  📈 In uptrend (3 days since signal)
+  Strength: 70/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $621.87
+    Support: $608.23
+    Status: Early stage (+2.2%)
+
+MCD: Price $315.00 | Strength: 90/100
+  📈 In uptrend (4 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $315.00
+    Support: $302.52
+    Status: Approaching Tier 1 (+4.1%)
+
+================================================================================
+
+📊 SUMMARY: 3 BUY signals | 2 SELL signals
+================================================================================

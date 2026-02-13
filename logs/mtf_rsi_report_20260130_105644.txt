@@ -1,0 +1,33 @@
+================================================================================
+ENHANCED MTF RSI SCANNER REPORT
+Generated: 2026-01-30 10:56:44
+================================================================================
+
+🟢 BUY SIGNALS (Ranked by Quality Score)
+--------------------------------------------------------------------------------
+
+BRK-B - BUY @ $476.79
+  Score: 55/100 | Daily RSI: 34.5 | Weekly RSI: 42.7
+  Volume: 1.1x | ATR: 1.2%
+
+  📊 POSITION SIZING:
+     Buy 204 shares = $97,265 position
+     Stop Loss: $471.91
+     Target: $486.55 (2:1 R/R)
+     Risk: $996
+
+  💡 REASONS:
+     • Weekly RSI neutral
+     • Near 40-week MA
+     • MACD turning bullish
+     • Low volatility
+     • Near support level
+
+  📍 SUPPORT/RESISTANCE:
+     Support: $471.91 | Resistance: $505.89
+
+
+================================================================================
+DISCLAIMER: This is an automated scanner for informational purposes only.
+Always conduct your own research before making trading decisions.
+================================================================================

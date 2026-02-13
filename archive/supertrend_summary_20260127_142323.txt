@@ -1,0 +1,27 @@
+SUPERTREND DAILY SCANNER - TOP OPPORTUNITIES
+================================================================================
+
+MCD: BUY (Strength: 95%)
+  Price: $312.95 | ✅ Supertrend BUY signal (trend reversed to UP) • Entry: $312.95 | Stop: $299.95 | Target: $338.95
+
+INTC: SELL (Strength: 95%)
+  Price: $42.49 | ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Exit: $42.49 | Stop: $54.44
+
+AAPL: EARLY BUY WARNING (Strength: 75%)
+  Price: $255.41 | ⚡ Price near support: $262.51 (2.8% away) • 📊 RSI: 32.5 (oversold) • 📈 MACD turning positive
+
+BRK-B: EARLY BUY WARNING (Strength: 75%)
+  Price: $483.47 | ⚡ Price near support: $497.76 (3.0% away) • 📊 RSI: 28.5 (oversold) • 📈 MACD turning positive
+
+META: RECENT BUY - HOLD (Strength: 65%)
+  Price: $672.36 | 📈 Strong uptrend (1 days since buy signal) • 💪 Bullish strength: 100/100 • Support at: $611.07
+
+ABT: RECENT SELL - AVOID (Strength: 65%)
+  Price: $108.77 | 📉 Strong downtrend (5 days since sell signal) • Resistance at: $118.93
+
+ORCL: RECENT SELL - AVOID (Strength: 65%)
+  Price: $182.44 | 📉 Strong downtrend (4 days since sell signal) • Resistance at: $200.40
+
+CSPX.L: RECENT BUY - HOLD (Strength: 65%)
+  Price: $746.67 | 📈 Strong uptrend (0 days since buy signal) • 💪 Bullish strength: 75/100 • Support at: $636.80
+

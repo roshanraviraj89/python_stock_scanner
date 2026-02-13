@@ -1,0 +1,115 @@
+================================================================================
+📊 AGGRESSIVE SUPERTREND SCANNER REPORT
+Generated: 2026-01-30 10:47:56
+Total Signals: 11
+================================================================================
+
+🔥 IMMEDIATE ACTION REQUIRED
+--------------------------------------------------------------------------------
+
+████████████████████████████████████████████████████████████████████████████████
+🎯 MSFT: SELL ⭐ STRENGTH: 95% | QUALITY: 100/100
+████████████████████████████████████████████████████████████████████████████████
+
+💰 CURRENT PRICE: $433.50 (-9.99% today)
+📊 Volume: 32,043,020 avg | 4.0x surge | RSI: 32.6
+
+────────────────────────────────────────────────────────────────────────────────
+📝 NOTES:
+   ⚠️ SUPERTREND SELL SIGNAL - Trend reversed to DOWN
+   Exit all positions in MSFT
+   Price: $433.50
+   Supertrend: $480.35
+
+
+████████████████████████████████████████████████████████████████████████████████
+🎯 ARKK: SELL ⭐ STRENGTH: 95% | QUALITY: 85/100
+████████████████████████████████████████████████████████████████████████████████
+
+💰 CURRENT PRICE: $77.64 (-1.65% today)
+📊 Volume: 6,465,530 avg | 1.2x surge | RSI: 40.1
+
+────────────────────────────────────────────────────────────────────────────────
+📝 NOTES:
+   ⚠️ SUPERTREND SELL SIGNAL - Trend reversed to DOWN
+   Exit all positions in ARKK
+   Price: $77.64
+   Supertrend: $83.44
+
+
+⚠️  EARLY WARNING SIGNALS - Prepare to Act
+--------------------------------------------------------------------------------
+
+VT: EARLY SELL WARNING (Quality: 100/100)
+  Price: $146.72 | RSI: 65.4 | Volume: 1.8x
+  • ⚡ Price near resistance: $143.01
+  • 📊 RSI: 65.4 (overbought)
+  • Consider taking partial profits if holding
+
+MA: EARLY BUY WARNING (Quality: 100/100)
+  Price: $543.73 | RSI: 32.3 | Volume: 1.3x
+  • ⚡ Price approaching support: $549.62 (1.1% away)
+  • 📊 RSI: 32.3 (oversold, turning up)
+  • 📈 MACD histogram positive
+  • 🔊 Volume: 1.3x average
+  • Quality: 100/100
+
+VWO: EARLY SELL WARNING (Quality: 75/100)
+  Price: $57.64 | RSI: 73.2 | Volume: 1.4x
+  • ⚡ Price near resistance: $56.24
+  • 📊 RSI: 73.2 (overbought)
+  • Consider taking partial profits if holding
+
+V: EARLY BUY WARNING (Quality: 60/100)
+  Price: $331.80 | RSI: 26.8 | Volume: 1.3x
+  • ⚡ Price approaching support: $341.52 (2.9% away)
+  • 📊 RSI: 26.8 (oversold, turning up)
+  • 📈 MACD histogram positive
+  • 🔊 Volume: 1.3x average
+  • Quality: 60/100
+
+VXUS: EARLY SELL WARNING (Quality: 60/100)
+  Price: $80.95 | RSI: 76.0 | Volume: 1.2x
+  • ⚡ Price near resistance: $78.70
+  • 📊 RSI: 76.0 (overbought)
+  • Consider taking partial profits if holding
+
+📌 POSITIONS TO MONITOR
+--------------------------------------------------------------------------------
+
+XLK: Price $146.87 | Strength: 100/100
+  📈 In uptrend (1 days since signal)
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $146.87
+    Support: $141.65
+    Status: Approaching Tier 1 (+3.7%)
+
+QQQ: Price $629.43 | Strength: 100/100
+  📈 In uptrend (2 days since signal)
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $629.43
+    Support: $608.23
+    Status: Approaching Tier 1 (+3.5%)
+
+META: Price $738.31 | Strength: 100/100
+  📈 In uptrend (4 days since signal)
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $738.31
+    Support: $655.51
+    Status: Strong move (+12.6%)
+
+MCD: Price $315.51 | Strength: 100/100
+  📈 In uptrend (3 days since signal)
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $315.51
+    Support: $302.52
+    Status: Approaching Tier 1 (+4.3%)
+
+================================================================================
+
+📊 SUMMARY: 6 BUY signals | 5 SELL signals
+================================================================================

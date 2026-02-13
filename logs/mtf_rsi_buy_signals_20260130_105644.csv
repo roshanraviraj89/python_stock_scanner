@@ -1,0 +1,2 @@
+symbol,signal_type,price,daily_rsi,weekly_rsi,volume_surge,atr_pct,score,reasons,stop_loss,target,shares,position_value,support,resistance,date
+BRK-B,BUY,476.7900085449219,34.527311771600125,42.73860478698109,1.1271116440739792,1.2275549806364854,55,"['Weekly RSI neutral', 'Near 40-week MA', 'MACD turning bullish', 'Low volatility', 'Near support level']",471.9100036621094,486.5500183105469,204,97265.16174316406,471.9100036621094,505.8900146484375,2026-01-29

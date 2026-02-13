@@ -1,0 +1,73 @@
+================================================================================
+📊 SUPERTREND DAILY SCANNER REPORT
+Generated: 2026-02-06 06:55:01
+Total Signals: 22
+================================================================================
+
+🔥 IMMEDIATE ACTION REQUIRED (Official Supertrend Signals)
+--------------------------------------------------------------------------------
+
+XLY: SELL ⭐ Strength: 95% | Quality: 100/100
+  💰 Price: $117.51 (-2.16% today)
+  📍 Supertrend: $123.82
+  📊 Volume: 9,667,040 avg | 1.4x surge
+  🎯 Entry: $117.51 | Stop: $123.82
+     Target: $104.89 (R/R: 2.0:1)
+  📋 ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Signal Quality: 100/100 • Exit: $117.51 | Stop: $123.82
+
+AMZN: SELL ⭐ Strength: 95% | Quality: 100/100
+  💰 Price: $222.69 (-4.42% today)
+  📍 Supertrend: $245.10
+  📊 Volume: 44,434,965 avg | 2.3x surge
+  🎯 Entry: $222.69 | Stop: $245.10
+     Target: $177.86 (R/R: 2.0:1)
+  📋 ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Signal Quality: 100/100 • Exit: $222.69 | Stop: $245.10
+
+VTI: SELL ⭐ Strength: 95% | Quality: 85/100
+  💰 Price: $333.90 (-1.29% today)
+  📍 Supertrend: $345.52
+  📊 Volume: 7,696,570 avg | 1.1x surge
+  🎯 Entry: $333.90 | Stop: $345.52
+     Target: $310.67 (R/R: 2.0:1)
+  📋 ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Signal Quality: 85/100 • Exit: $333.90 | Stop: $345.52
+
+IWM: SELL ⭐ Strength: 95% | Quality: 65/100
+  💰 Price: $255.83 (-1.80% today)
+  📍 Supertrend: $273.35
+  📊 Volume: 41,021,915 avg | 1.2x surge
+  🎯 Entry: $255.83 | Stop: $273.35
+     Target: $220.79 (R/R: 2.0:1)
+  📋 ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Signal Quality: 65/100 • Exit: $255.83 | Stop: $273.35
+
+⚠️  EARLY WARNING SIGNALS (Prepare to Act)
+--------------------------------------------------------------------------------
+
+LIN: EARLY SELL WARNING ⭐ Strength: 75% | Quality: 100/100
+  💰 Price: $459.69 (-2.88% today)
+  📊 RSI: 64.5 | MACD: 9.355 | Volume: 1.4x
+  📋 ⚡ Price near resistance: $450.10 (2.1% away) • 📊 RSI: 64.5 (overbought, turning down) • 📉 MACD histogram turning negative • 🔊 Volume: 1.4x average • Quality Score: 100/100
+
+📌 MONITORING (Recent Signals - Track These)
+--------------------------------------------------------------------------------
+HYG: RECENT SELL - AVOID | Score: 10/100 | Price: $80.53 | RSI: 32.7
+AMD: RECENT SELL - AVOID | Score: 10/100 | Price: $192.50 | RSI: 35.3
+QQQ: RECENT SELL - AVOID | Score: 10/100 | Price: $597.03 | RSI: 35.2
+XLK: RECENT SELL - AVOID | Score: 10/100 | Price: $135.63 | RSI: 32.2
+LLY: RECENT SELL - AVOID | Score: 10/100 | Price: $1020.84 | RSI: 48.4
+NVDA: RECENT SELL - AVOID | Score: 10/100 | Price: $171.88 | RSI: 33.7
+SOXX: RECENT SELL - AVOID | Score: 25/100 | Price: $330.83 | RSI: 46.4
+SMH: RECENT SELL - AVOID | Score: 25/100 | Price: $381.07 | RSI: 41.9
+MSFT: RECENT SELL - AVOID | Score: 10/100 | Price: $393.67 | RSI: 29.1
+ARKK: RECENT SELL - AVOID | Score: 10/100 | Price: $66.33 | RSI: 13.9
+BAC: RECENT BUY - HOLD | Score: 90/100 | Price: $54.94 | RSI: 66.3
+BRK-B: RECENT BUY - HOLD | Score: 90/100 | Price: $503.89 | RSI: 59.2
+AAPL: RECENT BUY - HOLD | Score: 90/100 | Price: $275.91 | RSI: 68.7
+DIS: RECENT SELL - AVOID | Score: 0/100 | Price: $104.97 | RSI: 34.4
+TMO: RECENT SELL - AVOID | Score: 10/100 | Price: $542.36 | RSI: 18.7
+GLD: RECENT SELL - AVOID | Score: 30/100 | Price: $441.88 | RSI: 55.0
+MA: RECENT BUY - HOLD | Score: 85/100 | Price: $551.89 | RSI: 55.0
+
+================================================================================
+
+📈 BUY Signals: 4 | 📉 SELL Signals: 18
+================================================================================

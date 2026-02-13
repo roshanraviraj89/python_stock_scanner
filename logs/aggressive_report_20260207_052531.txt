@@ -1,0 +1,74 @@
+================================================================================
+📊 AGGRESSIVE SUPERTREND SCANNER REPORT
+Generated: 2026-02-07 05:25:31
+Total Signals: 6
+================================================================================
+
+🔥 IMMEDIATE ACTION REQUIRED
+--------------------------------------------------------------------------------
+
+████████████████████████████████████████████████████████████████████████████████
+🎯 LIN: SELL ⭐ STRENGTH: 95% | QUALITY: 65/100
+████████████████████████████████████████████████████████████████████████████████
+
+💰 CURRENT PRICE: $448.24 (-2.49% today)
+📊 Volume: 2,514,075 avg | 1.2x surge | RSI: 55.9
+
+────────────────────────────────────────────────────────────────────────────────
+📝 NOTES:
+   ⚠️ SUPERTREND SELL SIGNAL - Trend reversed to DOWN
+   Exit all positions in LIN
+   Price: $448.24
+   Supertrend: $476.76
+
+
+⚠️  EARLY WARNING SIGNALS - Prepare to Act
+--------------------------------------------------------------------------------
+
+QQQ: EARLY BUY WARNING (Quality: 85/100)
+  Price: $609.65 | RSI: 43.9 | Volume: 1.3x
+  • ⚡ Price approaching support: $631.50 (3.6% away)
+  • 📊 RSI: 43.9 (oversold, turning up)
+  • 📈 MACD histogram positive
+  • 🔊 Volume: 1.3x average
+  • Quality: 85/100
+
+📌 POSITIONS TO MONITOR
+--------------------------------------------------------------------------------
+
+BRK-B: Price $508.09 | Strength: 90/100
+  📈 In uptrend (3 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $508.09
+    Support: $479.65
+    Status: Between Tier 1 & 2 (+5.9%)
+
+MA: Price $548.74 | Strength: 75/100
+  📈 In uptrend (4 days since signal)
+  Strength: 75/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $548.74
+    Support: $518.68
+    Status: Between Tier 1 & 2 (+5.8%)
+
+BAC: Price $56.53 | Strength: 100/100
+  📈 In uptrend (2 days since signal)
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $56.53
+    Support: $52.76
+    Status: Between Tier 1 & 2 (+7.1%)
+
+AAPL: Price $278.12 | Strength: 90/100
+  📈 In uptrend (4 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $278.12
+    Support: $257.72
+    Status: Between Tier 1 & 2 (+7.9%)
+
+================================================================================
+
+📊 SUMMARY: 5 BUY signals | 1 SELL signals
+================================================================================

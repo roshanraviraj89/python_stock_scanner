@@ -1,0 +1,28 @@
+================================================================================
+📊 SUPERTREND DAILY SCANNER REPORT
+Generated: 2026-01-27 15:33:35
+Total Signals: 5
+================================================================================
+
+🔥 IMMEDIATE ACTION REQUIRED (Official Supertrend Signals)
+--------------------------------------------------------------------------------
+
+UNH: SELL ⭐ Strength: 95% | Quality: 75/100
+  💰 Price: $285.93 (-18.69% today)
+  📍 Supertrend: $335.79
+  📊 Volume: 7,952,542 avg | 3.6x surge
+  🎯 Entry: $285.93 | Stop: $335.79
+     Target: $186.23 (R/R: 2.0:1)
+  📋 ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Signal Quality: 75/100 • Exit: $285.93 | Stop: $335.79
+
+📌 MONITORING (Recent Signals - Track These)
+--------------------------------------------------------------------------------
+MCD: RECENT BUY - HOLD | Score: 90/100 | Price: $311.78 | RSI: 65.1
+ORCL: RECENT SELL - AVOID | Score: 0/100 | Price: $175.88 | RSI: 37.2
+META: RECENT BUY - HOLD | Score: 90/100 | Price: $671.55 | RSI: 53.6
+INTC: RECENT SELL - AVOID | Score: 30/100 | Price: $43.79 | RSI: 55.1
+
+================================================================================
+
+📈 BUY Signals: 2 | 📉 SELL Signals: 3
+================================================================================

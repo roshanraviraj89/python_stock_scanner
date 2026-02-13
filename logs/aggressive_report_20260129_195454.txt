@@ -1,0 +1,72 @@
+================================================================================
+📊 AGGRESSIVE SUPERTREND SCANNER REPORT
+Generated: 2026-01-29 19:54:54
+Total Signals: 6
+================================================================================
+
+🔥 IMMEDIATE ACTION REQUIRED
+--------------------------------------------------------------------------------
+
+████████████████████████████████████████████████████████████████████████████████
+🎯 MSFT: SELL ⭐ STRENGTH: 95% | QUALITY: 100/100
+████████████████████████████████████████████████████████████████████████████████
+
+💰 CURRENT PRICE: $423.61 (-12.05% today)
+📊 Volume: 30,414,884 avg | 3.2x surge | RSI: 30.3
+
+────────────────────────────────────────────────────────────────────────────────
+📝 NOTES:
+   ⚠️ SUPERTREND SELL SIGNAL - Trend reversed to DOWN
+   Exit all positions in MSFT
+   Price: $423.61
+   Supertrend: $480.25
+
+
+⚠️  EARLY WARNING SIGNALS - Prepare to Act
+--------------------------------------------------------------------------------
+
+VEA: EARLY SELL WARNING (Quality: 60/100)
+  Price: $66.97 | RSI: 73.8 | Volume: 1.2x
+  • ⚡ Price near resistance: $65.12
+  • 📊 RSI: 73.8 (overbought)
+  • Consider taking partial profits if holding
+
+📌 POSITIONS TO MONITOR
+--------------------------------------------------------------------------------
+
+XLK: Price $145.58 | Strength: 100/100
+  📈 In uptrend (1 days since signal)
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $145.58
+    Support: $141.65
+    Status: Early stage (+2.8%)
+
+QQQ: Price $626.18 | Strength: 100/100
+  📈 In uptrend (2 days since signal)
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $626.18
+    Support: $608.23
+    Status: Early stage (+3.0%)
+
+META: Price $737.09 | Strength: 100/100
+  📈 In uptrend (4 days since signal)
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $737.09
+    Support: $655.51
+    Status: Strong move (+12.4%)
+
+MCD: Price $316.83 | Strength: 90/100
+  📈 In uptrend (3 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $316.83
+    Support: $302.52
+    Status: Approaching Tier 1 (+4.7%)
+
+================================================================================
+
+📊 SUMMARY: 4 BUY signals | 2 SELL signals
+================================================================================

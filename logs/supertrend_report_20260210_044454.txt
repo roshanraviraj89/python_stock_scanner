@@ -1,0 +1,25 @@
+================================================================================
+📊 SUPERTREND DAILY SCANNER REPORT
+Generated: 2026-02-10 04:44:54
+Total Signals: 12
+================================================================================
+
+📌 MONITORING (Recent Signals - Track These)
+--------------------------------------------------------------------------------
+AMZN: RECENT SELL - AVOID | Score: 10/100 | Price: $208.72 | RSI: 30.9
+XLY: RECENT SELL - AVOID | Score: 10/100 | Price: $117.55 | RSI: 43.9
+XLK: RECENT SELL - AVOID | Score: 25/100 | Price: $143.35 | RSI: 52.4
+JPM: RECENT BUY - HOLD | Score: 90/100 | Price: $322.10 | RSI: 69.4
+DIS: RECENT SELL - AVOID | Score: 0/100 | Price: $107.13 | RSI: 44.5
+BRK-B: RECENT BUY - HOLD | Score: 90/100 | Price: $498.08 | RSI: 59.5
+AMD: RECENT SELL - AVOID | Score: 0/100 | Price: $216.00 | RSI: 44.3
+LLY: RECENT SELL - AVOID | Score: 15/100 | Price: $1044.67 | RSI: 50.4
+QQQ: RECENT SELL - AVOID | Score: 15/100 | Price: $614.32 | RSI: 53.6
+HYG: RECENT SELL - AVOID | Score: 30/100 | Price: $80.92 | RSI: 51.3
+AAPL: RECENT BUY - HOLD | Score: 90/100 | Price: $274.62 | RSI: 83.7
+BAC: RECENT BUY - HOLD | Score: 90/100 | Price: $56.41 | RSI: 78.1
+
+================================================================================
+
+📈 BUY Signals: 4 | 📉 SELL Signals: 8
+================================================================================

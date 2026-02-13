@@ -1,0 +1,14 @@
+================================================================================
+ENHANCED MTF RSI SCANNER REPORT
+Generated: 2026-02-01 19:21:29
+================================================================================
+
+❌ No signals found today.
+
+💡 TIP: RSI crossovers are infrequent. This is normal.
+   Try running the scanner daily to catch signals as they occur.
+
+================================================================================
+DISCLAIMER: This is an automated scanner for informational purposes only.
+Always conduct your own research before making trading decisions.
+================================================================================

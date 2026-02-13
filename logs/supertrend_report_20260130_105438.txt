@@ -1,0 +1,62 @@
+================================================================================
+📊 SUPERTREND DAILY SCANNER REPORT
+Generated: 2026-01-30 10:54:38
+Total Signals: 13
+================================================================================
+
+🔥 IMMEDIATE ACTION REQUIRED (Official Supertrend Signals)
+--------------------------------------------------------------------------------
+
+MSFT: SELL ⭐ Strength: 95% | Quality: 100/100
+  💰 Price: $433.50 (-9.99% today)
+  📍 Supertrend: $480.35
+  📊 Volume: 32,043,020 avg | 4.0x surge
+  🎯 Entry: $433.50 | Stop: $480.35
+     Target: $339.80 (R/R: 2.0:1)
+  📋 ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Signal Quality: 100/100 • Exit: $433.50 | Stop: $480.35
+
+ARKK: SELL ⭐ Strength: 95% | Quality: 85/100
+  💰 Price: $77.64 (-1.65% today)
+  📍 Supertrend: $83.44
+  📊 Volume: 6,465,530 avg | 1.2x surge
+  🎯 Entry: $77.64 | Stop: $83.44
+     Target: $66.04 (R/R: 2.0:1)
+  📋 ⚠️ Supertrend SELL signal (trend reversed to DOWN) • Signal Quality: 85/100 • Exit: $77.64 | Stop: $83.44
+
+⚠️  EARLY WARNING SIGNALS (Prepare to Act)
+--------------------------------------------------------------------------------
+
+MA: EARLY BUY WARNING ⭐ Strength: 75% | Quality: 100/100
+  💰 Price: $543.73 (+4.29% today)
+  📊 RSI: 32.3 | MACD: -9.665 | Volume: 1.3x
+  📋 ⚡ Price near support: $549.62 (1.1% away) • 📊 RSI: 32.3 (oversold, turning up) • 📈 MACD histogram turning positive • 🔊 Volume: 1.3x average • Quality Score: 100/100
+
+VT: EARLY SELL WARNING ⭐ Strength: 75% | Quality: 100/100
+  💰 Price: $146.72 (-0.05% today)
+  📊 RSI: 65.4 | MACD: 1.249 | Volume: 1.8x
+  📋 ⚡ Price near resistance: $143.01 (2.5% away) • 📊 RSI: 65.4 (overbought, turning down) • 📉 MACD histogram turning negative • 🔊 Volume: 1.8x average • Quality Score: 100/100
+
+VWO: EARLY SELL WARNING ⭐ Strength: 75% | Quality: 75/100
+  💰 Price: $57.64 (-0.38% today)
+  📊 RSI: 73.2 | MACD: 0.819 | Volume: 1.4x
+  📋 ⚡ Price near resistance: $56.24 (2.4% away) • 📊 RSI: 73.2 (overbought, turning down) • 📉 MACD histogram turning negative • 🔊 Volume: 1.4x average • Quality Score: 75/100
+
+V: EARLY BUY WARNING ⭐ Strength: 75% | Quality: 60/100
+  💰 Price: $331.80 (+1.47% today)
+  📊 RSI: 26.8 | MACD: -4.578 | Volume: 1.3x
+  📋 ⚡ Price near support: $341.52 (2.9% away) • 📊 RSI: 26.8 (oversold, turning up) • 📈 MACD histogram turning positive • 🔊 Volume: 1.3x average • Quality Score: 60/100
+
+📌 MONITORING (Recent Signals - Track These)
+--------------------------------------------------------------------------------
+DHR: RECENT SELL - AVOID | Score: 10/100 | Price: $219.62 | RSI: 34.9
+XLK: RECENT BUY - HOLD | Score: 100/100 | Price: $146.87 | RSI: 56.9
+QQQ: RECENT BUY - HOLD | Score: 100/100 | Price: $629.43 | RSI: 57.6
+UNH: RECENT SELL - AVOID | Score: 10/100 | Price: $292.29 | RSI: 30.2
+META: RECENT BUY - HOLD | Score: 100/100 | Price: $738.31 | RSI: 72.1
+XLV: RECENT SELL - AVOID | Score: 0/100 | Price: $153.82 | RSI: 34.3
+MCD: RECENT BUY - HOLD | Score: 100/100 | Price: $315.51 | RSI: 62.0
+
+================================================================================
+
+📈 BUY Signals: 6 | 📉 SELL Signals: 7
+================================================================================

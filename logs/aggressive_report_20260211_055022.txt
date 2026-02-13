@@ -1,0 +1,287 @@
+================================================================================
+📊 ENHANCED AGGRESSIVE SUPERTREND SCANNER REPORT
+Generated: 2026-02-11 05:50:22
+Total Signals: 1
+================================================================================
+
+🎯 BUY OPPORTUNITIES
+--------------------------------------------------------------------------------
+
+████████████████████████████████████████████████████████████████████████████████
+🎯 XLU: BUY ⭐ QUALITY: 60/100 | STRENGTH: 100/100
+████████████████████████████████████████████████████████████████████████████████
+
+💰 ENTRY: $44.20 (+1.66% today)
+📊 Volume: 27,653,040 avg | 1.3x surge | RSI: 64.6
+
+📋 POSITION SIZING:
+   • Buy 434 shares = $19,183 position
+   • Stop Loss: $41.90 (at Supertrend)
+   • Risk: $998 (1% of account)
+
+
+📌 POSITIONS TO MONITOR
+--------------------------------------------------------------------------------
+
+💪 STRONG POSITIONS (Strength ≥ 70):
+
+PFE: Price $27.61 | Strength: 100/100
+  📈 In uptrend
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $27.61
+    Support: $25.16
+    Status: Approaching Tier 1 (+9.7%)
+
+EMIM.L: Price $3643.00 | Strength: 95/100
+  📈 In uptrend
+  Strength: 95/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $3643.00
+    Support: $3479.45
+    Status: Early stage (+4.7%)
+
+IWDA.L: Price $135.04 | Strength: 95/100
+  📈 In uptrend
+  Strength: 95/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $135.04
+    Support: $129.39
+    Status: Early stage (+4.4%)
+
+MA: Price $540.39 | Strength: 95/100
+  📈 In uptrend
+  Strength: 95/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $540.39
+    Support: $518.68
+    Status: Early stage (+4.2%)
+
+DIA: Price $501.90 | Strength: 95/100
+  📈 In uptrend
+  Strength: 95/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $501.90
+    Support: $484.05
+    Status: Early stage (+3.7%)
+
+VT: Price $147.58 | Strength: 95/100
+  📈 In uptrend
+  Strength: 95/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $147.58
+    Support: $143.01
+    Status: Early stage (+3.2%)
+
+LOW: Price $284.67 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $284.67
+    Support: $261.60
+    Status: Approaching Tier 1 (+8.8%)
+
+HD: Price $389.68 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $389.68
+    Support: $362.35
+    Status: Approaching Tier 1 (+7.5%)
+
+UPS: Price $118.70 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $118.70
+    Support: $108.83
+    Status: Approaching Tier 1 (+9.1%)
+
+JPM: Price $318.28 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $318.28
+    Support: $301.60
+    Status: Approaching Tier 1 (+5.5%)
+
+VEA: Price $68.54 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $68.54
+    Support: $65.86
+    Status: Early stage (+4.1%)
+
+NKE: Price $63.04 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $63.04
+    Support: $60.82
+    Status: Early stage (+3.7%)
+
+XLI: Price $173.91 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $173.91
+    Support: $166.51
+    Status: Early stage (+4.4%)
+
+COST: Price $971.23 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $971.23
+    Support: $939.14
+    Status: Early stage (+3.4%)
+
+BRK-B: Price $500.30 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $500.30
+    Support: $479.65
+    Status: Early stage (+4.3%)
+
+WMT: Price $126.70 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $126.70
+    Support: $120.77
+    Status: Early stage (+4.9%)
+
+VXUS: Price $82.35 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $82.35
+    Support: $79.13
+    Status: Early stage (+4.1%)
+
+BAC: Price $55.39 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $55.39
+    Support: $53.15
+    Status: Early stage (+4.2%)
+
+MRK: Price $117.15 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $117.15
+    Support: $111.67
+    Status: Early stage (+4.9%)
+
+HYG: Price $80.84 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $80.84
+    Support: $80.34
+    Status: Early stage (+0.6%)
+
+XLE: Price $53.58 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $53.58
+    Support: $50.01
+    Status: Approaching Tier 1 (+7.1%)
+
+PM: Price $182.69 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $182.69
+    Support: $170.49
+    Status: Approaching Tier 1 (+7.2%)
+
+PEP: Price $166.97 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $166.97
+    Support: $157.52
+    Status: Approaching Tier 1 (+6.0%)
+
+AAPL: Price $273.68 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $273.68
+    Support: $257.48
+    Status: Approaching Tier 1 (+6.3%)
+
+GOOGL: Price $318.58 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $318.58
+    Support: $316.41
+    Status: Early stage (+0.7%)
+
+TXN: Price $220.92 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $220.92
+    Support: $203.60
+    Status: Approaching Tier 1 (+8.5%)
+
+XOM: Price $151.59 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $151.59
+    Support: $139.76
+    Status: Approaching Tier 1 (+8.5%)
+
+MCD: Price $325.97 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $325.97
+    Support: $310.04
+    Status: Approaching Tier 1 (+5.1%)
+
+CVX: Price $182.26 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $182.26
+    Support: $170.25
+    Status: Approaching Tier 1 (+7.1%)
+
+XLP: Price $87.15 | Strength: 75/100
+  📈 In uptrend
+  Strength: 75/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $87.15
+    Support: $83.51
+    Status: Early stage (+4.4%)
+
+KO: Price $76.81 | Strength: 75/100
+  📈 In uptrend
+  Strength: 75/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $76.81
+    Support: $74.85
+    Status: Early stage (+2.6%)
+
+META: Price $670.72 | Strength: 75/100
+  📈 In uptrend
+  Strength: 75/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $670.72
+    Support: $655.51
+    Status: Early stage (+2.3%)
+
+================================================================================
+
+📊 SUMMARY: 1 BUY signals | 0 SELL signals
+================================================================================

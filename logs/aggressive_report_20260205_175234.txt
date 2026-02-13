@@ -1,0 +1,45 @@
+================================================================================
+📊 AGGRESSIVE SUPERTREND SCANNER REPORT
+Generated: 2026-02-05 17:52:34
+Total Signals: 4
+================================================================================
+
+📌 POSITIONS TO MONITOR
+--------------------------------------------------------------------------------
+
+BAC: Price $54.92 | Strength: 90/100
+  📈 In uptrend (1 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $54.92
+    Support: $52.34
+    Status: Approaching Tier 1 (+4.9%)
+
+AAPL: Price $274.47 | Strength: 90/100
+  📈 In uptrend (3 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $274.47
+    Support: $255.38
+    Status: Between Tier 1 & 2 (+7.5%)
+
+BRK-B: Price $503.35 | Strength: 90/100
+  📈 In uptrend (2 days since signal)
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $503.35
+    Support: $478.95
+    Status: Between Tier 1 & 2 (+5.1%)
+
+MA: Price $551.52 | Strength: 75/100
+  📈 In uptrend (3 days since signal)
+  Strength: 75/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $551.52
+    Support: $518.68
+    Status: Between Tier 1 & 2 (+6.3%)
+
+================================================================================
+
+📊 SUMMARY: 4 BUY signals | 0 SELL signals
+================================================================================
