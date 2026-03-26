@@ -1,0 +1,50 @@
+================================================================================
+📊 PROFESSIONAL SUPERTREND SCANNER REPORT v5.0 COMPLETE
+Generated: 2026-03-23 18:00:44
+Market Regime: NEUTRAL
+Signals: 1 BUY | 0 SELL
+Reversals: 61 total | 32 high-confidence
+Patterns: 60 total | 31 high-confidence
+================================================================================
+
+🎯 BUY OPPORTUNITIES
+--------------------------------------------------------------------------------
+
+████████████████████████████████████████████████████████████
+🎯 SGLN.L: BUY @ $6339.00
+████████████████████████████████████████████████████████████
+
+📊 SIGNAL QUALITY:
+  • Quality: 70/100 | Strength: 90/100
+  • RS vs SPY: 1.03x
+  • Volume: 2.4x | RSI: 99.8
+
+🔄 REVERSAL SIGNALS (3):
+  ⭐ SUPPORT_BOUNCE: Bounced at $69.73
+     Confidence: HIGH | Strength: 85/100
+  ○ FIB_BOUNCE: Bounced at Fib 0.382
+     Confidence: MEDIUM | Strength: 70/100
+  ⭐ MORNING_STAR: Morning star
+     Confidence: HIGH | Strength: 85/100
+
+  ⭐⭐ STRONG REVERSAL CONFLUENCE!
+  📍 Near S/R zone
+
+
+💪 STRONG POSITIONS
+--------------------------------------------------------------------------------
+BKNG     $ 4432.01 | S:100/100 | 🔄2
+MGM      $   37.73 | S:100/100 | 🔄2 | 📐2
+BITO     $    9.78 | S:100/100 | 🔄1 | 📐2
+HAL      $   37.58 | S:100/100 | 📐1
+PLTR     $  159.32 | S:100/100 | 🔄3 | 📐1
+NOW      $  111.00 | S: 95/100 | 📐2
+XLE      $   59.71 | S: 90/100 | 🔄1
+CRWD     $  416.45 | S: 90/100 | 🔄1
+USO      $  110.56 | S: 90/100 | 🔄2 | 📐1
+FANG     $  193.20 | S: 90/100
+
+================================================================================
+SUMMARY: 1 BUY | 0 SELL | 47 Monitor
+Reversals: 61 | Patterns: 60
+================================================================================

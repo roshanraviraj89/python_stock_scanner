@@ -1,0 +1,346 @@
+
+================================================================================
+🚀 PROFESSIONAL SUPERTREND SCANNER v5.0 COMPLETE
+================================================================================
+
+✅ FEATURES ENABLED:
+  • Sideways market filter
+  • Earnings date avoidance
+  • Market cap & sector filtering
+  • Relative strength vs SPY
+  • Liquidity & spread checking
+  • Multiple timeframe confirmation
+  • Support/Resistance zones
+  • Fibonacci levels
+  • Market regime detection
+  • Correlation analysis
+  • 🔄 RSI Divergence
+  • 🔄 MACD Crossover
+  • 🔄 S/R Bounce
+  • 🔄 Fibonacci Reversal
+  • 🔄 Candlestick Patterns (6)
+  • 🔄 Volume Climax
+  • 📐 Chart Patterns (15)
+  • Auto log cleanup (7 days)
+
+================================================================================
+
+✅ Cleaned up 2 old log files (>7 days)
+✓ Loaded 171 symbols from symbols_large_cap_stocks.csv
+✓ Loaded 87 symbols from symbols_top_etfs.csv
+✓ Loaded 258 symbols
+
+
+================================================================================
+🚀 PROFESSIONAL SUPERTREND SCANNER v5.0 COMPLETE
+Scanning 258 symbols...
+================================================================================
+
+📊 Market Regime: NEUTRAL - SPY mixed signals ($657.95)
+🔄 Reversal Detection: ON
+📐 Pattern Detection: ON
+
+[1/258] NKE     ... ⚪ No signal
+[2/258] SLB     ... 📊 Monitor S:100
+[3/258] GOOGL   ... ⚪ No signal
+[4/258] VMC     ... ⚪ No signal
+[5/258] CL      ... ⚪ No signal
+[6/258] MLM     ... ⚪ No signal
+[7/258] TXN     ... ⚪ No signal
+[8/258] GILD    ... ⚪ No signal
+[9/258] XLV     ... ⚪ No signal
+[10/258] WM      ... ⚪ No signal
+[11/258] IWR     ... ⚪ No signal
+[12/258] WMT     ... ⚪ No signal
+[13/258] UNG     ... 📊 Monitor S:90
+[14/258] TJX     ... 📊 Monitor S:90
+[15/258] NEM     ... ⚪ No signal
+[16/258] GE      ... ⚪ No signal
+[17/258] SRE     ... 📊 Monitor S:90
+[18/258] XLF     ... ⚪ No signal
+[19/258] CMG     ... ⚪ No signal
+[20/258] SHW     ... ⚪ No signal
+[21/258] AMD     ... ⚠️ Liquidity
+[22/258] JPM     ... ⚪ No signal
+[23/258] XLI     ... ⚪ No signal
+[24/258] ROST    ... 📊 Monitor S:90
+[25/258] QCOM    ... ⚪ No signal
+[26/258] ISRG    ... ⚪ No signal
+[27/258] MTUM    ... ⚪ No signal
+[28/258] WELL    ... ⚪ No signal
+[29/258] TGT     ... 📊 Monitor S:75
+[30/258] CARR    ... ⚪ No signal
+[31/258] IWF     ... ⚪ No signal
+[32/258] SO      ... ⚪ No signal
+[33/258] IITU.L  ... ⚠️ Low volume
+[34/258] BMY     ... ⚪ No signal
+[35/258] IWN     ... ⚪ No signal
+[36/258] EEM     ... ⚪ No signal
+[37/258] PLD     ... ⚪ No signal
+[38/258] ABT     ... ⚪ No signal
+[39/258] NVDA    ... ⚪ No signal
+[40/258] VUAG.L  ... ⚠️ Low volume
+[41/258] EQIX    ... 📊 Monitor S:90
+[42/258] CSCO    ... ⚪ No signal
+[43/258] IEEM.L  ... ⚠️ Low volume
+[44/258] CB      ... ⚪ No signal
+[45/258] SGLN.L  ... ⚪ Low quality (45/100)
+[46/258] AON     ... ⚪ No signal
+[47/258] XOP     ... 📊 Monitor S:90
+[48/258] PSA     ... ⚪ No signal
+[49/258] PLTR    ... 📊 Monitor S:100
+[50/258] AEP     ... ⚪ No signal
+[51/258] DLR     ... 📊 Monitor S:90
+[52/258] XLE     ... 📊 Monitor S:90
+[53/258] SHY     ... ⚪ No signal
+[54/258] LVS     ... ⚪ No signal
+[55/258] CCI     ... ⚪ No signal
+[56/258] INDA    ... ⚪ No signal
+[57/258] AGGG.L  ... ⚠️ Price $4.36 too low
+[58/258] MCD     ... ⚪ No signal
+[59/258] D       ... ⚪ No signal
+[60/258] MGM     ... 📊 Monitor S:100
+[61/258] XLB     ... ⚪ No signal
+[62/258] GS      ... ⚪ No signal
+[63/258] USB     ... ⚪ No signal
+[64/258] IWM     ... ⚪ No signal
+[65/258] TRV     ... ⚠️ MTF
+[66/258] VGK     ... ⚪ No signal
+[67/258] EQQQ.L  ... ⚠️ Low volume
+[68/258] QQQ     ... ⚪ No signal
+[69/258] PG      ... ⚪ No signal
+[70/258] MS      ... ⚪ No signal
+[71/258] VWO     ... ⚪ No signal
+[72/258] ISF.L   ... ⚪ No signal
+[73/258] IDJG.L  ... ⚠️ Low volume
+[74/258] XBI     ... ⚪ No signal
+[75/258] TLT     ... ⚪ No signal
+[76/258] MO      ... ⚪ No signal
+[77/258] EL      ... ⚪ No signal
+[78/258] JNJ     ... ⚪ No signal
+[79/258] IAU     ... ⚪ No signal
+[80/258] DE      ... ⚪ No signal
+[81/258] LMT     ... ⚪ No signal
+[82/258] RSG     ... ⚪ No signal
+[83/258] FDX     ... ⚪ No signal
+[84/258] XLK     ... ⚪ No signal
+[85/258] VNQ     ... ⚪ No signal
+[86/258] EWG     ... ⚪ No signal
+[87/258] PH      ... ⚪ No signal
+[88/258] ICLN    ... ⚪ No signal
+[89/258] USMV    ... ⚪ No signal
+[90/258] VOO     ... ⚪ No signal
+[91/258] ARKK    ... ⚪ No signal
+[92/258] EWJ     ... ⚪ No signal
+[93/258] BA      ... ⚪ No signal
+[94/258] SPY     ... ⚪ No signal
+[95/258] BNDX    ... ⚪ No signal
+[96/258] SNOW    ... ⚪ No signal
+[97/258] EMIM.L  ... ⚪ No signal
+[98/258] EMR     ... ⚪ No signal
+[99/258] VUSA.L  ... ⚪ No signal
+[100/258] MMC     ... ⚠️ Insufficient data
+[101/258] AAL     ... ⚪ No signal
+[102/258] PCAR    ... ⚪ No signal
+[103/258] SLV     ... ⚪ No signal
+[104/258] IGLT.L  ... ⚪ No signal
+[105/258] ECL     ... ⚪ No signal
+[106/258] MPC     ... 📊 Monitor S:80
+[107/258] HLT     ... ⚪ No signal
+[108/258] YUM     ... ⚪ No signal
+[109/258] VWRL.L  ... ⚠️ Low volume
+[110/258] OXY     ... 📊 Monitor S:80
+[111/258] DUK     ... ⚪ No signal
+[112/258] MET     ... ⚪ No signal
+[113/258] PFE     ... 📊 Monitor S:90
+[114/258] PANW    ... ⚠️ RS
+[115/258] CSX     ... ⚪ No signal
+[116/258] HON     ... ⚪ No signal
+[117/258] DOW     ... 📊 Monitor S:100
+[118/258] AMZN    ... ⚪ No signal
+[119/258] XLRE    ... ⚪ No signal
+[120/258] VIG     ... ⚪ No signal
+[121/258] SPR     ... ⚠️ Insufficient data
+[122/258] GDXJ    ... ⚪ No signal
+[123/258] VRTX    ... ⚪ No signal
+[124/258] DHR     ... ⚪ No signal
+[125/258] USO     ... 📊 Monitor S:80
+[126/258] CVX     ... 📊 Monitor S:80
+[127/258] AMGN    ... ⚪ No signal
+[128/258] META    ... ⚪ No signal
+[129/258] BAC     ... ⚪ No signal
+[130/258] VLO     ... 📊 Monitor S:90
+[131/258] PSX     ... 📊 Monitor S:90
+[132/258] IWB     ... ⚪ No signal
+[133/258] ANET    ... ⚪ No signal
+[134/258] GDX     ... ⚪ No signal
+[135/258] COST    ... 📊 Monitor S:85
+[136/258] MOS     ... ⚪ No signal
+[137/258] IWP     ... ⚪ No signal
+[138/258] KO      ... ⚪ No signal
+[139/258] MAR     ... ⚪ No signal
+[140/258] HD      ... ⚪ No signal
+[141/258] VWRP.L  ... ⚪ No signal
+[142/258] SMH     ... ⚪ No signal
+[143/258] APA     ... 📊 Monitor S:90
+[144/258] CAT     ... ⚪ No signal
+[145/258] CF      ... 📊 Monitor S:80
+[146/258] BRK-B   ... ⚪ No signal
+[147/258] PM      ... ⚪ No signal
+[148/258] EWU     ... ⚪ No signal
+[149/258] DGRO    ... ⚪ No signal
+[150/258] PEP     ... ⚪ No signal
+[151/258] NEE     ... 📊 Monitor S:85
+[152/258] SBUX    ... ⚪ No signal
+[153/258] VZ      ... 📊 Monitor S:85
+[154/258] MDLZ    ... ⚪ No signal
+[155/258] UNP     ... ⚪ No signal
+[156/258] IEF     ... ⚪ No signal
+[157/258] O       ... ⚪ No signal
+[158/258] CMCSA   ... ⚪ No signal
+[159/258] NOW     ... ⚪ No signal
+[160/258] SCHD    ... ⚪ No signal
+[161/258] FXI     ... ⚪ No signal
+[162/258] V       ... ⚪ No signal
+[163/258] CMI     ... ⚪ No signal
+[164/258] FANG    ... 📊 Monitor S:80
+[165/258] VUKE.L  ... ⚠️ Low volume
+[166/258] DAL     ... ⚪ No signal
+[167/258] VEA     ... ⚪ No signal
+[168/258] TSLA    ... ⚪ No signal
+[169/258] BKNG    ... 📊 Monitor S:90
+[170/258] UAL     ... ⚪ No signal
+[171/258] IVV     ... ⚪ No signal
+[172/258] LQD     ... ⚪ No signal
+[173/258] ITW     ... ⚪ No signal
+[174/258] VTI     ... ⚪ No signal
+[175/258] TIP     ... ⚪ No signal
+[176/258] MDT     ... ⚪ No signal
+[177/258] DD      ... ⚪ No signal
+[178/258] BITO    ... 📊 Monitor S:100
+[179/258] WYNN    ... ⚪ No signal
+[180/258] EXC     ... ⚪ No signal
+[181/258] GLD     ... ⚪ No signal
+[182/258] ABNB    ... 📊 Monitor S:90
+[183/258] HAL     ... 📊 Monitor S:90
+[184/258] ALL     ... 📊 Monitor S:75
+[185/258] LOW     ... ⚪ No signal
+[186/258] BIIB    ... 📊 Monitor S:85
+[187/258] BND     ... ⚪ No signal
+[188/258] DBC     ... 📊 Monitor S:80
+[189/258] ALB     ... ⚪ No signal
+[190/258] LLY     ... ⚪ No signal
+[191/258] IWDA.L  ... ⚪ No signal
+[192/258] CSPX.L  ... ⚠️ Low volume
+[193/258] T       ... 📊 Monitor S:100
+[194/258] ROK     ... ⚪ No signal
+[195/258] IBM     ... ⚪ No signal
+[196/258] BLK     ... ⚪ No signal
+[197/258] EOG     ... 📊 Monitor S:90
+[198/258] APD     ... 📊 Monitor S:100
+[199/258] REGN    ... 📊 Monitor S:85
+[200/258] F       ... ⚪ No signal
+[201/258] IYR     ... ⚪ No signal
+[202/258] XOM     ... 📊 Monitor S:90
+[203/258] XLY     ... ⚪ No signal
+[204/258] INRG.L  ... ⚠️ Low volume
+[205/258] NFLX    ... 📊 Monitor S:65
+[206/258] TMO     ... ⚪ No signal
+[207/258] CTVA    ... 📊 Monitor S:100
+[208/258] VXUS    ... ⚪ No signal
+[209/258] WFC     ... ⚪ No signal
+[210/258] ADBE    ... ⚪ No signal
+[211/258] NSC     ... ⚪ No signal
+[212/258] AXP     ... ⚪ No signal
+[213/258] URA     ... ⚪ No signal
+[214/258] CRWD    ... 📊 Monitor S:70
+[215/258] VHVG.L  ... ⚠️ Low volume
+[216/258] AAPL    ... ⚪ No signal
+[217/258] TMUS    ... 📊 Monitor S:75
+[218/258] UNH     ... ⚪ No signal
+[219/258] WSML.L  ... ⚪ No signal
+[220/258] IWD     ... ⚪ No signal
+[221/258] MSFT    ... ⚪ No signal
+[222/258] QUAL    ... ⚪ No signal
+[223/258] AVGO    ... ⚪ No signal
+[224/258] RTX     ... ⚪ No signal
+[225/258] VT      ... ⚪ No signal
+[226/258] PNC     ... ⚪ No signal
+[227/258] HYG     ... ⚪ No signal
+[228/258] FCX     ... ⚪ No signal
+[229/258] INTC    ... ⚪ No signal
+[230/258] LIN     ... 📊 Monitor S:85
+[231/258] AMT     ... ⚪ No signal
+[232/258] AIG     ... ⚪ No signal
+[233/258] DIA     ... ⚪ No signal
+[234/258] MA      ... ⚪ No signal
+[235/258] MMM     ... ⚪ No signal
+[236/258] KRE     ... ⚪ No signal
+[237/258] MRK     ... ⚪ No signal
+[238/258] COP     ... 📊 Monitor S:80
+[239/258] ETN     ... ⚪ No signal
+[240/258] SCHW    ... ⚪ No signal
+[241/258] ORCL    ... ⚪ No signal
+[242/258] SAP     ... ⚪ No signal
+[243/258] UPS     ... ⚪ No signal
+[244/258] LUV     ... ⚪ No signal
+[245/258] PGR     ... ⚪ No signal
+[246/258] XLP     ... ⚪ No signal
+[247/258] SOXX    ... ⚪ No signal
+[248/258] OTIS    ... ⚪ No signal
+[249/258] XLU     ... ⚪ No signal
+[250/258] SPG     ... ⚪ No signal
+[251/258] C       ... ⚪ No signal
+[252/258] GM      ... ⚪ No signal
+[253/258] TAN     ... ⚪ No signal
+[254/258] ZTS     ... ⚪ No signal
+[255/258] DVN     ... 📊 Monitor S:90
+[256/258] CRM     ... ⚪ No signal
+[257/258] DIS     ... ⚪ No signal
+[258/258] ABBV    ... ⚪ No signal
+
+================================================================================
+FILTER SUMMARY
+================================================================================
+  Insufficient Data: 2
+  Low Price: 1
+  Low Volume: 10
+  Relative Strength: 1
+  Liquidity: 1
+  Mtf Mismatch: 1
+  Low Quality: 1
+================================================================================
+
+
+================================================================================
+📊 PROFESSIONAL SUPERTREND SCANNER REPORT v5.0 COMPLETE
+Generated: 2026-03-25 18:00:42
+Market Regime: NEUTRAL
+Signals: 0 BUY | 0 SELL
+Reversals: 39 total | 16 high-confidence
+Patterns: 55 total | 32 high-confidence
+================================================================================
+
+💪 STRONG POSITIONS
+--------------------------------------------------------------------------------
+SLB      $   52.20 | S:100/100 | 🔄1 | 📐2
+PLTR     $  156.36 | S:100/100 | 🔄2 | 📐3
+MGM      $   37.02 | S:100/100 | 📐2
+DOW      $   39.14 | S:100/100
+BITO     $    9.73 | S:100/100 | 🔄1 | 📐2
+T        $   29.03 | S:100/100 | 📐1
+APD      $  287.63 | S:100/100 | 🔄3 | 📐1
+CTVA     $   81.88 | S:100/100 | 🔄2
+UNG      $   11.83 | S: 90/100 | 📐1
+TJX      $  159.38 | S: 90/100 | 🔄2 | 📐3
+
+================================================================================
+SUMMARY: 0 BUY | 0 SELL | 44 Monitor
+Reversals: 39 | Patterns: 55
+================================================================================
+✅ CSV: logs/professional_signals_20260325_180042.csv
+✅ Email sent
+✅ Report: logs/professional_report_20260325_180042.txt
+
+✅ Professional scan v5.0 complete!
+

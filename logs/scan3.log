@@ -1,0 +1,316 @@
+
+================================================================================
+🎯 SMART MONEY CONCEPTS (SMC) STOCK SCANNER
+Based on LuxAlgo's SMC TradingView Indicator
+================================================================================
+
+📊 SMC FEATURES:
+  • Market Structure (BOS & CHoCH)
+  • Order Blocks (Institutional Zones)
+  • Fair Value Gaps (Imbalances)
+  • Equal Highs/Lows (Liquidity)
+  • Premium/Discount Zones
+
+================================================================================
+
+✓ Loaded 171 symbols from symbols_large_cap_stocks.csv
+✓ Loaded 87 symbols from symbols_top_etfs.csv
+✓ Loaded 258 symbols
+
+
+================================================================================
+🎯 SMART MONEY CONCEPTS (SMC) SCANNER
+Scanning 258 symbols...
+================================================================================
+
+[1/258] Scanning MCD     ... ⚪ No structure
+[2/258] Scanning ANET    ... ⚪ No structure
+[3/258] Scanning VLO     ... ⚪ No structure
+[4/258] Scanning V       ... ⚪ No structure
+[5/258] Scanning ADBE    ... ⚪ No structure
+[6/258] Scanning NFLX    ... ⚪ No structure
+[7/258] Scanning COST    ... ⚪ No structure
+[8/258] Scanning VZ      ... ⚪ No structure
+[9/258] Scanning OXY     ... ⚪ No structure
+[10/258] Scanning TJX     ... ⚪ No structure
+[11/258] Scanning EWU     ... ⚪ No structure
+[12/258] Scanning MTUM    ... ⚪ No structure
+[13/258] Scanning DD      ... ⚪ No structure
+[14/258] Scanning BNDX    ... ⚪ No structure
+[15/258] Scanning UNG     ... ⚪ No structure
+[16/258] Scanning IYR     ... ⚪ No structure
+[17/258] Scanning XLK     ... ⚪ No structure
+[18/258] Scanning XOM     ... ⚪ No structure
+[19/258] Scanning IWB     ... ⚪ No structure
+[20/258] Scanning FXI     ... ⚪ No structure
+[21/258] Scanning VHVG.L  ... ⚠️ Filtered
+[22/258] Scanning AON     ... ⚪ No structure
+[23/258] Scanning UNH     ... ⚪ No structure
+[24/258] Scanning SHW     ... ⚪ No structure
+[25/258] Scanning XLU     ... ⚪ No structure
+[26/258] Scanning SMH     ... ⚪ No structure
+[27/258] Scanning BND     ... ⚪ No structure
+[28/258] Scanning ARKK    ... ⚪ No structure
+[29/258] Scanning HLT     ... ⚪ No structure
+[30/258] Scanning EEM     ... ⚪ No structure
+[31/258] Scanning IITU.L  ... ⚠️ Filtered
+[32/258] Scanning ABBV    ... ⚪ No structure
+[33/258] Scanning DLR     ... ⚪ No structure
+[34/258] Scanning JPM     ... ⚪ No structure
+[35/258] Scanning GDXJ    ... ⚪ No structure
+[36/258] Scanning EOG     ... ⚪ No structure
+[37/258] Scanning CAT     ... ⚪ No structure
+[38/258] Scanning QQQ     ... ⚪ No structure
+[39/258] Scanning IWDA.L  ... ⚪ No structure
+[40/258] Scanning USB     ... ⚪ No structure
+[41/258] Scanning ABT     ... ⚪ No structure
+[42/258] Scanning IWN     ... ⚪ No structure
+[43/258] Scanning TRV     ... ⚪ No structure
+[44/258] Scanning CMG     ... ⚪ No structure
+[45/258] Scanning CL      ... ⚪ No structure
+[46/258] Scanning REGN    ... ⚪ No structure
+[47/258] Scanning C       ... ⚪ No structure
+[48/258] Scanning ZTS     ... ⚪ No structure
+[49/258] Scanning NVDA    ... ⚪ No structure
+[50/258] Scanning LOW     ... ⚪ No structure
+[51/258] Scanning LLY     ... ⚪ No structure
+[52/258] Scanning SCHD    ... ⚪ No structure
+[53/258] Scanning YUM     ... ⚪ No structure
+[54/258] Scanning WSML.L  ... ⚪ No structure
+[55/258] Scanning ABNB    ... ⚪ No structure
+[56/258] Scanning SPY     ... ⚪ No structure
+[57/258] Scanning VIG     ... ⚪ No structure
+[58/258] Scanning ROST    ... ⚪ No structure
+[59/258] Scanning BAC     ... ⚪ No structure
+[60/258] Scanning VUAG.L  ... ⚠️ Filtered
+[61/258] Scanning META    ... ⚪ No structure
+[62/258] Scanning UNP     ... ⚪ No structure
+[63/258] Scanning CRWD    ... ⚪ No structure
+[64/258] Scanning CCI     ... ⚪ No structure
+[65/258] Scanning AAL     ... ⚪ No structure
+[66/258] Scanning MAR     ... ⚪ No structure
+[67/258] Scanning DVN     ... ⚪ No structure
+[68/258] Scanning PG      ... ⚪ No structure
+[69/258] Scanning PLD     ... ⚪ No structure
+[70/258] Scanning CSCO    ... ⚪ No structure
+[71/258] Scanning MO      ... ⚪ No structure
+[72/258] Scanning RSG     ... ⚪ No structure
+[73/258] Scanning TXN     ... ⚪ No structure
+[74/258] Scanning LIN     ... ⚪ No structure
+[75/258] Scanning KO      ... ⚪ No structure
+[76/258] Scanning LQD     ... ⚪ No structure
+[77/258] Scanning DIS     ... ⚪ No structure
+[78/258] Scanning XLV     ... ⚪ No structure
+[79/258] Scanning KRE     ... ⚪ No structure
+[80/258] Scanning MS      ... ⚪ No structure
+[81/258] Scanning TGT     ... ⚪ No structure
+[82/258] Scanning USMV    ... ⚪ No structure
+[83/258] Scanning AIG     ... ⚪ No structure
+[84/258] Scanning EWG     ... ⚪ No structure
+[85/258] Scanning INRG.L  ... ⚠️ Filtered
+[86/258] Scanning CMCSA   ... ⚪ No structure
+[87/258] Scanning PNC     ... ⚪ No structure
+[88/258] Scanning ALL     ... ⚪ No structure
+[89/258] Scanning LVS     ... ⚪ No structure
+[90/258] Scanning XBI     ... ⚪ No structure
+[91/258] Scanning SAP     ... ⚪ No structure
+[92/258] Scanning ETN     ... ⚪ No structure
+[93/258] Scanning IGLT.L  ... ⚪ No structure
+[94/258] Scanning AEP     ... ⚪ No structure
+[95/258] Scanning MOS     ... ⚪ No structure
+[96/258] Scanning GM      ... ⚪ No structure
+[97/258] Scanning USO     ... ⚪ No structure
+[98/258] Scanning PEP     ... ⚪ No structure
+[99/258] Scanning WFC     ... ⚪ No structure
+[100/258] Scanning INTC    ... ⚪ No structure
+[101/258] Scanning ALB     ... ⚪ No structure
+[102/258] Scanning UAL     ... ⚪ No structure
+[103/258] Scanning NOW     ... ⚪ No structure
+[104/258] Scanning CSPX.L  ... ⚠️ Filtered
+[105/258] Scanning ORCL    ... ⚪ No structure
+[106/258] Scanning MDLZ    ... ⚪ No structure
+[107/258] Scanning SNOW    ... ⚪ No structure
+[108/258] Scanning DIA     ... ⚪ No structure
+[109/258] Scanning TMO     ... ⚪ No structure
+[110/258] Scanning IEEM.L  ... ⚠️ Filtered
+[111/258] Scanning HAL     ... ⚪ No structure
+[112/258] Scanning ISF.L   ... ⚪ No structure
+[113/258] Scanning BMY     ... ⚪ No structure
+[114/258] Scanning SO      ... ⚪ No structure
+[115/258] Scanning PCAR    ... ⚪ No structure
+[116/258] Scanning DUK     ... ⚪ No structure
+[117/258] Scanning F       ... ⚪ No structure
+[118/258] Scanning XLY     ... ⚪ No structure
+[119/258] Scanning SCHW    ... ⚪ No structure
+[120/258] Scanning IAU     ... ⚪ No structure
+[121/258] Scanning VMC     ... ⚪ No structure
+[122/258] Scanning ECL     ... ⚪ No structure
+[123/258] Scanning CRM     ... ⚪ No structure
+[124/258] Scanning INDA    ... ⚪ No structure
+[125/258] Scanning VTI     ... ⚪ No structure
+[126/258] Scanning CF      ... ⚪ No structure
+[127/258] Scanning XLP     ... ⚪ No structure
+[128/258] Scanning MSFT    ... ⚪ No structure
+[129/258] Scanning T       ... ⚪ No structure
+[130/258] Scanning APA     ... ⚪ No structure
+[131/258] Scanning EMIM.L  ... ⚪ No structure
+[132/258] Scanning NEM     ... ⚪ No structure
+[133/258] Scanning VXUS    ... ⚪ No structure
+[134/258] Scanning PFE     ... ⚪ No structure
+[135/258] Scanning CVX     ... ⚪ No structure
+[136/258] Scanning GS      ... ⚪ No structure
+[137/258] Scanning BA      ... ⚪ No structure
+[138/258] Scanning BITO    ... ⚪ No structure
+[139/258] Scanning JNJ     ... ⚪ No structure
+[140/258] Scanning PGR     ... ⚪ No structure
+[141/258] Scanning CARR    ... ⚪ No structure
+[142/258] Scanning O       ... ⚪ No structure
+[143/258] Scanning MLM     ... ⚪ No structure
+[144/258] Scanning VWO     ... ⚪ No structure
+[145/258] Scanning TAN     ... ⚪ No structure
+[146/258] Scanning CSX     ... ⚪ No structure
+[147/258] Scanning SOXX    ... ⚪ No structure
+[148/258] Scanning TLT     ... ⚪ No structure
+[149/258] Scanning TMUS    ... ⚪ No structure
+[150/258] Scanning IWP     ... ⚪ No structure
+[151/258] Scanning VUSA.L  ... ⚪ No structure
+[152/258] Scanning QCOM    ... ⚪ No structure
+[153/258] Scanning EQIX    ... ⚪ No structure
+[154/258] Scanning DBC     ... ⚪ No structure
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: SPR"}}}
+$SPR: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['SPR']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$MMC: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MMC']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+[155/258] Scanning GILD    ... ⚪ No structure
+[156/258] Scanning OTIS    ... ⚪ No structure
+[157/258] Scanning CB      ... ⚪ No structure
+[158/258] Scanning EMR     ... ⚪ No structure
+[159/258] Scanning XLI     ... ⚪ No structure
+[160/258] Scanning NKE     ... ⚪ No structure
+[161/258] Scanning NSC     ... ⚪ No structure
+[162/258] Scanning FANG    ... ⚪ No structure
+[163/258] Scanning DGRO    ... ⚪ No structure
+[164/258] Scanning IWR     ... ⚪ No structure
+[165/258] Scanning VUKE.L  ... ⚠️ Filtered
+[166/258] Scanning SHY     ... ⚪ No structure
+[167/258] Scanning MA      ... ⚪ No structure
+[168/258] Scanning XLB     ... ⚪ No structure
+[169/258] Scanning CTVA    ... ⚪ No structure
+[170/258] Scanning SLV     ... ⚪ No structure
+[171/258] Scanning MRK     ... ⚪ No structure
+[172/258] Scanning SLB     ... ⚪ No structure
+[173/258] Scanning COP     ... ⚪ No structure
+[174/258] Scanning IDJG.L  ... ⚠️ Filtered
+[175/258] Scanning BRK-B   ... ⚪ No structure
+[176/258] Scanning PSX     ... ⚪ No structure
+[177/258] Scanning SBUX    ... ⚪ No structure
+[178/258] Scanning XLRE    ... ⚪ No structure
+[179/258] Scanning MET     ... ⚪ No structure
+[180/258] Scanning FDX     ... ⚪ No structure
+[181/258] Scanning AMD     ... ⚪ No structure
+[182/258] Scanning MGM     ... ⚪ No structure
+[183/258] Scanning EQQQ.L  ... ⚠️ Filtered
+[184/258] Scanning PLTR    ... ⚪ No structure
+[185/258] Scanning BKNG    ... ⚪ No structure
+[186/258] Scanning EXC     ... ⚪ No structure
+[187/258] Scanning VRTX    ... ⚪ No structure
+[188/258] Scanning MDT     ... ⚪ No structure
+[189/258] Scanning IBM     ... ⚪ No structure
+[190/258] Scanning FCX     ... ⚪ No structure
+[191/258] Scanning GOOGL   ... ⚪ No structure
+[192/258] Scanning CMI     ... ⚪ No structure
+[193/258] Scanning WM      ... ⚪ No structure
+[194/258] Scanning PH      ... ⚪ No structure
+[195/258] Scanning XOP     ... ⚪ No structure
+[196/258] Scanning DHR     ... ⚪ No structure
+[197/258] Scanning EWJ     ... ⚪ No structure
+[198/258] Scanning DOW     ... ⚪ No structure
+[199/258] Scanning PANW    ... ⚪ No structure
+[200/258] Scanning ROK     ... ⚪ No structure
+[201/258] Scanning QUAL    ... ⚪ No structure
+[202/258] Scanning MPC     ... ⚪ No structure
+[203/258] Scanning XLF     ... ⚪ No structure
+[204/258] Scanning AMZN    ... ⚪ No structure
+[205/258] Scanning GLD     ... ⚪ No structure
+[206/258] Scanning APD     ... ⚪ No structure
+[207/258] Scanning XLE     ... ⚪ No structure
+[208/258] Scanning SPG     ... ⚪ No structure
+[209/258] Scanning HYG     ... ⚪ No structure
+[210/258] Scanning VNQ     ... ⚪ No structure
+[211/258] Scanning VWRL.L  ... ⚠️ Filtered
+[212/258] Scanning D       ... ⚪ No structure
+[213/258] Scanning SPR     ... ⚠️ Insufficient data
+[214/258] Scanning WYNN    ... ⚪ No structure
+[215/258] Scanning LUV     ... ⚪ No structure
+[216/258] Scanning BLK     ... ⚪ No structure
+[217/258] Scanning VT      ... ⚪ No structure
+[218/258] Scanning AGGG.L  ... ⚠️ Filtered
+[219/258] Scanning AVGO    ... ⚪ No structure
+[220/258] Scanning BIIB    ... ⚪ No structure
+[221/258] Scanning ITW     ... ⚪ No structure
+[222/258] Scanning NEE     ... ⚪ No structure
+[223/258] Scanning AXP     ... ⚪ No structure
+[224/258] Scanning DE      ... ⚪ No structure
+[225/258] Scanning TIP     ... ⚪ No structure
+[226/258] Scanning SRE     ... ⚪ No structure
+[227/258] Scanning URA     ... ⚪ No structure
+[228/258] Scanning TSLA    ... ⚪ No structure
+[229/258] Scanning RTX     ... ⚪ No structure
+[230/258] Scanning LMT     ... ⚪ No structure
+[231/258] Scanning PM      ... ⚪ No structure
+[232/258] Scanning VOO     ... ⚪ No structure
+[233/258] Scanning IWM     ... ⚪ No structure
+[234/258] Scanning VWRP.L  ... ⚪ No structure
+[235/258] Scanning HON     ... ⚪ No structure
+[236/258] Scanning GE      ... ⚪ No structure
+[237/258] Scanning ISRG    ... ⚪ No structure
+[238/258] Scanning PSA     ... ⚪ No structure
+[239/258] Scanning WMT     ... ⚪ No structure
+[240/258] Scanning IEF     ... ⚪ No structure
+[241/258] Scanning GDX     ... ⚪ No structure
+[242/258] Scanning MMM     ... ⚪ No structure
+[243/258] Scanning IWD     ... ⚪ No structure
+[244/258] Scanning AAPL    ... ⚪ No structure
+[245/258] Scanning IWF     ... ⚪ No structure
+[246/258] Scanning EL      ... ⚪ No structure
+[247/258] Scanning WELL    ... ⚪ No structure
+[248/258] Scanning SGLN.L  ... ⚪ No structure
+[249/258] Scanning AMT     ... ⚪ No structure
+[250/258] Scanning UPS     ... ⚪ No structure
+[251/258] Scanning IVV     ... ⚪ No structure
+[252/258] Scanning ICLN    ... ⚪ No structure
+[253/258] Scanning VEA     ... ⚪ No structure
+[254/258] Scanning DAL     ... ⚪ No structure
+[255/258] Scanning HD      ... ⚪ No structure
+[256/258] Scanning VGK     ... ⚪ No structure
+[257/258] Scanning MMC     ... ⚠️ Insufficient data
+[258/258] Scanning AMGN    ... ⚪ No structure
+
+================================================================================
+🎯 SMART MONEY CONCEPTS (SMC) SCANNER REPORT
+Generated: 2026-03-25 18:00:35
+Total Signals: 0 STRONG BUY | 0 BUY | 0 WATCH
+================================================================================
+
+================================================================================
+📊 SUMMARY: 0 STRONG BUY | 0 BUY | 0 WATCH
+
+💡 SMC LEGEND:
+  BOS = Break of Structure (trend continuation)
+  CHoCH = Change of Character (potential reversal)
+  OB = Order Block (institutional order zone)
+  FVG = Fair Value Gap (imbalance zone)
+  EQH/EQL = Equal Highs/Lows (liquidity pool)
+================================================================================
+
+📧 Preparing email...
+✅ Email sent to roshanraviraj89@gmail.com, roshanraviraj@yahoo.com
+✅ Report saved: logs/smc_report_20260325_180035.txt
+
+✅ SMC scan complete!
+

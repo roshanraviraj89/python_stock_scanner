@@ -1,0 +1,173 @@
+symbol	sector	market_cap_tier
+AAPL	Technology	Mega
+MSFT	Technology	Mega
+NVDA	Technology	Mega
+AMZN	Consumer Discretionary	Mega
+GOOGL	Communication Services	Mega
+META	Communication Services	Mega
+TSLA	Consumer Discretionary	Mega
+BRK-B	Financials	Mega
+JPM	Financials	Mega
+V	Financials	Mega
+MA	Financials	Mega
+UNH	Healthcare	Mega
+XOM	Energy	Mega
+LLY	Healthcare	Mega
+AVGO	Technology	Large
+COST	Consumer Staples	Large
+PEP	Consumer Staples	Large
+KO	Consumer Staples	Large
+HD	Consumer Discretionary	Large
+MRK	Healthcare	Large
+ABBV	Healthcare	Large
+CVX	Energy	Large
+WMT	Consumer Staples	Mega
+BAC	Financials	Large
+ORCL	Technology	Large
+CRM	Technology	Large
+ADBE	Technology	Large
+NFLX	Communication Services	Large
+AMD	Technology	Large
+INTC	Technology	Large
+TMO	Healthcare	Large
+MCD	Consumer Discretionary	Large
+DIS	Communication Services	Large
+NKE	Consumer Discretionary	Large
+PFE	Healthcare	Large
+ABT	Healthcare	Large
+DHR	Healthcare	Large
+UPS	Industrials	Large
+LIN	Materials	Large
+TXN	Technology	Large
+PM	Consumer Staples	Large
+LOW	Consumer Discretionary	Large
+CSCO	Technology	Large
+SAP	Technology	Large
+IBM	Technology	Large
+QCOM	Technology	Large
+WFC	Financials	Large
+C	Financials	Large
+GS	Financials	Large
+MS	Financials	Large
+BLK	Financials	Large
+SCHW	Financials	Large
+AXP	Financials	Large
+PNC	Financials	Large
+USB	Financials	Large
+BMY	Healthcare	Large
+MDT	Healthcare	Large
+AMGN	Healthcare	Large
+COP	Energy	Large
+SLB	Energy	Large
+EOG	Energy	Large
+HAL	Energy	Large
+SBUX	Consumer Discretionary	Large
+BKNG	Consumer Discretionary	Large
+TJX	Consumer Discretionary	Large
+PG	Consumer Staples	Large
+CL	Consumer Staples	Large
+MO	Consumer Staples	Large
+CAT	Industrials	Large
+DE	Industrials	Large
+GE	Industrials	Large
+BA	Industrials	Large
+RTX	Industrials	Large
+LMT	Industrials	Large
+HON	Industrials	Large
+APD	Materials	Large
+FCX	Materials	Large
+NEM	Materials	Large
+DD	Materials	Large
+ECL	Materials	Large
+NEE	Utilities	Large
+DUK	Utilities	Large
+SO	Utilities	Large
+EXC	Utilities	Large
+AEP	Utilities	Large
+PLD	Real Estate	Large
+AMT	Real Estate	Large
+O	Real Estate	Large
+SPG	Real Estate	Large
+EQIX	Real Estate	Large
+DLR	Real Estate	Large
+JNJ	Healthcare	Mega
+TMUS	Communication Services	Large
+VZ	Communication Services	Large
+T	Communication Services	Large
+CMCSA	Communication Services	Large
+NOW	Technology	Large
+PANW	Technology	Large
+CRWD	Technology	Large
+ANET	Technology	Large
+SNOW	Technology	Large
+PLTR	Technology	Large
+TGT	Consumer Discretionary	Large
+ABNB	Consumer Discretionary	Large
+GILD	Healthcare	Large
+REGN	Healthcare	Large
+VRTX	Healthcare	Large
+ISRG	Healthcare	Large
+BIIB	Healthcare	Large
+ZTS	Healthcare	Large
+MDLZ	Consumer Staples	Large
+EL	Consumer Staples	Large
+CCI	Real Estate	Large
+WELL	Real Estate	Large
+PSA	Real Estate	Large
+SRE	Utilities	Large
+D	Utilities	Large
+AIG	Financials	Large
+MMC	Financials	Large
+CB	Financials	Large
+TRV	Financials	Large
+MET	Financials	Large
+ALL	Financials	Large
+PGR	Financials	Large
+AON	Financials	Large
+EMR	Industrials	Large
+ITW	Industrials	Large
+MMM	Industrials	Large
+UNP	Industrials	Large
+NSC	Industrials	Large
+CSX	Industrials	Large
+FDX	Industrials	Large
+LUV	Industrials	Large
+AAL	Industrials	Large
+DAL	Industrials	Large
+UAL	Industrials	Large
+SHW	Materials	Large
+CTVA	Materials	Large
+DOW	Materials	Large
+VMC	Materials	Large
+MLM	Materials	Large
+MPC	Energy	Large
+VLO	Energy	Large
+PSX	Energy	Large
+OXY	Energy	Large
+FANG	Energy	Large
+DVN	Energy	Large
+APA	Energy	Large
+MOS	Materials	Large
+CF	Materials	Large
+ALB	Materials	Large
+CARR	Industrials	Large
+OTIS	Industrials	Large
+WM	Industrials	Large
+RSG	Industrials	Large
+ROK	Industrials	Large
+PCAR	Industrials	Large
+CMI	Industrials	Large
+ETN	Industrials	Large
+PH	Industrials	Large
+SPR	Industrials	Large
+ROST	Consumer Discretionary	Large
+YUM	Consumer Discretionary	Large
+CMG	Consumer Discretionary	Large
+MAR	Consumer Discretionary	Large
+HLT	Consumer Discretionary	Large
+LVS	Consumer Discretionary	Large
+WYNN	Consumer Discretionary	Large
+MGM	Consumer Discretionary	Large
+F	Consumer Discretionary	Large
+GM	Consumer Discretionary	Large
+

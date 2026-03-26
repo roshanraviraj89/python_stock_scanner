@@ -1,0 +1,697 @@
+
+================================================================================
+🚀 ENHANCED AGGRESSIVE SUPERTREND SCANNER v2.0
+With Sideways Market Filter & Auto Log Cleanup
+================================================================================
+
+🗑️  Deleted old log: aggressive_report_20260318_060036.txt
+🗑️  Deleted old log: aggressive_supertrend_signals_20260318_060036.csv
+✅ Cleaned up 2 old log files (>7 days)
+✓ Loaded 171 symbols from symbols_large_cap_stocks.csv
+✓ Loaded 87 symbols from symbols_top_etfs.csv
+✓ Loaded 258 symbols
+
+✓ Found previous report: aggressive_report_20260325_060033.txt
+  → Will track signal changes
+
+
+================================================================================
+🚀 ENHANCED AGGRESSIVE SUPERTREND SCANNER
+Scanning 258 symbols...
+✅ Sideways market filter: ENABLED
+================================================================================
+
+[1/258] Scanning PG      ... ⚪ No signal
+[2/258] Scanning KO      ... ⚪ No signal
+[3/258] Scanning CVX     ... 📊 Monitor (S:80)
+[4/258] Scanning SPG     ... ⚪ No signal
+[5/258] Scanning REGN    ... 📊 Monitor (S:85)
+[6/258] Scanning SLB     ... 📊 Monitor (S:100)
+[7/258] Scanning BNDX    ... ⚪ No signal
+[8/258] Scanning CL      ... ⚪ No signal
+[9/258] Scanning GDXJ    ... ⚪ No signal
+[10/258] Scanning IITU.L  ... ⚠️ Filtered
+[11/258] Scanning AMD     ... ✅ BUY (Q:55 S:100)
+  └─ Filtered: Low volume (1.1x)
+[12/258] Scanning BA      ... ⚪ No signal
+[13/258] Scanning MDLZ    ... ⚪ No signal
+[14/258] Scanning CTVA    ... 📊 Monitor (S:100)
+[15/258] Scanning WMT     ... ⚪ No signal
+[16/258] Scanning WM      ... ⚪ No signal
+[17/258] Scanning BMY     ... ⚪ No signal
+[18/258] Scanning TGT     ... 📊 Monitor (S:75)
+[19/258] Scanning MA      ... ⚪ No signal
+[20/258] Scanning CRWD    ... 📊 Monitor (S:70)
+[21/258] Scanning NFLX    ... 📊 Monitor (S:65)
+[22/258] Scanning ALL     ... 📊 Monitor (S:75)
+[23/258] Scanning BRK-B   ... ⚪ No signal
+[24/258] Scanning ROST    ... 📊 Monitor (S:90)
+[25/258] Scanning LVS     ... ⚪ No signal
+[26/258] Scanning XLRE    ... ⚪ No signal
+[27/258] Scanning NOW     ... ⚪ No signal
+[28/258] Scanning NEM     ... ⚪ No signal
+[29/258] Scanning INDA    ... ⚪ No signal
+[30/258] Scanning TMUS    ... 📊 Monitor (S:75)
+[31/258] Scanning QUAL    ... ⚪ No signal
+[32/258] Scanning CCI     ... ⚪ No signal
+[33/258] Scanning SCHW    ... ⚪ No signal
+[34/258] Scanning INRG.L  ... ⚠️ Filtered
+[35/258] Scanning VUKE.L  ... ⚠️ Filtered
+[36/258] Scanning URA     ... ⚪ No signal
+[37/258] Scanning XBI     ... ⚪ No signal
+[38/258] Scanning AXP     ... ⚪ No signal
+[39/258] Scanning DLR     ... 📊 Monitor (S:90)
+[40/258] Scanning UNH     ... ⚪ No signal
+[41/258] Scanning JNJ     ... ⚪ No signal
+[42/258] Scanning IAU     ... ⚪ No signal
+[43/258] Scanning BND     ... ⚪ No signal
+[44/258] Scanning IWF     ... ⚪ No signal
+[45/258] Scanning VUSA.L  ... ⚪ No signal
+[46/258] Scanning IBM     ... ⚪ No signal
+[47/258] Scanning VMC     ... ⚪ No signal
+[48/258] Scanning IWN     ... ⚪ No signal
+[49/258] Scanning XLV     ... ⚪ No signal
+[50/258] Scanning MCD     ... ⚪ No signal
+[51/258] Scanning VRTX    ... ⚪ No signal
+[52/258] Scanning PCAR    ... ⚪ No signal
+[53/258] Scanning NVDA    ... ⚪ No signal
+[54/258] Scanning WYNN    ... ⚪ No signal
+[55/258] Scanning AVGO    ... ⚪ No signal
+[56/258] Scanning APA     ... 📊 Monitor (S:90)
+[57/258] Scanning PSX     ... 📊 Monitor (S:90)
+[58/258] Scanning D       ... ⚪ No signal
+[59/258] Scanning AEP     ... ⚪ No signal
+[60/258] Scanning PANW    ... 🔴 SELL (Q:45)
+  └─ Filtered: Low volume (0.4x)
+[61/258] Scanning GILD    ... ⚪ No signal
+[62/258] Scanning EEM     ... ⚪ No signal
+[63/258] Scanning NSC     ... ⚪ No signal
+[64/258] Scanning ANET    ... ⚪ No signal
+[65/258] Scanning ITW     ... ⚪ No signal
+[66/258] Scanning VHVG.L  ... ⚠️ Filtered
+[67/258] Scanning DBC     ... 📊 Monitor (S:80)
+[68/258] Scanning SHY     ... ⚪ No signal
+[69/258] Scanning PFE     ... 📊 Monitor (S:90)
+[70/258] Scanning XLY     ... ⚪ No signal
+[71/258] Scanning MMM     ... ⚪ No signal
+[72/258] Scanning NKE     ... ⚪ No signal
+[73/258] Scanning IDJG.L  ... ⚠️ Filtered
+[74/258] Scanning TXN     ... ⚪ No signal
+[75/258] Scanning SAP     ... ⚪ No signal
+[76/258] Scanning PSA     ... ⚪ No signal
+[77/258] Scanning VLO     ... 📊 Monitor (S:90)
+[78/258] Scanning GS      ... ⚪ No signal
+[79/258] Scanning SO      ... ⚪ No signal
+[80/258] Scanning ARKK    ... ⚪ No signal
+[81/258] Scanning PEP     ... ⚪ No signal
+[82/258] Scanning APD     ... 📊 Monitor (S:100)
+[83/258] Scanning HAL     ... 📊 Monitor (S:90)
+[84/258] Scanning LLY     ... ⚪ No signal
+[85/258] Scanning BIIB    ... 📊 Monitor (S:85)
+[86/258] Scanning MDT     ... ⚪ No signal
+[87/258] Scanning PGR     ... ⚪ No signal
+[88/258] Scanning UPS     ... ⚪ No signal
+[89/258] Scanning CARR    ... ⚪ No signal
+[90/258] Scanning HON     ... ⚪ No signal
+[91/258] Scanning GM      ... ⚪ No signal
+[92/258] Scanning DGRO    ... ⚪ No signal
+[93/258] Scanning EWJ     ... ⚪ No signal
+[94/258] Scanning FDX     ... ⚪ No signal
+[95/258] Scanning XOM     ... 📊 Monitor (S:90)
+[96/258] Scanning VWO     ... ⚪ No signal
+[97/258] Scanning MRK     ... ⚪ No signal
+[98/258] Scanning VWRL.L  ... ⚠️ Filtered
+[99/258] Scanning COP     ... 📊 Monitor (S:80)
+[100/258] Scanning GE      ... ⚪ No signal
+[101/258] Scanning MPC     ... 📊 Monitor (S:80)
+[102/258] Scanning SOXX    ... ⚪ No signal
+[103/258] Scanning META    ... ⚪ No signal
+[104/258] Scanning GOOGL   ... ⚪ No signal
+[105/258] Scanning LUV     ... ⚪ No signal
+[106/258] Scanning GLD     ... ⚪ No signal
+[107/258] Scanning IVV     ... ⚪ No signal
+[108/258] Scanning PM      ... ⚪ No signal
+[109/258] Scanning AMGN    ... ⚪ No signal
+[110/258] Scanning SPR     ... ⚠️ Insufficient data
+[111/258] Scanning CAT     ... ⚪ No signal
+[112/258] Scanning DIS     ... ⚪ No signal
+[113/258] Scanning DIA     ... ⚪ No signal
+[114/258] Scanning CSCO    ... ⚪ No signal
+[115/258] Scanning MO      ... ⚪ No signal
+[116/258] Scanning XLU     ... ⚪ No signal
+[117/258] Scanning GDX     ... ⚪ No signal
+[118/258] Scanning VNQ     ... ⚪ No signal
+[119/258] Scanning IEEM.L  ... ⚠️ Filtered
+[120/258] Scanning DD      ... ⚪ No signal
+[121/258] Scanning WSML.L  ... ⚪ No signal
+[122/258] Scanning VEA     ... ⚪ No signal
+[123/258] Scanning IWD     ... ⚪ No signal
+[124/258] Scanning USB     ... ⚪ No signal
+[125/258] Scanning AAL     ... ⚪ No signal
+[126/258] Scanning NEE     ... 📊 Monitor (S:85)
+[127/258] Scanning LIN     ... 📊 Monitor (S:85)
+[128/258] Scanning BKNG    ... 📊 Monitor (S:90)
+[129/258] Scanning VGK     ... ⚪ No signal
+[130/258] Scanning USO     ... 📊 Monitor (S:80)
+[131/258] Scanning INTC    ... ⚪ No signal
+[132/258] Scanning ROK     ... ⚪ No signal
+[133/258] Scanning AON     ... ⚪ No signal
+[134/258] Scanning DVN     ... 📊 Monitor (S:90)
+[135/258] Scanning PLTR    ... 📊 Monitor (S:100)
+[136/258] Scanning AAPL    ... ⚪ No signal
+[137/258] Scanning ABBV    ... ⚪ No signal
+[138/258] Scanning SBUX    ... ⚪ No signal
+[139/258] Scanning TJX     ... 📊 Monitor (S:90)
+[140/258] Scanning FCX     ... ⚪ No signal
+[141/258] Scanning VOO     ... ⚪ No signal
+[142/258] Scanning ZTS     ... ⚪ No signal
+[143/258] Scanning BITO    ... 📊 Monitor (S:100)
+[144/258] Scanning EL      ... ⚪ No signal
+[145/258] Scanning VIG     ... ⚪ No signal
+[146/258] Scanning XLB     ... ⚪ No signal
+[147/258] Scanning CMG     ... ⚪ No signal
+[148/258] Scanning IWM     ... ⚪ No signal
+[149/258] Scanning ABT     ... ⚪ No signal
+[150/258] Scanning DHR     ... ⚪ No signal
+[151/258] Scanning EOG     ... 📊 Monitor (S:90)
+[152/258] Scanning EXC     ... ⚪ No signal
+[153/258] Scanning DUK     ... ⚪ No signal
+[154/258] Scanning CB      ... ⚪ No signal
+[155/258] Scanning UAL     ... ⚪ No signal
+[156/258] Scanning USMV    ... ⚪ No signal
+[157/258] Scanning JPM     ... ⚪ No signal
+[158/258] Scanning VTI     ... ⚪ No signal
+[159/258] Scanning HYG     ... ⚪ No signal
+[160/258] Scanning CMCSA   ... ⚪ No signal
+[161/258] Scanning XLK     ... ⚪ No signal
+[162/258] Scanning BLK     ... ⚪ No signal
+[163/258] Scanning COST    ... 📊 Monitor (S:85)
+[164/258] Scanning AMZN    ... ⚪ No signal
+[165/258] Scanning TRV     ... 🔴 SELL (Q:45)
+  └─ Filtered: Low volume (0.4x)
+[166/258] Scanning XLP     ... ⚪ No signal
+[167/258] Scanning VUAG.L  ... ⚠️ Filtered
+[168/258] Scanning VT      ... ⚪ No signal
+[169/258] Scanning TLT     ... ⚪ No signal
+[170/258] Scanning AGGG.L  ... ⚠️ Filtered
+[171/258] Scanning TMO     ... ⚪ No signal
+[172/258] Scanning MOS     ... ⚪ No signal
+[173/258] Scanning CF      ... 📊 Monitor (S:80)
+[174/258] Scanning EQQQ.L  ... ⚠️ Filtered
+[175/258] Scanning HLT     ... ⚪ No signal
+[176/258] Scanning LMT     ... ⚪ No signal
+[177/258] Scanning XLI     ... ⚪ No signal
+[178/258] Scanning EWU     ... ⚪ No signal
+[179/258] Scanning PH      ... ⚪ No signal
+[180/258] Scanning YUM     ... ⚪ No signal
+[181/258] Scanning LOW     ... ⚪ No signal
+[182/258] Scanning ADBE    ... ⚪ No signal
+[183/258] Scanning MET     ... ⚪ No signal
+[184/258] Scanning PLD     ... ⚪ No signal
+[185/258] Scanning CSPX.L  ... ⚠️ Filtered
+[186/258] Scanning XLE     ... 📊 Monitor (S:90)
+[187/258] Scanning SRE     ... 📊 Monitor (S:90)
+[188/258] Scanning IYR     ... ⚪ No signal
+[189/258] Scanning DOW     ... 📊 Monitor (S:100)
+[190/258] Scanning VWRP.L  ... ⚪ No signal
+[191/258] Scanning WELL    ... ⚪ No signal
+[192/258] Scanning VXUS    ... ⚪ No signal
+[193/258] Scanning MTUM    ... ⚪ No signal
+[194/258] Scanning IGLT.L  ... ⚪ No signal
+[195/258] Scanning MSFT    ... ⚪ No signal
+[196/258] Scanning O       ... ⚪ No signal
+[197/258] Scanning FANG    ... 📊 Monitor (S:80)
+[198/258] Scanning EMIM.L  ... ⚪ No signal
+[199/258] Scanning QQQ     ... ⚪ No signal
+[200/258] Scanning F       ... ⚪ No signal
+[201/258] Scanning CRM     ... ⚪ No signal
+[202/258] Scanning WFC     ... ⚪ No signal
+[203/258] Scanning DAL     ... ⚪ No signal
+[204/258] Scanning IWB     ... ⚪ No signal
+[205/258] Scanning AMT     ... ⚪ No signal
+[206/258] Scanning T       ... 📊 Monitor (S:100)
+[207/258] Scanning RTX     ... ⚪ No signal
+[208/258] Scanning EQIX    ... 📊 Monitor (S:90)
+[209/258] Scanning MGM     ... 📊 Monitor (S:100)
+[210/258] Scanning EWG     ... ⚪ No signal
+[211/258] Scanning V       ... ⚪ No signal
+[212/258] Scanning ORCL    ... ⚪ No signal
+[213/258] Scanning LQD     ... ⚪ No signal
+[214/258] Scanning IWDA.L  ... ⚪ No signal
+[215/258] Scanning MAR     ... ⚪ No signal
+[216/258] Scanning EMR     ... ⚪ No signal
+[217/258] Scanning SCHD    ... ⚪ No signal
+[218/258] Scanning MS      ... ⚪ No signal
+[219/258] Scanning XLF     ... ⚪ No signal
+[220/258] Scanning ETN     ... ⚪ No signal
+[221/258] Scanning C       ... ⚪ No signal
+[222/258] Scanning RSG     ... ⚪ No signal
+[223/258] Scanning TIP     ... ⚪ No signal
+[224/258] Scanning SGLN.L  ... ✅ BUY (Q:45 S:90)
+  └─ Filtered: Low volume (0.9x)
+[225/258] Scanning MLM     ... ⚪ No signal
+[226/258] Scanning XOP     ... 📊 Monitor (S:90)
+[227/258] Scanning SPY     ... ⚪ No signal
+[228/258] Scanning UNP     ... ⚪ No signal
+[229/258] Scanning ABNB    ... 📊 Monitor (S:90)
+[230/258] Scanning ISRG    ... ⚪ No signal
+[231/258] Scanning AIG     ... ⚪ No signal
+[232/258] Scanning BAC     ... ⚪ No signal
+[233/258] Scanning OXY     ... 📊 Monitor (S:80)
+[234/258] Scanning ALB     ... ⚪ No signal
+[235/258] Scanning TSLA    ... ⚪ No signal
+[236/258] Scanning QCOM    ... ⚪ No signal
+[237/258] Scanning HD      ... ⚪ No signal
+[238/258] Scanning UNG     ... 📊 Monitor (S:90)
+[239/258] Scanning SHW     ... ⚪ No signal
+[240/258] Scanning FXI     ... ⚪ No signal
+[241/258] Scanning PNC     ... ⚪ No signal
+[242/258] Scanning DE      ... ⚪ No signal
+[243/258] Scanning SMH     ... ⚪ No signal
+[244/258] Scanning IWR     ... ⚪ No signal
+[245/258] Scanning SNOW    ... ⚪ No signal
+[246/258] Scanning MMC     ... ⚠️ Insufficient data
+[247/258] Scanning SLV     ... ⚪ No signal
+[248/258] Scanning IWP     ... ⚪ No signal
+[249/258] Scanning ICLN    ... ⚪ No signal
+[250/258] Scanning ISF.L   ... ⚪ No signal
+[251/258] Scanning CSX     ... ⚪ No signal
+[252/258] Scanning TAN     ... ⚪ No signal
+[253/258] Scanning ECL     ... ⚪ No signal
+[254/258] Scanning OTIS    ... ⚪ No signal
+[255/258] Scanning CMI     ... ⚪ No signal
+[256/258] Scanning KRE     ... ⚪ No signal
+[257/258] Scanning VZ      ... 📊 Monitor (S:85)
+[258/258] Scanning IEF     ... ⚪ No signal
+
+================================================================================
+📊 ENHANCED AGGRESSIVE SUPERTREND SCANNER REPORT
+Generated: 2026-03-25 18:00:37
+Total Signals: 0
+✅ Sideways Market Filter: ACTIVE
+================================================================================
+
+⚠️  SIGNAL CHANGES SINCE LAST SCAN
+--------------------------------------------------------------------------------
+
+🔴 DISAPPEARED SIGNALS (2):
+
+PANW:
+  Previous Strength: 90/100
+  Status: Removed from scanner
+  Reason: Signal strength fell below minimum threshold or trend reversed
+  ⚠️  ACTION: Check position manually - trend may be reversing!
+
+TRV:
+  Previous Strength: 60/100
+  Status: Removed from scanner
+  Reason: Signal strength fell below minimum threshold or trend reversed
+  ⚠️  ACTION: Check position manually - trend may be reversing!
+
+🔔 STRENGTH ALERTS (1):
+
+CRWD: Fell below 80% threshold
+  Was: 80/100 → Now: 70/100
+  Signal: MONITOR
+  ⚠️  ACTION: Monitor closely for exit signals
+
+================================================================================
+
+📌 POSITIONS TO MONITOR
+--------------------------------------------------------------------------------
+
+💪 STRONG POSITIONS (Strength ≥ 70):
+
+SLB: Price $52.20 | Strength: 100/100
+  📈 In uptrend
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $52.20
+    Support: $45.12
+    Status: Strong move (+15.7%)
+
+CTVA: Price $81.96 | Strength: 100/100
+  📈 In uptrend
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $81.96
+    Support: $75.91
+    Status: Approaching Tier 1 (+8.0%)
+
+APD: Price $287.76 | Strength: 100/100
+  📈 In uptrend
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $287.76
+    Support: $270.31
+    Status: Approaching Tier 1 (+6.5%)
+
+PLTR: Price $156.28 | Strength: 100/100
+  📈 In uptrend
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $156.28
+    Support: $140.22
+    Status: Strong move (+11.5%)
+
+BITO: Price $9.73 | Strength: 100/100
+  📈 In uptrend
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $9.73
+    Support: $9.06
+    Status: Approaching Tier 1 (+7.5%)
+
+DOW: Price $39.13 | Strength: 100/100
+  📈 In uptrend
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $39.13
+    Support: $33.78
+    Status: Strong move (+15.8%)
+
+T: Price $29.03 | Strength: 100/100
+  📈 In uptrend
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $29.03
+    Support: $27.14
+    Status: Approaching Tier 1 (+7.0%)
+
+MGM: Price $37.01 | Strength: 100/100
+  📈 In uptrend
+  Strength: 100/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $37.01
+    Support: $33.67
+    Status: Approaching Tier 1 (+9.9%)
+
+ROST: Price $215.16 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $215.16
+    Support: $201.94
+    Status: Approaching Tier 1 (+6.5%)
+
+DLR: Price $177.32 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $177.32
+    Support: $168.36
+    Status: Approaching Tier 1 (+5.3%)
+
+APA: Price $41.37 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $41.37
+    Support: $35.98
+    Status: Strong move (+15.0%)
+
+PSX: Price $180.54 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $180.54
+    Support: $165.43
+    Status: Approaching Tier 1 (+9.1%)
+
+PFE: Price $27.39 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $27.39
+    Support: $25.81
+    Status: Approaching Tier 1 (+6.1%)
+
+VLO: Price $235.67 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $235.67
+    Support: $218.94
+    Status: Approaching Tier 1 (+7.6%)
+
+HAL: Price $38.65 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $38.65
+    Support: $34.77
+    Status: Strong move (+11.2%)
+
+XOM: Price $163.95 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $163.95
+    Support: $151.83
+    Status: Approaching Tier 1 (+8.0%)
+
+BKNG: Price $4271.79 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $4271.79
+    Support: $4016.32
+    Status: Approaching Tier 1 (+6.4%)
+
+DVN: Price $50.24 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $50.24
+    Support: $45.96
+    Status: Approaching Tier 1 (+9.3%)
+
+TJX: Price $159.31 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $159.31
+    Support: $149.92
+    Status: Approaching Tier 1 (+6.3%)
+
+EOG: Price $142.65 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $142.65
+    Support: $132.88
+    Status: Approaching Tier 1 (+7.4%)
+
+XLE: Price $60.71 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $60.71
+    Support: $57.14
+    Status: Approaching Tier 1 (+6.2%)
+
+SRE: Price $95.71 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $95.71
+    Support: $89.85
+    Status: Approaching Tier 1 (+6.5%)
+
+EQIX: Price $969.90 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $969.90
+    Support: $914.48
+    Status: Approaching Tier 1 (+6.1%)
+
+XOP: Price $181.07 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $181.07
+    Support: $165.55
+    Status: Approaching Tier 1 (+9.4%)
+
+ABNB: Price $131.79 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $131.79
+    Support: $120.88
+    Status: Approaching Tier 1 (+9.0%)
+
+UNG: Price $11.83 | Strength: 90/100
+  📈 In uptrend
+  Strength: 90/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $11.83
+    Support: $11.18
+    Status: Approaching Tier 1 (+5.9%)
+
+REGN: Price $748.67 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $748.67
+    Support: $721.89
+    Status: Early stage (+3.7%)
+
+BIIB: Price $188.43 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $188.43
+    Support: $181.24
+    Status: Early stage (+4.0%)
+
+NEE: Price $91.54 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $91.54
+    Support: $87.85
+    Status: Early stage (+4.2%)
+
+LIN: Price $489.80 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $489.80
+    Support: $475.45
+    Status: Early stage (+3.0%)
+
+COST: Price $976.99 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $976.99
+    Support: $957.61
+    Status: Early stage (+2.0%)
+
+VZ: Price $50.61 | Strength: 85/100
+  📈 In uptrend
+  Strength: 85/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $50.61
+    Support: $48.31
+    Status: Early stage (+4.8%)
+
+CVX: Price $205.61 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $205.61
+    Support: $194.23
+    Status: Approaching Tier 1 (+5.9%)
+
+DBC: Price $28.06 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $28.06
+    Support: $26.59
+    Status: Approaching Tier 1 (+5.5%)
+
+COP: Price $129.34 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $129.34
+    Support: $119.95
+    Status: Approaching Tier 1 (+7.8%)
+
+MPC: Price $240.47 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $240.47
+    Support: $218.93
+    Status: Approaching Tier 1 (+9.8%)
+
+USO: Price $112.62 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $112.62
+    Support: $93.12
+    Status: Strong move (+20.9%)
+
+CF: Price $128.12 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $128.12
+    Support: $105.61
+    Status: Strong move (+21.3%)
+
+FANG: Price $195.41 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $195.41
+    Support: $179.40
+    Status: Approaching Tier 1 (+8.9%)
+
+OXY: Price $61.68 | Strength: 80/100
+  📈 In uptrend
+  Strength: 80/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $61.68
+    Support: $55.54
+    Status: Strong move (+11.0%)
+
+TGT: Price $115.98 | Strength: 75/100
+  📈 In uptrend
+  Strength: 75/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $115.98
+    Support: $110.61
+    Status: Early stage (+4.9%)
+
+ALL: Price $204.82 | Strength: 75/100
+  📈 In uptrend
+  Strength: 75/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $204.82
+    Support: $198.53
+    Status: Early stage (+3.2%)
+
+TMUS: Price $210.87 | Strength: 75/100
+  📈 In uptrend
+  Strength: 75/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $210.87
+    Support: $204.25
+    Status: Early stage (+3.2%)
+
+CRWD: Price $391.77 | Strength: 70/100
+  📈 In uptrend
+  Strength: 70/100
+  📋 ACTION PLAN IF HOLDING:
+    Current Price: $391.77
+    Support: $387.93
+    Status: Early stage (+1.0%)
+
+⚠️  WEAKENING POSITIONS (Strength 50-69):
+
+NFLX: Price $92.25 | Strength: 65/100 ⚠️
+  📉 Trend weakening but still above Supertrend
+  🔔 ALERT: Monitor closely - consider tightening stops
+  Current Stop: $88.48
+  RSI: 27.8
+
+================================================================================
+
+📊 SUMMARY: 0 BUY signals | 0 SELL signals
+⚠️  2 signals disappeared since last scan
+================================================================================
+✅ Signals saved to: logs/aggressive_supertrend_signals_20260325_180037.csv
+
+📧 Preparing email...
+✅ Email sent to roshanraviraj89@gmail.com, roshanraviraj@yahoo.com
+✅ Report saved: logs/aggressive_report_20260325_180037.txt
+
+✅ Scan complete!
+

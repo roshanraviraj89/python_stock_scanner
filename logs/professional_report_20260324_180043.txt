@@ -1,0 +1,48 @@
+================================================================================
+📊 PROFESSIONAL SUPERTREND SCANNER REPORT v5.0 COMPLETE
+Generated: 2026-03-24 18:00:43
+Market Regime: NEUTRAL
+Signals: 1 BUY | 0 SELL
+Reversals: 54 total | 31 high-confidence
+Patterns: 54 total | 27 high-confidence
+================================================================================
+
+🎯 BUY OPPORTUNITIES
+--------------------------------------------------------------------------------
+
+████████████████████████████████████████████████████████████
+🎯 SGLN.L: BUY @ $6400.00
+████████████████████████████████████████████████████████████
+
+📊 SIGNAL QUALITY:
+  • Quality: 55/100 | Strength: 90/100
+  • RS vs SPY: 1.04x
+  • Volume: 1.1x | RSI: 99.8
+
+🔄 REVERSAL SIGNALS (3):
+  ○ SUPPORT_BOUNCE: Bounced at $65.18
+     Confidence: MEDIUM | Strength: 75/100
+  ○ FIB_BOUNCE: Bounced at Fib 0.382
+     Confidence: MEDIUM | Strength: 70/100
+  ⭐ MORNING_STAR: Morning star
+     Confidence: HIGH | Strength: 85/100
+  📍 Near S/R zone
+
+
+💪 STRONG POSITIONS
+--------------------------------------------------------------------------------
+MGM      $   36.95 | S:100/100 | 🔄2 | 📐2
+VLO      $  244.00 | S:100/100 | 🔄1
+BKNG     $ 4289.76 | S:100/100 | 🔄4
+HAL      $   38.07 | S:100/100 | 📐1
+PLTR     $  154.70 | S:100/100 | 🔄2 | 📐2
+T        $   28.95 | S:100/100 | 🔄1 | 📐1
+APA      $   41.09 | S: 90/100
+TJX      $  159.05 | S: 90/100 | 🔄2 | 📐3
+SRE      $   95.05 | S: 90/100 | 🔄2 | 📐2
+FANG     $  198.51 | S: 90/100 | 📐1
+
+================================================================================
+SUMMARY: 1 BUY | 0 SELL | 44 Monitor
+Reversals: 54 | Patterns: 54
+================================================================================
