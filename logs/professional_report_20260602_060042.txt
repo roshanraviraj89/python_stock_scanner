@@ -1,0 +1,60 @@
+================================================================================
+📊 PROFESSIONAL SUPERTREND SCANNER REPORT v5.0 COMPLETE
+Generated: 2026-06-02 06:00:42
+Market Regime: BULL
+Signals: 1 BUY | 0 SELL
+Reversals: 139 total | 86 high-confidence
+Patterns: 186 total | 94 high-confidence
+================================================================================
+
+🎯 BUY OPPORTUNITIES
+--------------------------------------------------------------------------------
+
+████████████████████████████████████████████████████████████
+🎯 BHP: BUY @ $91.22
+████████████████████████████████████████████████████████████
+
+📊 SIGNAL QUALITY:
+  • Quality: 60/100 | Strength: 100/100
+  • RS vs SPY: 1.12x
+  • Volume: 1.2x | RSI: 58.0
+
+🔄 REVERSAL SIGNALS (2):
+  ⭐ BEARISH_DIVERGENCE: Price HH $85.46, RSI LH 59.9
+     Confidence: HIGH | Strength: 85/100
+  ⭐ BULLISH_ENGULFING: Bullish engulfing
+     Confidence: HIGH | Strength: 80/100
+
+  ⭐⭐ STRONG REVERSAL CONFLUENCE!
+
+📐 CHART PATTERNS DETECTED (1):
+  ⭐ 📈 DOUBLE_BOTTOM: Double Bottom @ $77.52
+     Confidence: HIGH | Strength: 80/100
+     Status: CONFIRMED
+     Target: $31.10
+
+💼 POSITION SIZING:
+  • Buy 126 shares @ $91.22
+  • Position Value: $11,494
+  • Stop Loss: $83.29
+  📍 Near S/R zone
+  📍 Near Fib level
+
+
+💪 STRONG POSITIONS
+--------------------------------------------------------------------------------
+ARKK     $   81.26 | S:100/100 | 🔄1 | 📐2
+HYG      $   79.84 | S:100/100 | 📐4
+ASML     $ 1628.57 | S:100/100 | 🔄1
+HD       $  310.69 | S:100/100 | 🔄1 | 📐3
+IJH      $   74.54 | S:100/100 | 🔄1 | 📐3
+EMIM.L   $ 4233.00 | S:100/100 | 🔄1 | 📐1
+TIP      $  109.98 | S:100/100 | 📐2
+VXUS     $   86.31 | S:100/100 | 🔄2 | 📐2
+UNG      $   11.54 | S:100/100 | 🔄2
+GE       $  324.60 | S:100/100 | 📐1
+
+================================================================================
+SUMMARY: 1 BUY | 0 SELL | 139 Monitor
+Reversals: 139 | Patterns: 186
+================================================================================

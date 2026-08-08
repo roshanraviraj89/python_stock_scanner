@@ -1,0 +1,47 @@
+================================================================================
+🎯 SMC SCANNER v3.1 - FIXED (No Conflicting Signals)
+Generated: 2026-07-20 06:00:20
+Signals: 0 STRONG BUY | 0 BUY | 0 WATCH
+EXIT Signals: 3
+================================================================================
+
+🚪 EXIT SIGNALS (Take Profits Now!)
+--------------------------------------------------------------------------------
+
+🚨 PH: EXIT POSITION @ $953.21
+  Reasons:
+    • BEARISH OB - Institutional selling (1 zones)
+  ⚠️  DO NOT BUY - Bearish conditions present
+
+
+🚨 PG: EXIT POSITION @ $149.98
+  Reasons:
+    • PREMIUM ZONE - Take profits
+    • BEARISH OB - Institutional selling (2 zones)
+    • EQUAL HIGHS - Liquidity grabbed
+  ⚠️  DO NOT BUY - Bearish conditions present
+
+
+🚨 SBUX: EXIT POSITION @ $105.49
+  Reasons:
+    • PREMIUM ZONE - Take profits
+    • BEARISH OB - Institutional selling (1 zones)
+  ⚠️  DO NOT BUY - Bearish conditions present
+
+
+================================================================================
+📊 SUMMARY:
+  BUY: 0 STRONG | 0 BUY | 0 WATCH
+  EXIT: 3 signals
+
+💡 LEGEND:
+  BOS = Break of Structure | CHoCH = Change of Character
+  OB = Order Block | FVG = Fair Value Gap
+  R:R = Risk/Reward Ratio
+
+✅ FIXES APPLIED:
+  • No conflicting BUY + EXIT signals
+  • All R:R ratios are positive
+  • All targets above entry price
+  • EXIT signals properly separated
+================================================================================

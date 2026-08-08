@@ -1,0 +1,2092 @@
+Downloading SPY...
+Loaded 249 symbols
+[1/249] Scanning AAPL
+Downloaded AAPL
+AAPL Price=333.26 POC=296.24 VAH=314.12 VAL=264.06
+[2/249] Scanning ABBV
+Downloaded ABBV
+ABBV Price=254.39 POC=204.18 VAH=226.71 VAL=197.14
+[3/249] Scanning ABNB
+Downloaded ABNB
+ABNB Price=147.80 POC=132.67 VAH=142.36 VAL=126.80
+[4/249] Scanning ABT
+Downloaded ABT
+ABT Price=98.83 POC=87.06 VAH=97.81 VAL=82.29
+[5/249] Scanning ADBE
+Downloaded ADBE
+ADBE Price=235.31 POC=243.36 VAH=264.28 VAL=216.74
+[6/249] Scanning ADP
+Downloaded ADP
+ADP Price=256.56 POC=209.34 VAH=219.93 VAL=193.10
+[7/249] Scanning AEM
+Downloaded AEM
+AEM Price=137.29 POC=174.47 VAH=221.77 VAL=166.90
+[8/249] Scanning AGG
+Downloaded AGG
+AGG Price=98.13 POC=98.10 VAH=98.69 VAL=97.82
+[9/249] Scanning AIQ
+Downloaded AIQ
+AIQ Price=59.31 POC=62.78 VAH=70.00 VAL=54.78
+[10/249] Scanning AMAT
+Downloaded AMAT
+AMAT Price=560.93 POC=388.25 VAH=574.54 VAL=316.27
+[11/249] Scanning AMD
+Downloaded AMD
+AMD Price=500.94 POC=200.89 VAH=485.80 VAL=189.02
+[12/249] Scanning AMZN
+Downloaded AMZN
+AMZN Price=249.89 POC=245.20 VAH=273.79 VAL=230.91
+[13/249] Scanning ANET
+Downloaded ANET
+ANET Price=168.56 POC=141.46 VAH=168.24 VAL=131.79
+[14/249] Scanning APD
+Downloaded APD
+APD Price=297.29 POC=280.07 VAH=296.28 VAL=275.78
+[15/249] Scanning ARKF
+Downloaded ARKF
+ARKF Price=41.34 POC=40.79 VAH=42.89 VAL=39.27
+[16/249] Scanning ARKG
+Downloaded ARKG
+ARKG Price=40.09 POC=26.79 VAH=36.32 VAL=25.59
+[17/249] Scanning ARKK
+Downloaded ARKK
+ARKK Price=76.67 POC=78.56 VAH=80.49 VAL=71.08
+[18/249] Scanning ARKQ
+Downloaded ARKQ
+ARKQ Price=118.14 POC=130.05 VAH=136.65 VAL=118.41
+[19/249] Scanning ARKW
+Downloaded ARKW
+ARKW Price=144.29 POC=146.73 VAH=151.73 VAL=134.22
+[20/249] Scanning ASML
+Downloaded ASML
+ASML Price=1784.87 POC=1366.12 VAH=1758.50 VAL=1268.03
+[21/249] Scanning AVGO
+Downloaded AVGO
+AVGO Price=374.45 POC=393.91 VAH=436.90 VAL=346.82
+[22/249] Scanning AXP
+Downloaded AXP
+AXP Price=361.57 POC=313.64 VAH=328.42 VAL=289.26
+[23/249] Scanning BABA
+Downloaded BABA
+BABA Price=117.49 POC=134.29 VAH=142.32 VAL=115.01
+[24/249] Scanning BAC
+Downloaded BAC
+BAC Price=61.49 POC=47.17 VAH=54.12 VAL=46.37
+[25/249] Scanning BDX
+Downloaded BDX
+BDX Price=159.93 POC=154.15 VAH=157.91 VAL=144.87
+[26/249] Scanning BHP
+Downloaded BHP
+BHP Price=80.71 POC=79.47 VAH=93.54 VAL=76.25
+[27/249] Scanning BIL
+Downloaded BIL
+BIL Price=91.53 POC=90.71 VAH=91.14 VAL=90.39
+[28/249] Scanning BITO
+Downloaded BITO
+BITO Price=8.72 POC=8.66 VAH=9.77 VAL=7.86
+[29/249] Scanning BKNG
+Downloaded BKNG
+BKNG Price=184.61 POC=169.85 VAH=180.33 VAL=162.86
+[30/249] Scanning BLK
+Downloaded BLK
+BLK Price=1087.05 POC=1044.15 VAH=1078.19 VAL=963.31
+[31/249] Scanning BLOK
+Downloaded BLOK
+BLOK Price=59.64 POC=60.55 VAH=67.97 VAL=58.08
+[32/249] Scanning BND
+Downloaded BND
+BND Price=72.81 POC=72.75 VAH=73.18 VAL=72.57
+[33/249] Scanning BOTZ
+Downloaded BOTZ
+BOTZ Price=35.53 POC=38.35 VAH=40.12 VAL=34.71
+[34/249] Scanning BRK-B
+Downloaded BRK-B
+BRK-B Price=493.12 POC=477.12 VAH=493.64 VAL=472.75
+[35/249] Scanning C
+Downloaded C
+C Price=131.71 POC=126.60 VAH=146.10 VAL=121.03
+[36/249] Scanning CAT
+Downloaded CAT
+CAT Price=877.17 POC=900.47 VAH=1040.51 VAL=805.74
+[37/249] Scanning CI
+Downloaded CI
+CI Price=283.82 POC=282.37 VAH=291.70 VAL=266.67
+[38/249] Scanning CIBR
+Downloaded CIBR
+CIBR Price=91.89 POC=65.05 VAH=84.46 VAL=60.02
+[39/249] Scanning CL
+Downloaded CL
+CL Price=94.07 POC=84.92 VAH=90.18 VAL=82.64
+[40/249] Scanning CMCSA
+Downloaded CMCSA
+CMCSA Price=24.10 POC=24.48 VAH=27.72 VAL=21.83
+[41/249] Scanning COP
+Downloaded COP
+COP Price=112.84 POC=122.32 VAH=127.15 VAL=111.70
+[42/249] Scanning CORN
+Downloaded CORN
+CORN Price=17.62 POC=18.63 VAH=18.83 VAL=17.94
+[43/249] Scanning COST
+Downloaded COST
+COST Price=945.57 POC=1003.75 VAH=1011.32 VAL=945.07
+[44/249] Scanning CRM
+Downloaded CRM
+CRM Price=172.68 POC=181.14 VAH=192.10 VAL=161.15
+[45/249] Scanning CRWD
+Downloaded CRWD
+CRWD Price=203.76 POC=109.51 VAH=167.95 VAL=90.45
+[46/249] Scanning CSCO
+Downloaded CSCO
+CSCO Price=109.66 POC=117.70 VAH=129.33 VAL=86.14
+[47/249] Scanning CSPX.L
+Downloaded CSPX.L
+CSPX.L Price=815.07 POC=794.57 VAH=821.11 VAL=735.92
+[48/249] Scanning CVX
+Downloaded CVX
+CVX Price=183.86 POC=184.45 VAH=199.81 VAL=178.21
+[49/249] Scanning DBA
+Downloaded DBA
+DBA Price=27.59 POC=26.75 VAH=27.66 VAL=26.45
+[50/249] Scanning DBC
+Downloaded DBC
+DBC Price=28.46 POC=28.78 VAH=30.34 VAL=27.59
+[51/249] Scanning DE
+Downloaded DE
+DE Price=598.97 POC=585.17 VAH=598.94 VAL=555.12
+[52/249] Scanning DGRO
+Downloaded DGRO
+DGRO Price=77.60 POC=69.83 VAH=74.38 VAL=68.38
+[53/249] Scanning DHR
+Downloaded DHR
+DHR Price=205.01 POC=192.32 VAH=196.79 VAL=175.79
+[54/249] Scanning DIA
+Downloaded DIA
+DIA Price=524.83 POC=493.17 VAH=531.70 VAL=471.39
+[55/249] Scanning DIS
+Downloaded DIS
+DIS Price=99.71 POC=98.39 VAH=103.47 VAL=96.93
+[56/249] Scanning EEM
+Downloaded EEM
+EEM Price=64.19 POC=56.60 VAH=66.17 VAL=54.16
+[57/249] Scanning ELV
+Downloaded ELV
+ELV Price=372.85 POC=390.27 VAH=426.39 VAL=314.74
+[58/249] Scanning EMB
+Downloaded EMB
+EMB Price=95.59 POC=94.96 VAH=96.42 VAL=93.34
+[59/249] Scanning EMIM.L
+Downloaded EMIM.L
+EMIM.L Price=3925.00 POC=4012.76 VAH=4265.24 VAL=3697.16
+[60/249] Scanning EOG
+Downloaded EOG
+EOG Price=138.46 POC=132.75 VAH=139.09 VAL=129.32
+[61/249] Scanning EQQQ.L
+Downloaded EQQQ.L
+EQQQ.L Price=53012.00 POC=54190.00 VAH=55722.88 VAL=52517.77
+[62/249] Scanning ETHA
+Downloaded ETHA
+ETHA Price=14.13 POC=15.93 VAH=18.28 VAL=13.80
+[63/249] Scanning ETN
+Downloaded ETN
+ETN Price=396.27 POC=403.58 VAH=430.71 VAL=383.49
+[64/249] Scanning EWJ
+Downloaded EWJ
+EWJ Price=91.91 POC=91.70 VAH=94.61 VAL=84.69
+[65/249] Scanning EWZ
+Downloaded EWZ
+EWZ Price=35.33 POC=35.90 VAH=38.34 VAL=33.80
+[66/249] Scanning FBTC
+Downloaded FBTC
+FBTC Price=55.93 POC=54.06 VAH=64.16 VAL=50.90
+[67/249] Scanning FCX
+Downloaded FCX
+FCX Price=58.56 POC=61.76 VAH=65.64 VAL=55.30
+[68/249] Scanning FDN
+Downloaded FDN
+FDN Price=272.98 POC=263.67 VAH=286.92 VAL=247.72
+[69/249] Scanning FDX
+Downloaded FDX
+FDX Price=318.20 POC=313.92 VAH=331.46 VAL=291.48
+[70/249] Scanning FXI
+Downloaded FXI
+FXI Price=34.53 POC=35.93 VAH=37.24 VAL=34.63
+[71/249] Scanning GDX
+Downloaded GDX
+GDX Price=71.40 POC=86.65 VAH=92.21 VAL=73.47
+[72/249] Scanning GDXJ
+Downloaded GDXJ
+GDXJ Price=92.65 POC=112.20 VAH=119.75 VAL=94.58
+[73/249] Scanning GE
+Downloaded GE
+GE Price=345.73 POC=285.66 VAH=324.40 VAL=277.69
+[74/249] Scanning GILD
+Downloaded GILD
+GILD Price=136.30 POC=128.42 VAH=136.51 VAL=124.64
+[75/249] Scanning GIS
+Downloaded GIS
+GIS Price=38.70 POC=32.95 VAH=36.20 VAL=32.72
+[76/249] Scanning GLD
+Downloaded GLD
+GLD Price=364.96 POC=414.06 VAH=449.45 VAL=390.46
+[77/249] Scanning GOOGL
+Downloaded GOOGL
+GOOGL Price=354.46 POC=357.89 VAH=396.09 VAL=330.61
+[78/249] Scanning GS
+Downloaded GS
+GS Price=1095.46 POC=924.07 VAH=1108.76 VAL=882.61
+[79/249] Scanning HACK
+Downloaded HACK
+HACK Price=110.10 POC=77.97 VAH=99.86 VAL=70.82
+[80/249] Scanning HD
+Downloaded HD
+HD Price=348.02 POC=338.00 VAH=342.31 VAL=308.52
+[81/249] Scanning HDV
+Downloaded HDV
+HDV Price=28.36 POC=26.68 VAH=27.42 VAL=26.35
+[82/249] Scanning HON
+Downloaded HON
+HON Price=226.33 POC=225.61 VAH=240.51 VAL=218.76
+[83/249] Scanning HYG
+Downloaded HYG
+HYG Price=79.80 POC=79.28 VAH=79.82 VAL=78.24
+[84/249] Scanning IAU
+Downloaded IAU
+IAU Price=74.80 POC=84.83 VAH=92.08 VAL=78.55
+[85/249] Scanning IBB
+Downloaded IBB
+IBB Price=189.51 POC=170.29 VAH=175.41 VAL=162.81
+[86/249] Scanning IBIT
+Downloaded IBIT
+IBIT Price=36.39 POC=39.97 VAH=46.29 VAL=36.54
+[87/249] Scanning IBM
+Downloaded IBM
+IBM Price=219.05 POC=226.20 VAH=268.45 VAL=212.12
+[88/249] Scanning ICE
+Downloaded ICE
+ICE Price=141.76 POC=155.67 VAH=167.12 VAL=138.27
+[89/249] Scanning ICLN
+Downloaded ICLN
+ICLN Price=18.35 POC=21.01 VAH=21.85 VAL=18.43
+[90/249] Scanning IEF
+Downloaded IEF
+IEF Price=93.72 POC=93.93 VAH=94.66 VAL=93.61
+[91/249] Scanning IITU.L
+Downloaded IITU.L
+IITU.L Price=3622.00 POC=3649.40 VAH=3996.60 VAL=3240.20
+[92/249] Scanning IJH
+Downloaded IJH
+IJH Price=75.99 POC=67.50 VAH=73.78 VAL=65.21
+[93/249] Scanning IJR
+Downloaded IJR
+IJR Price=147.16 POC=122.71 VAH=138.28 VAL=119.42
+[94/249] Scanning INDA
+Downloaded INDA
+$MMC: possibly delisted; no price data found  (period=2y) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MMC']: possibly delisted; no price data found  (period=2y) (Yahoo error = "No data found, symbol may be delisted")
+INDA Price=48.69 POC=49.40 VAH=50.10 VAL=47.59
+[95/249] Scanning INRG.L
+Downloaded INRG.L
+INRG.L Price=797.75 POC=913.84 VAH=939.13 VAL=809.86
+[96/249] Scanning INTC
+Downloaded INTC
+INTC Price=96.98 POC=44.70 VAH=115.90 VAL=40.63
+[97/249] Scanning INTU
+Downloaded INTU
+INTU Price=294.79 POC=312.66 VAH=380.36 VAL=251.72
+[98/249] Scanning ISRG
+Downloaded ISRG
+ISRG Price=402.33 POC=404.35 VAH=460.75 VAL=396.12
+[99/249] Scanning IVV
+Downloaded IVV
+IVV Price=754.42 POC=751.43 VAH=760.64 VAL=672.53
+[100/249] Scanning IWDA.L
+Downloaded IWDA.L
+IWDA.L Price=144.49 POC=143.82 VAH=144.68 VAL=132.11
+[101/249] Scanning IWF
+Downloaded IWF
+IWF Price=121.20 POC=123.38 VAH=128.76 VAL=110.47
+[102/249] Scanning IWM
+Downloaded IWM
+IWM Price=295.59 POC=248.46 VAH=285.28 VAL=238.12
+[103/249] Scanning JD
+Downloaded JD
+JD Price=29.68 POC=27.76 VAH=30.59 VAL=26.11
+[104/249] Scanning JEPI
+Downloaded JEPI
+JEPI Price=56.98 POC=55.25 VAH=56.27 VAL=54.94
+[105/249] Scanning JEPQ
+Downloaded JEPQ
+JEPQ Price=59.26 POC=59.73 VAH=60.89 VAL=56.64
+[106/249] Scanning JPM
+Downloaded JPM
+JPM Price=343.15 POC=309.35 VAH=314.58 VAL=277.18
+[107/249] Scanning KHC
+Downloaded KHC
+KHC Price=26.23 POC=22.55 VAH=23.53 VAL=21.35
+[108/249] Scanning KLAC
+Downloaded KLAC
+KLAC Price=219.37 POC=175.79 VAH=254.74 VAL=163.51
+[109/249] Scanning KMB
+Downloaded KMB
+KMB Price=108.99 POC=96.30 VAH=100.92 VAL=93.22
+[110/249] Scanning KO
+Downloaded KO
+KO Price=84.92 POC=80.97 VAH=82.78 VAL=75.89
+[111/249] Scanning KRE
+Downloaded KRE
+KRE Price=77.92 POC=68.91 VAH=76.23 VAL=66.02
+[112/249] Scanning KWEB
+Downloaded KWEB
+KWEB Price=27.48 POC=28.18 VAH=30.74 VAL=26.94
+[113/249] Scanning LIN
+Downloaded LIN
+LIN Price=520.74 POC=496.36 VAH=518.35 VAL=489.29
+[114/249] Scanning LIT
+Downloaded LIT
+LIT Price=68.86 POC=78.19 VAH=88.30 VAL=75.67
+[115/249] Scanning LLY
+Downloaded LLY
+LLY Price=1169.17 POC=917.12 VAH=1113.31 VAL=849.05
+[116/249] Scanning LOW
+Downloaded LOW
+LOW Price=216.16 POC=220.72 VAH=233.83 VAL=207.07
+[117/249] Scanning LQD
+Downloaded LQD
+LQD Price=107.50 POC=107.65 VAH=108.74 VAL=107.03
+[118/249] Scanning LRCX
+Downloaded LRCX
+LRCX Price=320.96 POC=264.86 VAH=392.03 VAL=240.41
+[119/249] Scanning MA
+Downloaded MA
+MA Price=551.54 POC=493.64 VAH=507.71 VAL=484.85
+[120/249] Scanning MAR
+Downloaded MAR
+MAR Price=371.14 POC=372.83 VAH=396.92 VAL=347.73
+[121/249] Scanning MCD
+Downloaded MCD
+MCD Price=273.46 POC=273.24 VAH=292.20 VAL=264.74
+[122/249] Scanning MDT
+Downloaded MDT
+MDT Price=83.56 POC=79.76 VAH=84.27 VAL=73.00
+[123/249] Scanning MDY
+Downloaded MDY
+MDY Price=692.99 POC=615.15 VAH=677.22 VAL=595.55
+[124/249] Scanning MELI
+Downloaded MELI
+MELI Price=1857.42 POC=1630.46 VAH=1749.50 VAL=1540.15
+[125/249] Scanning META
+Downloaded META
+META Price=664.54 POC=607.04 VAH=634.42 VAL=559.13
+[126/249] Scanning MGK
+Downloaded MGK
+MGK Price=88.18 POC=87.72 VAH=92.00 VAL=77.44
+[127/249] Scanning MMC
+Downloaded MMC
+[128/249] Scanning MO
+Downloaded MO
+MO Price=73.03 POC=71.95 VAH=73.91 VAL=65.36
+[129/249] Scanning MPC
+Downloaded MPC
+MPC Price=305.85 POC=251.24 VAH=261.10 VAL=224.63
+[130/249] Scanning MRK
+Downloaded MRK
+MRK Price=127.63 POC=113.85 VAH=120.56 VAL=111.07
+[131/249] Scanning MS
+Downloaded MS
+MS Price=218.37 POC=189.71 VAH=231.45 VAL=178.47
+[132/249] Scanning MSFT
+Downloaded MSFT
+MSFT Price=401.10 POC=372.62 VAH=417.13 VAL=365.60
+[133/249] Scanning MU
+Downloaded MU
+MU Price=853.20 POC=452.95 VAH=934.06 VAL=311.44
+[134/249] Scanning MUB
+Downloaded MUB
+MUB Price=106.62 POC=106.10 VAH=107.32 VAL=105.82
+[135/249] Scanning NEM
+Downloaded NEM
+NEM Price=90.83 POC=95.58 VAH=110.83 VAL=91.84
+[136/249] Scanning NET
+Downloaded NET
+NET Price=272.46 POC=207.21 VAH=238.95 VAL=185.63
+[137/249] Scanning NFLX
+Downloaded NFLX
+NFLX Price=74.35 POC=93.71 VAH=103.62 VAL=77.72
+[138/249] Scanning NKE
+Downloaded NKE
+NKE Price=44.57 POC=43.59 VAH=45.98 VAL=41.71
+[139/249] Scanning NOW
+Downloaded NOW
+NOW Price=104.01 POC=101.53 VAH=107.32 VAL=85.88
+[140/249] Scanning NSC
+Downloaded NSC
+NSC Price=338.06 POC=313.91 VAH=320.85 VAL=292.47
+[141/249] Scanning NVDA
+Downloaded NVDA
+NVDA Price=207.40 POC=199.45 VAH=231.21 VAL=190.07
+[142/249] Scanning ONEQ
+Downloaded ONEQ
+ONEQ Price=101.80 POC=102.32 VAH=106.66 VAL=93.87
+[143/249] Scanning ORCL
+Downloaded ORCL
+ORCL Price=124.21 POC=145.03 VAH=180.24 VAL=128.69
+[144/249] Scanning OXY
+Downloaded OXY
+OXY Price=53.65 POC=57.65 VAH=60.36 VAL=52.81
+[145/249] Scanning PANW
+Downloaded PANW
+PANW Price=353.99 POC=165.97 VAH=276.06 VAL=143.50
+[146/249] Scanning PAVE
+Downloaded PAVE
+PAVE Price=56.78 POC=56.55 VAH=58.79 VAL=54.19
+[147/249] Scanning PDD
+Downloaded PDD
+PDD Price=86.68 POC=84.64 VAH=98.79 VAL=71.94
+[148/249] Scanning PEP
+Downloaded PEP
+PEP Price=139.43 POC=142.07 VAH=154.01 VAL=139.69
+[149/249] Scanning PFE
+Downloaded PFE
+PFE Price=25.14 POC=26.00 VAH=27.21 VAL=25.16
+[150/249] Scanning PG
+Downloaded PG
+PG Price=151.50 POC=143.14 VAH=148.79 VAL=141.09
+[151/249] Scanning PH
+Downloaded PH
+PH Price=958.34 POC=901.79 VAH=954.71 VAL=846.76
+[152/249] Scanning PLTR
+Downloaded PLTR
+PLTR Price=134.44 POC=134.46 VAH=151.09 VAL=127.01
+[153/249] Scanning PM
+Downloaded PM
+PM Price=189.84 POC=162.30 VAH=180.37 VAL=154.90
+[154/249] Scanning PSX
+Downloaded PSX
+PSX Price=201.32 POC=173.58 VAH=182.62 VAL=164.03
+[155/249] Scanning PYPL
+Downloaded PYPL
+PYPL Price=56.73 POC=44.39 VAH=46.49 VAL=41.77
+[156/249] Scanning QCOM
+Downloaded QCOM
+QCOM Price=170.61 POC=131.16 VAH=209.49 VAL=121.54
+[157/249] Scanning QQQ
+Downloaded QQQ
+QQQ Price=705.94 POC=709.26 VAH=745.90 VAL=603.20
+[158/249] Scanning QQQM
+Downloaded QQQM
+QQQM Price=290.68 POC=291.98 VAH=307.06 VAL=261.82
+[159/249] Scanning RACE
+Downloaded RACE
+RACE Price=382.58 POC=329.52 VAH=357.26 VAL=323.26
+[160/249] Scanning REET
+Downloaded REET
+REET Price=28.49 POC=27.15 VAH=28.47 VAL=26.27
+[161/249] Scanning REGN
+Downloaded REGN
+REGN Price=678.94 POC=609.16 VAH=720.88 VAL=591.52
+[162/249] Scanning REM
+Downloaded REM
+REM Price=22.66 POC=21.36 VAH=22.24 VAL=20.78
+[163/249] Scanning RIO
+Downloaded RIO
+RIO Price=90.67 POC=99.28 VAH=111.98 VAL=92.02
+[164/249] Scanning ROBO
+Downloaded ROBO
+ROBO Price=79.39 POC=84.97 VAH=89.75 VAL=79.43
+[165/249] Scanning ROK
+Downloaded ROK
+ROK Price=468.67 POC=456.62 VAH=492.83 VAL=396.26
+[166/249] Scanning RSP
+Downloaded RSP
+RSP Price=215.06 POC=202.10 VAH=207.75 VAL=187.83
+[167/249] Scanning SAP
+Downloaded SAP
+SAP Price=161.64 POC=168.55 VAH=178.55 VAL=156.56
+[168/249] Scanning SBUX
+Downloaded SBUX
+SBUX Price=108.37 POC=103.52 VAH=106.82 VAL=96.67
+[169/249] Scanning SCHD
+Downloaded SCHD
+SCHD Price=33.04 POC=30.30 VAH=31.98 VAL=30.00
+[170/249] Scanning SCHG
+Downloaded SCHG
+SCHG Price=34.63 POC=33.89 VAH=35.31 VAL=30.24
+[171/249] Scanning SCHW
+Downloaded SCHW
+SCHW Price=102.80 POC=92.36 VAH=94.37 VAL=87.96
+[172/249] Scanning SCHX
+Downloaded SCHX
+SCHX Price=29.61 POC=28.90 VAH=29.82 VAL=26.18
+[173/249] Scanning SGOV
+Downloaded SGOV
+SGOV Price=100.55 POC=100.10 VAH=100.26 VAL=99.40
+[174/249] Scanning SHOP
+Downloaded SHOP
+SHOP Price=125.06 POC=107.42 VAH=125.61 VAL=106.12
+[175/249] Scanning SHV
+Downloaded SHV
+SHV Price=110.21 POC=109.08 VAH=109.76 VAL=108.87
+[176/249] Scanning SHW
+Downloaded SHW
+SHW Price=338.14 POC=320.49 VAH=333.25 VAL=300.07
+[177/249] Scanning SHY
+Downloaded SHY
+SHY Price=82.00 POC=81.74 VAH=81.89 VAL=81.56
+[178/249] Scanning SLB
+Downloaded SLB
+SLB Price=47.08 POC=47.27 VAH=54.41 VAL=44.54
+[179/249] Scanning SLV
+Downloaded SLV
+SLV Price=50.39 POC=68.46 VAH=73.78 VAL=60.02
+[180/249] Scanning SMH
+Downloaded SMH
+SMH Price=568.92 POC=391.06 VAH=596.96 VAL=359.86
+[181/249] Scanning SNOW
+Downloaded SNOW
+SNOW Price=270.02 POC=149.97 VAH=236.65 VAL=118.30
+[182/249] Scanning SONY
+Downloaded SONY
+SONY Price=21.39 POC=20.79 VAH=21.70 VAL=19.72
+[183/249] Scanning SOXL
+Downloaded SOXL
+SOXL Price=142.48 POC=52.64 VAH=176.01 VAL=39.52
+[184/249] Scanning SOXX
+Downloaded SOXX
+SOXX Price=530.50 POC=335.02 VAH=568.74 VAL=307.11
+[185/249] Scanning SPGI
+Downloaded SPGI
+SPGI Price=457.38 POC=402.69 VAH=410.41 VAL=383.84
+[186/249] Scanning SPXL
+Downloaded SPXL
+SPXL Price=274.24 POC=188.24 VAH=263.09 VAL=167.71
+[187/249] Scanning SPY
+Downloaded SPY
+SPY Price=750.72 POC=749.29 VAH=757.14 VAL=666.90
+[188/249] Scanning SPYD
+Downloaded SPYD
+SPYD Price=49.54 POC=44.98 VAH=47.15 VAL=44.19
+[189/249] Scanning SPYG
+Downloaded SPYG
+SPYG Price=117.98 POC=99.35 VAH=116.33 VAL=93.49
+[190/249] Scanning SQQQ
+Downloaded SQQQ
+SQQQ Price=40.89 POC=39.02 VAH=56.32 VAL=35.24
+[191/249] Scanning SVXY
+Downloaded SVXY
+SVXY Price=58.12 POC=46.27 VAH=53.00 VAL=43.45
+[192/249] Scanning SYK
+Downloaded SYK
+SYK Price=331.20 POC=310.08 VAH=336.49 VAL=299.00
+[193/249] Scanning T
+Downloaded T
+T Price=21.98 POC=22.09 VAH=25.65 VAL=19.63
+[194/249] Scanning TAN
+Downloaded TAN
+TAN Price=54.18 POC=55.13 VAH=62.75 VAL=53.94
+[195/249] Scanning TGT
+Downloaded TGT
+TGT Price=140.21 POC=126.60 VAH=130.97 VAL=115.69
+[196/249] Scanning TIP
+Downloaded TIP
+TIP Price=107.97 POC=108.32 VAH=108.85 VAL=107.89
+[197/249] Scanning TJX
+Downloaded TJX
+TJX Price=154.79 POC=156.13 VAH=160.75 VAL=150.53
+[198/249] Scanning TLT
+Downloaded TLT
+TLT Price=84.21 POC=85.46 VAH=86.10 VAL=84.35
+[199/249] Scanning TMO
+Downloaded TMO
+TMO Price=543.19 POC=469.91 VAH=508.28 VAL=455.66
+[200/249] Scanning TMUS
+Downloaded TMUS
+TMUS Price=192.85 POC=188.59 VAH=198.19 VAL=177.39
+[201/249] Scanning TQQQ
+Downloaded TQQQ
+TQQQ Price=70.74 POC=74.21 VAH=87.38 VAL=47.87
+[202/249] Scanning TSLA
+Downloaded TSLA
+TSLA Price=391.06 POC=394.16 VAH=415.07 VAL=363.96
+[203/249] Scanning TT
+Downloaded TT
+TT Price=475.00 POC=482.03 VAH=490.32 VAL=445.76
+[204/249] Scanning TXN
+Downloaded TXN
+TXN Price=291.22 POC=302.52 VAH=323.53 VAL=263.50
+[205/249] Scanning UBER
+Downloaded UBER
+UBER Price=74.04 POC=74.42 VAH=75.37 VAL=70.33
+[206/249] Scanning UL
+Downloaded UL
+UL Price=62.71 POC=57.59 VAH=59.93 VAL=54.54
+[207/249] Scanning UNG
+Downloaded UNG
+UNG Price=10.42 POC=11.56 VAH=12.09 VAL=10.46
+[208/249] Scanning UNH
+Downloaded UNH
+UNH Price=423.38 POC=281.44 VAH=391.20 VAL=254.52
+[209/249] Scanning UPS
+Downloaded UPS
+UPS Price=117.18 POC=95.98 VAH=105.90 VAL=93.25
+[210/249] Scanning URA
+Downloaded URA
+URA Price=39.11 POC=50.10 VAH=55.94 VAL=45.66
+[211/249] Scanning USO
+Downloaded USO
+USO Price=119.30 POC=118.77 VAH=130.74 VAL=105.00
+[212/249] Scanning UVXY
+Downloaded UVXY
+UVXY Price=23.38 POC=35.82 VAH=41.80 VAL=23.86
+[213/249] Scanning V
+Downloaded V
+V Price=365.14 POC=328.49 VAH=334.24 VAL=301.90
+[214/249] Scanning VB
+Downloaded VB
+VB Price=297.93 POC=262.49 VAH=291.51 VAL=251.94
+[215/249] Scanning VEA
+Downloaded VEA
+VEA Price=70.03 POC=70.32 VAH=72.50 VAL=65.03
+[216/249] Scanning VGT
+Downloaded VGT
+VGT Price=114.24 POC=116.85 VAH=125.42 VAL=100.13
+[217/249] Scanning VHVG.L
+Downloaded VHVG.L
+VHVG.L Price=111.32 POC=112.22 VAH=113.86 VAL=102.20
+[218/249] Scanning VIG
+Downloaded VIG
+VIG Price=239.13 POC=234.51 VAH=239.77 VAL=219.64
+[219/249] Scanning VNQ
+Downloaded VNQ
+VNQ Price=100.07 POC=97.32 VAH=99.01 VAL=91.70
+[220/249] Scanning VO
+Downloaded VO
+VO Price=80.61 POC=80.66 VAH=81.25 VAL=73.85
+[221/249] Scanning VOO
+Downloaded VOO
+VOO Price=690.14 POC=687.49 VAH=695.92 VAL=614.09
+[222/249] Scanning VRTX
+Downloaded VRTX
+VRTX Price=486.03 POC=441.41 VAH=475.40 VAL=419.55
+[223/249] Scanning VT
+Downloaded VT
+VT Price=156.13 POC=157.04 VAH=158.58 VAL=141.64
+[224/249] Scanning VTI
+Downloaded VTI
+VTI Price=370.58 POC=370.42 VAH=372.98 VAL=330.67
+[225/249] Scanning VUAG.L
+Downloaded VUAG.L
+VUAG.L Price=108.36 POC=108.45 VAH=109.48 VAL=99.69
+[226/249] Scanning VUG
+Downloaded VUG
+VUG Price=86.56 POC=86.31 VAH=90.29 VAL=76.68
+[227/249] Scanning VWO
+Downloaded VWO
+VWO Price=58.84 POC=59.08 VAH=61.43 VAL=55.23
+[228/249] Scanning VWRL.L
+Downloaded VWRL.L
+VWRL.L Price=136.05 POC=137.26 VAH=139.78 VAL=124.90
+[229/249] Scanning VWRP.L
+Downloaded VWRP.L
+VWRP.L Price=140.42 POC=141.77 VAH=144.03 VAL=130.93
+[230/249] Scanning VXUS
+Downloaded VXUS
+VXUS Price=84.06 POC=84.52 VAH=87.15 VAL=80.12
+[231/249] Scanning VZ
+Downloaded VZ
+VZ Price=43.88 POC=46.47 VAH=48.86 VAL=44.27
+[232/249] Scanning WEAT
+Downloaded WEAT
+WEAT Price=24.92 POC=22.99 VAH=23.82 VAL=22.15
+[233/249] Scanning WM
+Downloaded WM
+WM Price=242.25 POC=224.64 VAH=230.88 VAL=213.99
+[234/249] Scanning WMT
+Downloaded WMT
+WMT Price=114.95 POC=118.69 VAH=126.51 VAL=112.83
+[235/249] Scanning XBI
+Downloaded XBI
+XBI Price=152.00 POC=129.98 VAH=137.60 VAL=120.46
+[236/249] Scanning XLB
+Downloaded XLB
+XLB Price=50.89 POC=51.42 VAH=52.10 VAL=49.46
+[237/249] Scanning XLC
+Downloaded XLC
+XLC Price=112.65 POC=115.63 VAH=117.33 VAL=110.40
+[238/249] Scanning XLE
+Downloaded XLE
+XLE Price=57.02 POC=56.36 VAH=59.16 VAL=54.59
+[239/249] Scanning XLF
+Downloaded XLF
+XLF Price=56.75 POC=51.24 VAH=52.92 VAL=48.53
+[240/249] Scanning XLI
+Downloaded XLI
+XLI Price=180.15 POC=172.30 VAH=175.99 VAL=162.46
+[241/249] Scanning XLK
+Downloaded XLK
+XLK Price=177.52 POC=138.76 VAH=181.22 VAL=126.53
+[242/249] Scanning XLP
+Downloaded XLP
+XLP Price=85.81 POC=83.81 VAH=85.17 VAL=81.58
+[243/249] Scanning XLRE
+Downloaded XLRE
+XLRE Price=45.46 POC=43.98 VAH=45.16 VAL=41.78
+[244/249] Scanning XLU
+Downloaded XLU
+XLU Price=45.47 POC=45.84 VAH=46.30 VAL=44.41
+[245/249] Scanning XLV
+Downloaded XLV
+XLV Price=161.80 POC=145.47 VAH=151.78 VAL=142.56
+[246/249] Scanning XLY
+Downloaded XLY
+XLY Price=117.34 POC=116.86 VAH=121.44 VAL=112.79
+[247/249] Scanning XME
+Downloaded XME
+XME Price=98.99 POC=116.03 VAH=122.90 VAL=106.42
+[248/249] Scanning XOM
+Downloaded XOM
+XOM Price=145.95 POC=150.66 VAH=163.14 VAL=143.81
+[249/249] Scanning ZS
+Downloaded ZS
+ZS Price=146.43 POC=125.35 VAH=147.57 VAL=120.76
+
+==================================================
+
+Ticker: NET
+
+Price: 272.46
+
+Score: 74.22
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 31.49%
+
+BreakoutRVOL: 0.81
+
+ResistanceScore: 84.27
+
+AcceptanceScore: 38.08
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 272.46
+
+Stop: 244.48
+
+Target1: 300.44
+
+Target2: 328.41
+
+RR: 1.0
+
+Shares: 35
+
+Distance50EMA: 13.7%
+
+Distance200EMA: 29.03%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: XLRE
+
+Price: 45.46
+
+Score: 70.31
+
+Classification: B
+
+BreakoutScore: 100
+
+DistanceToPOC: 3.37%
+
+BreakoutRVOL: 0.77
+
+ResistanceScore: 100
+
+AcceptanceScore: 67.74
+
+Signal: WATCH
+
+Setup: POC_BREAKOUT
+
+Entry: 45.46
+
+Stop: 44.49
+
+Target1: 46.75
+
+Target2: 48.05
+
+RR: 1.33
+
+Shares: 1030
+
+Distance50EMA: 3.15%
+
+Distance200EMA: 7.3%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: UPS
+
+Price: 117.18
+
+Score: 67.59
+
+Classification: B
+
+BreakoutScore: 60
+
+DistanceToPOC: 22.09%
+
+BreakoutRVOL: 1.06
+
+ResistanceScore: 86.99
+
+AcceptanceScore: 40.64
+
+Signal: WATCH
+
+Setup: LVN_EXPANSION
+
+Entry: 117.18
+
+Stop: 111.96
+
+Target1: 122.4
+
+Target2: 127.63
+
+RR: 1.0
+
+Shares: 191
+
+Distance50EMA: 9.12%
+
+Distance200EMA: 15.24%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: VIG
+
+Price: 239.13
+
+Score: 67.23
+
+Classification: B
+
+BreakoutScore: 100
+
+DistanceToPOC: 1.97%
+
+BreakoutRVOL: 0.79
+
+ResistanceScore: 96.04
+
+AcceptanceScore: 77.92
+
+Signal: WATCH
+
+Setup: POC_BREAKOUT
+
+Entry: 239.13
+
+Stop: 236.52
+
+Target1: 239.77
+
+Target2: 243.25
+
+RR: 0.25
+
+Shares: 383
+
+Distance50EMA: 2.47%
+
+Distance200EMA: 7.29%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: RSP
+
+Price: 215.06
+
+Score: 67.03
+
+Classification: B
+
+BreakoutScore: 80
+
+DistanceToPOC: 6.41%
+
+BreakoutRVOL: 0.73
+
+ResistanceScore: 93.95
+
+AcceptanceScore: 57.29
+
+Signal: WATCH
+
+Setup: POC_BREAKOUT
+
+Entry: 215.06
+
+Stop: 211.95
+
+Target1: 219.21
+
+Target2: 223.35
+
+RR: 1.33
+
+Shares: 321
+
+Distance50EMA: 2.97%
+
+Distance200EMA: 8.5%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: HACK
+
+Price: 110.1
+
+Score: 66.95
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 41.21%
+
+BreakoutRVOL: 0.75
+
+ResistanceScore: 100
+
+AcceptanceScore: 37.51
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 110.1
+
+Stop: 102.78
+
+Target1: 117.42
+
+Target2: 124.74
+
+RR: 1.0
+
+Shares: 136
+
+Distance50EMA: 11.74%
+
+Distance200EMA: 26.4%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: KRE
+
+Price: 77.92
+
+Score: 66.69
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 13.08%
+
+BreakoutRVOL: 1.44
+
+ResistanceScore: 100
+
+AcceptanceScore: 54.4
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 77.92
+
+Stop: 75.32
+
+Target1: 80.52
+
+Target2: 83.11
+
+RR: 1.0
+
+Shares: 384
+
+Distance50EMA: 7.98%
+
+Distance200EMA: 15.74%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: GS
+
+Price: 1095.46
+
+Score: 66.09
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 18.55%
+
+BreakoutRVOL: 1.13
+
+ResistanceScore: 73.74
+
+AcceptanceScore: 51.27
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 1095.46
+
+Stop: 1022.64
+
+Target1: 1168.28
+
+Target2: 1241.1
+
+RR: 1.0
+
+Shares: 13
+
+Distance50EMA: 6.84%
+
+Distance200EMA: 21.28%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: MPC
+
+Price: 305.85
+
+Score: 65.96
+
+Classification: B
+
+BreakoutScore: 0
+
+DistanceToPOC: 21.74%
+
+BreakoutRVOL: 0.79
+
+ResistanceScore: 100
+
+AcceptanceScore: 37.88
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 305.85
+
+Stop: 287.99
+
+Target1: 323.71
+
+Target2: 341.58
+
+RR: 1.0
+
+Shares: 55
+
+Distance50EMA: 17.1%
+
+Distance200EMA: 37.63%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: HDV
+
+Price: 28.36
+
+Score: 65.79
+
+Classification: B
+
+BreakoutScore: 80
+
+DistanceToPOC: 6.3%
+
+BreakoutRVOL: 0.95
+
+ResistanceScore: 100
+
+AcceptanceScore: 59.52
+
+Signal: WATCH
+
+Setup: POC_BREAKOUT
+
+Entry: 28.36
+
+Stop: 27.79
+
+Target1: 29.12
+
+Target2: 29.88
+
+RR: 1.33
+
+Shares: 1754
+
+Distance50EMA: 3.5%
+
+Distance200EMA: 8.81%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: PYPL
+
+Price: 56.73
+
+Score: 64.82
+
+Classification: C
+
+BreakoutScore: 0
+
+DistanceToPOC: 27.8%
+
+BreakoutRVOL: 1.66
+
+ResistanceScore: 100
+
+AcceptanceScore: 46.59
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 56.73
+
+Stop: 52.47
+
+Target1: 68.82
+
+Target2: 73.08
+
+RR: 2.84
+
+Shares: 234
+
+Distance50EMA: 24.44%
+
+Distance200EMA: 9.99%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: IWDA.L
+
+Price: 144.49
+
+Score: 64.37
+
+Classification: C
+
+BreakoutScore: 100
+
+DistanceToPOC: 0.47%
+
+BreakoutRVOL: 0.63
+
+ResistanceScore: 0
+
+AcceptanceScore: 76.25
+
+Signal: NEUTRAL
+
+Setup: POC_BREAKOUT
+
+Entry: 144.49
+
+Stop: 142.66
+
+Target1: 144.68
+
+Target2: 147.13
+
+RR: 0.1
+
+Shares: 546
+
+Distance50EMA: 2.07%
+
+Distance200EMA: 7.97%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: PSX
+
+Price: 201.32
+
+Score: 63.19
+
+Classification: C
+
+BreakoutScore: 0
+
+DistanceToPOC: 15.98%
+
+BreakoutRVOL: 0.85
+
+ResistanceScore: 100
+
+AcceptanceScore: 48.53
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 201.32
+
+Stop: 189.34
+
+Target1: 213.3
+
+Target2: 225.27
+
+RR: 1.0
+
+Shares: 83
+
+Distance50EMA: 12.81%
+
+Distance200EMA: 26.87%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: CSPX.L
+
+Price: 815.07
+
+Score: 62.84
+
+Classification: C
+
+BreakoutScore: 100
+
+DistanceToPOC: 2.58%
+
+BreakoutRVOL: 0.77
+
+ResistanceScore: 19.35
+
+AcceptanceScore: 67.71
+
+Signal: NEUTRAL
+
+Setup: POC_BREAKOUT
+
+Entry: 815.07
+
+Stop: 803.87
+
+Target1: 821.11
+
+Target2: 836.04
+
+RR: 0.54
+
+Shares: 89
+
+Distance50EMA: 2.23%
+
+Distance200EMA: 8.42%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: CRWD
+
+Price: 203.76
+
+Score: 62.73
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 86.07%
+
+BreakoutRVOL: 0.7
+
+ResistanceScore: 72.6
+
+AcceptanceScore: 37.01
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 203.76
+
+Stop: 180.91
+
+Target1: 226.61
+
+Target2: 249.47
+
+RR: 1.0
+
+Shares: 43
+
+Distance50EMA: 19.57%
+
+Distance200EMA: 50.76%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: REET
+
+Price: 28.49
+
+Score: 62.55
+
+Classification: C
+
+BreakoutScore: 60
+
+DistanceToPOC: 4.94%
+
+BreakoutRVOL: 1.58
+
+ResistanceScore: 100
+
+AcceptanceScore: 75.78
+
+Signal: NEUTRAL
+
+Setup: POC_ACCEPTANCE
+
+Entry: 28.49
+
+Stop: 28.1
+
+Target1: 29.12
+
+Target2: 29.75
+
+RR: 1.62
+
+Shares: 2564
+
+Distance50EMA: 4.0%
+
+Distance200EMA: 9.09%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: TGT
+
+Price: 140.21
+
+Score: 61.4
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 10.75%
+
+BreakoutRVOL: 0.9
+
+ResistanceScore: 81.73
+
+AcceptanceScore: 48.99
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 140.21
+
+Stop: 132.13
+
+Target1: 148.29
+
+Target2: 156.38
+
+RR: 1.0
+
+Shares: 123
+
+Distance50EMA: 8.16%
+
+Distance200EMA: 20.51%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: AMAT
+
+Price: 560.93
+
+Score: 61.35
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 44.48%
+
+BreakoutRVOL: 0.68
+
+ResistanceScore: 0
+
+AcceptanceScore: 36.77
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 560.93
+
+Stop: 457.58
+
+Target1: 574.54
+
+Target2: 583.01
+
+RR: 0.13
+
+Shares: 9
+
+Distance50EMA: 4.96%
+
+Distance200EMA: 44.56%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: SPYD
+
+Price: 49.54
+
+Score: 61.01
+
+Classification: C
+
+BreakoutScore: 60
+
+DistanceToPOC: 10.14%
+
+BreakoutRVOL: 0.73
+
+ResistanceScore: 100
+
+AcceptanceScore: 47.27
+
+Signal: NEUTRAL
+
+Setup: LVN_EXPANSION
+
+Entry: 49.54
+
+Stop: 48.4
+
+Target1: 50.68
+
+Target2: 51.81
+
+RR: 1.0
+
+Shares: 877
+
+Distance50EMA: 4.34%
+
+Distance200EMA: 9.58%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: KO
+
+Price: 84.92
+
+Score: 60.83
+
+Classification: C
+
+BreakoutScore: 60
+
+DistanceToPOC: 4.88%
+
+BreakoutRVOL: 0.89
+
+ResistanceScore: 91.13
+
+AcceptanceScore: 68.87
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 84.92
+
+Stop: 81.33
+
+Target1: 88.51
+
+Target2: 92.09
+
+RR: 1.0
+
+Shares: 278
+
+Distance50EMA: 5.12%
+
+Distance200EMA: 12.29%
+
+Extension: NORMAL
+
+==================================================
+
+
+TOP BREAKOUT SETUPS
+
+
+==================================================
+
+Ticker: UNH
+
+Classification: D
+
+Score: 46.6905
+
+BreakoutRank: 46.19
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 414.16
+
+V2Stage: CONFIRMED_BREAKOUT
+
+V2Distance: 2.23%
+
+V2ClosesAbove: 2
+
+V2Retest: False
+
+V2BreakoutAge: 14
+
+V2Quality: 82.0
+
+V2Classification: A
+
+EntryQuality: 80
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 81.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 2.07
+
+DistanceToPOC: 50.43%
+
+Distance50EMA: 6.62%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 423.38
+
+V2Stop: 411.05
+
+V2FixedTarget1: 441.87
+
+V2FixedTarget2: 454.2
+
+V2FixedRR: 1.5
+
+V2NearestResistance: 527.11
+
+V2NearestResistanceRR: 8.42
+
+V2PrimaryTarget: 527.11
+
+V2PrimaryTargetRR: 8.42
+
+V2RiskPerShare: 12.33
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 423.38
+
+Stop: 398.1
+
+Target1: 430.55
+
+Target2: 455.83
+
+RR: 0.28
+
+Shares: 39
+
+==================================================
+
+
+==================================================
+
+Ticker: JPM
+
+Classification: D
+
+Score: 50.25
+
+BreakoutRank: 50.21
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 341.91
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 0.36%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 2
+
+V2Quality: 77.0
+
+V2Classification: A
+
+EntryQuality: 85
+
+EntryClassification: EXCELLENT
+
+FinalBreakoutRank: 80.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 1.1
+
+DistanceToPOC: 10.93%
+
+Distance50EMA: 6.69%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 343.15
+
+V2Stop: 339.35
+
+V2FixedTarget1: 348.86
+
+V2FixedTarget2: 352.66
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 3.8
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 343.15
+
+Stop: 327.78
+
+Target1: 358.52
+
+Target2: 373.89
+
+RR: 1.0
+
+Shares: 65
+
+==================================================
+
+
+==================================================
+
+Ticker: SVXY
+
+Classification: C
+
+Score: 56.12
+
+BreakoutRank: 45.8
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 57.46
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.15%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 5
+
+V2Quality: 76.0
+
+V2Classification: A
+
+EntryQuality: 75
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 75.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.73
+
+DistanceToPOC: 25.61%
+
+Distance50EMA: 5.44%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 58.12
+
+V2Stop: 57.03
+
+V2FixedTarget1: 59.76
+
+V2FixedTarget2: 60.85
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 1.09
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 58.12
+
+Stop: 56.09
+
+Target1: 60.15
+
+Target2: 62.17
+
+RR: 1.0
+
+Shares: 492
+
+==================================================
+
+
+==================================================
+
+Ticker: KRE
+
+Classification: B
+
+Score: 66.69
+
+BreakoutRank: 51.14
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 76.84
+
+V2Stage: INITIAL_BREAKOUT
+
+V2Distance: 1.41%
+
+V2ClosesAbove: 1
+
+V2Retest: False
+
+V2BreakoutAge: 0
+
+V2Quality: 65.0
+
+V2Classification: B
+
+EntryQuality: 84
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 72.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 1.44
+
+DistanceToPOC: 13.08%
+
+Distance50EMA: 7.98%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: WATCH
+
+V2Entry: 77.92
+
+V2Stop: 76.26
+
+V2FixedTarget1: 80.4
+
+V2FixedTarget2: 82.06
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 1.66
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 77.92
+
+Stop: 75.32
+
+Target1: 80.52
+
+Target2: 83.11
+
+RR: 1.0
+
+Shares: 384
+
+==================================================
+
+
+==================================================
+
+Ticker: SCHW
+
+Classification: IGNORE
+
+Score: 42.77
+
+BreakoutRank: 49.54
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 100.4
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 2.39%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 8
+
+V2Quality: 72.0
+
+V2Classification: B
+
+EntryQuality: 67
+
+EntryClassification: ACCEPTABLE
+
+FinalBreakoutRank: 70.0
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.95
+
+DistanceToPOC: 11.3%
+
+Distance50EMA: 8.64%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: SELL WATCH
+
+V2Entry: 102.8
+
+V2Stop: 99.65
+
+V2FixedTarget1: 107.53
+
+V2FixedTarget2: 110.68
+
+V2FixedRR: 1.5
+
+V2NearestResistance: 104.03
+
+V2NearestResistanceRR: 0.39
+
+V2PrimaryTarget: 106.76
+
+V2PrimaryTargetRR: 1.25
+
+V2RiskPerShare: 3.15
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 102.8
+
+Stop: 97.84
+
+Target1: 104.66
+
+Target2: 109.62
+
+RR: 0.38
+
+Shares: 201
+
+==================================================
+
+Saved scanner_results.csv
+Email sent.

@@ -1,0 +1,3 @@
+symbol,signal,price,rsi,adx,hist,volume_surge,quality,stop_loss,shares,position_value,date
+USO,SELL,142.54,49.76,20.58,-0.1898,1.03,70,156.28,72,10262.88,2026-05-21
+WMT,SELL,121.34,31.71,20.02,-0.6822,2.87,90,127.75,156,18929.04,2026-05-21

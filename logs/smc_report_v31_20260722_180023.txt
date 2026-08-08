@@ -1,0 +1,51 @@
+================================================================================
+🎯 SMC SCANNER v3.1 - FIXED (No Conflicting Signals)
+Generated: 2026-07-22 18:00:23
+Signals: 0 STRONG BUY | 0 BUY | 0 WATCH
+EXIT Signals: 4
+================================================================================
+
+🚪 EXIT SIGNALS (Take Profits Now!)
+--------------------------------------------------------------------------------
+
+🚨 UBER: EXIT POSITION @ $70.59
+  Reasons:
+    • BEARISH OB - Institutional selling (2 zones)
+  ⚠️  DO NOT BUY - Bearish conditions present
+
+
+🚨 PG: EXIT POSITION @ $149.76
+  Reasons:
+    • PREMIUM ZONE - Take profits
+    • BEARISH OB - Institutional selling (2 zones)
+  ⚠️  DO NOT BUY - Bearish conditions present
+
+
+🚨 SBUX: EXIT POSITION @ $104.23
+  Reasons:
+    • BEARISH OB - Institutional selling (1 zones)
+  ⚠️  DO NOT BUY - Bearish conditions present
+
+
+🚨 ABNB: EXIT POSITION @ $140.80
+  Reasons:
+    • BEARISH OB - Institutional selling (1 zones)
+  ⚠️  DO NOT BUY - Bearish conditions present
+
+
+================================================================================
+📊 SUMMARY:
+  BUY: 0 STRONG | 0 BUY | 0 WATCH
+  EXIT: 4 signals
+
+💡 LEGEND:
+  BOS = Break of Structure | CHoCH = Change of Character
+  OB = Order Block | FVG = Fair Value Gap
+  R:R = Risk/Reward Ratio
+
+✅ FIXES APPLIED:
+  • No conflicting BUY + EXIT signals
+  • All R:R ratios are positive
+  • All targets above entry price
+  • EXIT signals properly separated
+================================================================================

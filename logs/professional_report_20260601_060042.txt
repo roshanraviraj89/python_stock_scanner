@@ -1,0 +1,59 @@
+================================================================================
+📊 PROFESSIONAL SUPERTREND SCANNER REPORT v5.0 COMPLETE
+Generated: 2026-06-01 06:00:42
+Market Regime: BULL
+Signals: 1 BUY | 0 SELL
+Reversals: 141 total | 90 high-confidence
+Patterns: 184 total | 87 high-confidence
+================================================================================
+
+🎯 BUY OPPORTUNITIES
+--------------------------------------------------------------------------------
+
+████████████████████████████████████████████████████████████
+🎯 NET: BUY @ $241.82
+████████████████████████████████████████████████████████████
+
+📊 SIGNAL QUALITY:
+  • Quality: 55/100 | Strength: 90/100
+  • RS vs SPY: 1.13x
+  • Volume: 1.1x | RSI: 76.7
+
+🔄 REVERSAL SIGNALS (2):
+  ⭐ BEARISH_DIVERGENCE: Price HH $221.11, RSI LH 38.6
+     Confidence: HIGH | Strength: 85/100
+  ○ FIB_BOUNCE: Bounced at Fib 0.382
+     Confidence: MEDIUM | Strength: 70/100
+
+📐 CHART PATTERNS DETECTED (2):
+  ⭐ 📈 INVERSE_HEAD_AND_SHOULDERS: Inverse H&S pattern
+     Confidence: HIGH | Strength: 85/100
+     Status: FORMING
+     Target: $1015.85
+  ○ 📉 DOUBLE_TOP: Double Top @ $229.15
+     Confidence: MEDIUM | Strength: 80/100
+     Target: $105.10
+
+💼 POSITION SIZING:
+  • Buy 26 shares @ $241.82
+  • Position Value: $6,287
+  • Stop Loss: $204.73
+
+
+💪 STRONG POSITIONS
+--------------------------------------------------------------------------------
+XME      $  125.21 | S:100/100 | 📐1
+QCOM     $  251.02 | S:100/100
+EMIM.L   $ 4160.00 | S:100/100 | 🔄1 | 📐1
+EWJ      $   92.96 | S:100/100 | 📐2
+SPXL     $  284.65 | S:100/100 | 🔄2
+EMB      $   96.43 | S:100/100 | 📐2
+AGG      $   99.06 | S:100/100 | 📐4
+SAP      $  181.79 | S:100/100 | 🔄2 | 📐3
+ORCL     $  225.78 | S:100/100 | 🔄2
+TLT      $   85.76 | S:100/100 | 🔄1 | 📐2
+
+================================================================================
+SUMMARY: 1 BUY | 0 SELL | 141 Monitor
+Reversals: 141 | Patterns: 184
+================================================================================

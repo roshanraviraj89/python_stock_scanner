@@ -1,0 +1,5430 @@
+Downloading SPY...
+Loaded 221 symbols
+[1/221] Scanning AAPL
+Downloaded AAPL
+
+Top Valid Supports
+  296.93  DistATR= 1.75  Trade= 160.8  Rank= 195.0  Strength=100.0
+  309.87  DistATR= 0.37  Trade= 154.7  Rank= 160.6  Strength= 86.6
+  271.89  DistATR= 4.43  Trade=  66.5  Rank= 119.5  Strength= 61.5
+
+Top Valid Resistances
+  315.19  DistATR= 0.20  Trade=  57.0  Rank=  58.2  Strength= 29.2
+  345.05  DistATR= 3.39  Trade=  22.3  Rank=  33.8  Strength= 10.8
+  334.99  DistATR= 2.32  Trade=   0.8  Rank=   1.0  Strength=  1.0
+AAPL Price=313.33 POC=309.89 VAH=315.83 VAL=270.25
+[2/221] Scanning ABBV
+Downloaded ABBV
+
+Top Valid Supports
+  243.57  DistATR= 0.37  Trade=  91.8  Rank=  95.3  Strength= 51.3
+  221.93  DistATR= 3.57  Trade=  83.9  Rank= 130.6  Strength= 71.6
+  212.22  DistATR= 5.01  Trade=  68.7  Rank= 137.8  Strength= 76.8
+
+Top Valid Resistances
+  250.04  DistATR= 0.59  Trade= 183.4  Rank= 195.0  Strength=100.0
+  266.72  DistATR= 3.07  Trade=  41.4  Rank=  59.7  Strength= 19.7
+  260.38  DistATR= 2.13  Trade=   4.2  Rank=   5.3  Strength=  5.3
+ABBV Price=246.04 POC=204.23 VAH=245.61 VAL=194.09
+[3/221] Scanning ABNB
+Downloaded ABNB
+
+Top Valid Supports
+  132.33  DistATR= 7.55  Trade=  51.1  Rank= 145.9  Strength= 57.9
+  134.08  DistATR= 7.26  Trade=  37.0  Rank= 105.8  Strength= 41.8
+  136.39  DistATR= 6.88  Trade=  30.7  Rank=  87.7  Strength= 32.7
+
+Top Valid Resistances
+  190.12  DistATR= 1.99  Trade=   0.3  Rank=   0.4  Strength=  0.4
+ABNB Price=178.07 POC=139.74 VAH=150.56 VAL=132.90
+[4/221] Scanning ABT
+Downloaded ABT
+
+Top Valid Supports
+   86.97  DistATR= 7.38  Trade=  81.9  Rank= 234.0  Strength=100.0
+  100.64  DistATR= 2.54  Trade=  49.2  Rank=  65.9  Strength= 26.9
+   90.07  DistATR= 6.28  Trade=  45.6  Rank= 122.5  Strength= 48.5
+
+Top Valid Resistances
+  110.12  DistATR= 0.82  Trade=  44.6  Rank=  48.6  Strength= 14.6
+  129.93  DistATR= 7.83  Trade=  38.2  Rank= 109.3  Strength= 47.3
+  109.09  DistATR= 0.45  Trade=  23.8  Rank=  24.9  Strength= 12.9
+ABT Price=107.81 POC=87.12 VAH=96.29 VAL=82.82
+[5/221] Scanning ADBE
+Downloaded ADBE
+
+Top Valid Supports
+  243.89  DistATR= 1.64  Trade= 153.0  Rank= 183.0  Strength=100.0
+  251.23  DistATR= 1.07  Trade= 153.0  Rank= 171.4  Strength= 94.4
+  235.82  DistATR= 2.26  Trade=  94.8  Rank= 122.5  Strength= 66.5
+
+Top Valid Resistances
+  274.62  DistATR= 0.72  Trade=  31.4  Rank=  33.9  Strength= 10.9
+  362.03  DistATR= 7.44  Trade=  27.6  Rank=  78.8  Strength= 43.8
+  355.72  DistATR= 6.95  Trade=  10.2  Rank=  29.1  Strength= 12.1
+ADBE Price=265.21 POC=244.72 VAH=261.79 VAL=217.42
+[6/221] Scanning ADP
+Downloaded ADP
+
+Top Valid Supports
+  219.21  DistATR= 5.70  Trade=  84.8  Rank= 197.0  Strength=100.0
+  208.86  DistATR= 6.83  Trade=  64.6  Rank= 184.5  Strength= 90.5
+  253.91  DistATR= 1.90  Trade=  57.2  Rank=  70.7  Strength= 35.7
+
+Top Valid Resistances
+  280.88  DistATR= 1.05  Trade=  98.1  Rank= 109.6  Strength= 51.6
+  285.86  DistATR= 1.59  Trade=  74.0  Rank=  88.0  Strength= 47.0
+  299.97  DistATR= 3.13  Trade=  68.2  Rank=  99.3  Strength= 46.3
+ADP Price=271.32 POC=217.71 VAH=229.91 VAL=192.37
+[7/221] Scanning AEM
+Downloaded AEM
+
+Top Valid Supports
+  145.91  DistATR= 4.73  Trade=  82.1  Rank= 156.0  Strength=100.0
+  171.75  DistATR= 1.02  Trade=  75.7  Rank=  84.3  Strength= 55.3
+  166.88  DistATR= 1.72  Trade=  62.4  Rank=  75.3  Strength= 46.3
+
+Top Valid Resistances
+  183.01  DistATR= 0.60  Trade=  43.2  Rank=  46.0  Strength= 31.0
+  178.83  DistATR= 0.00  Trade=  18.9  Rank=  18.9  Strength= 10.9
+  223.88  DistATR= 6.48  Trade=  14.0  Rank=  39.7  Strength= 22.7
+AEM Price=178.82 POC=145.11 VAH=181.77 VAL=135.27
+[8/221] Scanning AMAT
+Downloaded AMAT
+
+Top Valid Supports
+  433.23  DistATR= 2.90  Trade= 123.6  Rank= 174.0  Strength=100.0
+  387.30  DistATR= 4.16  Trade=  59.5  Rank= 101.8  Strength= 63.8
+  397.58  DistATR= 3.87  Trade=  40.5  Rank=  66.1  Strength= 37.1
+
+Top Valid Resistances
+  582.20  DistATR= 1.18  Trade= 103.0  Rank= 116.7  Strength= 66.7
+  546.14  DistATR= 0.19  Trade=  45.7  Rank=  46.6  Strength= 26.6
+  619.79  DistATR= 2.21  Trade=  22.8  Rank=  29.2  Strength= 15.2
+AMAT Price=539.14 POC=387.25 VAH=582.12 VAL=374.81
+[9/221] Scanning AMD
+Downloaded AMD
+
+Top Valid Supports
+  348.11  DistATR= 3.39  Trade=  46.6  Rank=  70.4  Strength= 32.4
+  197.86  DistATR= 7.15  Trade=  42.3  Rank= 120.8  Strength= 53.8
+  444.19  DistATR= 0.98  Trade=  37.1  Rank=  41.1  Strength= 12.1
+
+Top Valid Resistances
+  521.70  DistATR= 0.96  Trade= 214.2  Rank= 237.0  Strength=100.0
+  575.45  DistATR= 2.31  Trade=  66.9  Rank=  87.0  Strength= 32.0
+  488.66  DistATR= 0.13  Trade=  49.5  Rank=  50.2  Strength= 21.2
+AMD Price=483.36 POC=503.18 VAH=580.85 VAL=351.74
+[10/221] Scanning AMZN
+Downloaded AMZN
+
+Top Valid Supports
+  224.63  DistATR= 4.99  Trade=  98.7  Rank= 197.0  Strength=100.0
+  244.54  DistATR= 3.00  Trade=  66.5  Rank=  95.0  Strength= 48.0
+  231.22  DistATR= 4.33  Trade=  65.7  Rank= 115.9  Strength= 57.9
+
+Top Valid Resistances
+  287.26  DistATR= 1.28  Trade=  15.6  Rank=  17.9  Strength=  3.9
+  278.19  DistATR= 0.37  Trade=   9.5  Rank=   9.9  Strength=  3.9
+  274.75  DistATR= 0.03  Trade=   0.8  Rank=   0.8  Strength=  0.8
+AMZN Price=274.48 POC=245.67 VAH=263.94 VAL=225.74
+[11/221] Scanning ANET
+Downloaded ANET
+
+Top Valid Supports
+  159.28  DistATR= 2.66  Trade= 134.1  Rank= 182.6  Strength= 96.6
+  144.29  DistATR= 4.01  Trade=  98.3  Rank= 164.2  Strength= 91.2
+  139.77  DistATR= 4.42  Trade=  98.2  Rank= 176.0  Strength=100.0
+
+Top Valid Resistances
+  215.50  DistATR= 2.43  Trade=  15.7  Rank=  20.7  Strength=  6.7
+  189.82  DistATR= 0.10  Trade=   1.5  Rank=   1.5  Strength=  1.5
+  202.12  DistATR= 1.22  Trade=   1.0  Rank=   1.1  Strength=  1.1
+ANET Price=188.67 POC=140.81 VAH=171.03 VAL=137.89
+[12/221] Scanning APD
+Downloaded APD
+
+Top Valid Supports
+  296.25  DistATR= 1.06  Trade= 187.3  Rank= 209.5  Strength= 72.5
+  278.74  DistATR= 3.64  Trade= 159.5  Rank= 251.0  Strength=100.0
+  291.92  DistATR= 1.70  Trade=  62.2  Rank=  74.9  Strength= 27.9
+
+Top Valid Resistances
+  303.98  DistATR= 0.08  Trade=  72.2  Rank=  72.8  Strength= 23.8
+  314.87  DistATR= 1.69  Trade=  14.3  Rank=  17.2  Strength=  3.2
+  317.28  DistATR= 2.04  Trade=   6.3  Rank=   7.9  Strength=  1.9
+APD Price=303.44 POC=296.30 VAH=303.26 VAL=281.44
+[13/221] Scanning APP
+Downloaded APP
+
+Top Valid Supports
+  334.28  DistATR= 0.50  Trade= 122.5  Rank= 128.9  Strength= 58.9
+  250.19  DistATR= 3.86  Trade=  15.5  Rank=  25.3  Strength=  8.3
+  307.60  DistATR= 1.57  Trade=   3.4  Rank=   4.0  Strength=  4.0
+
+Top Valid Resistances
+  466.32  DistATR= 4.77  Trade= 117.6  Rank= 225.0  Strength=100.0
+  375.29  DistATR= 1.14  Trade=  58.2  Rank=  65.7  Strength= 30.7
+  392.57  DistATR= 1.83  Trade=  49.6  Rank=  60.7  Strength= 28.7
+APP Price=346.80 POC=474.20 VAH=523.47 VAL=398.85
+[14/221] Scanning ARKG
+Downloaded ARKG
+
+Top Valid Supports
+   41.88  DistATR= 0.77  Trade=  22.7  Rank=  24.6  Strength= 10.6
+   41.24  DistATR= 1.19  Trade=  16.0  Rank=  18.2  Strength=  7.2
+   33.93  DistATR= 6.03  Trade=   7.2  Rank=  18.2  Strength=  7.2
+
+Top Valid Resistances
+   44.47  DistATR= 0.95  Trade=  17.9  Rank=  19.8  Strength=  5.8
+   49.32  DistATR= 4.16  Trade=   0.4  Rank=   0.7  Strength=  0.7
+   52.31  DistATR= 6.14  Trade=   0.3  Rank=   0.9  Strength=  0.9
+ARKG Price=43.04 POC=29.91 VAH=38.91 VAL=26.27
+[15/221] Scanning ARKK
+Downloaded ARKK
+
+Top Valid Supports
+   77.22  DistATR= 0.83  Trade= 277.0  Rank= 302.0  Strength=100.0
+   74.13  DistATR= 1.99  Trade= 170.7  Rank= 213.1  Strength= 71.1
+   78.99  DistATR= 0.17  Trade=  57.4  Rank=  58.4  Strength= 18.4
+
+Top Valid Resistances
+   80.49  DistATR= 0.40  Trade= 104.9  Rank= 109.2  Strength= 36.2
+   79.75  DistATR= 0.12  Trade=  57.7  Rank=  58.4  Strength= 18.4
+   84.23  DistATR= 1.80  Trade=  17.7  Rank=  21.6  Strength=  4.6
+ARKK Price=79.43 POC=77.20 VAH=80.57 VAL=73.63
+[16/221] Scanning ARKQ
+Downloaded ARKQ
+
+Top Valid Supports
+  122.38  DistATR= 1.35  Trade=  70.3  Rank=  81.3  Strength= 23.3
+  118.69  DistATR= 2.27  Trade=  60.6  Rank=  78.4  Strength= 26.4
+  114.90  DistATR= 3.21  Trade=  48.4  Rank=  71.2  Strength= 21.2
+
+Top Valid Resistances
+  130.87  DistATR= 0.75  Trade= 282.2  Rank= 305.0  Strength=100.0
+  137.71  DistATR= 2.44  Trade=  34.5  Rank=  45.6  Strength= 11.6
+  144.42  DistATR= 4.10  Trade=   9.8  Rank=  16.7  Strength=  2.7
+ARKQ Price=127.85 POC=129.62 VAH=137.20 VAL=118.43
+[17/221] Scanning ARM
+Downloaded ARM
+
+Top Valid Supports
+  217.24  DistATR= 2.71  Trade= 161.9  Rank= 222.0  Strength=100.0
+  115.02  DistATR= 6.94  Trade=  32.4  Rank=  92.6  Strength= 45.6
+  101.62  DistATR= 7.49  Trade=  24.5  Rank=  70.0  Strength= 32.0
+
+Top Valid Resistances
+  372.74  DistATR= 3.73  Trade=  11.4  Rank=  18.2  Strength=  7.2
+  452.70  DistATR= 7.05  Trade=   6.8  Rank=  19.5  Strength=  5.5
+  427.99  DistATR= 6.02  Trade=   0.5  Rank=   1.2  Strength=  1.2
+ARM Price=282.57 POC=210.06 VAH=370.77 VAL=191.15
+[18/221] Scanning ASML
+Downloaded ASML
+
+Top Valid Supports
+ 1445.31  DistATR= 3.78  Trade=  82.7  Rank= 133.0  Strength= 65.0
+ 1725.37  DistATR= 0.20  Trade=  70.1  Rank=  71.5  Strength= 36.5
+ 1380.81  DistATR= 4.61  Trade=  36.5  Rank=  67.7  Strength= 35.7
+
+Top Valid Resistances
+ 1774.59  DistATR= 0.43  Trade= 192.4  Rank= 201.0  Strength=100.0
+ 1881.40  DistATR= 1.80  Trade=  26.5  Rank=  32.3  Strength= 12.3
+ 1997.38  DistATR= 3.28  Trade=  14.2  Rank=  21.1  Strength=  7.1
+ASML Price=1740.99 POC=1771.21 VAH=1887.94 VAL=1472.08
+[19/221] Scanning AVGO
+Downloaded AVGO
+
+Top Valid Supports
+  378.55  DistATR= 3.04  Trade= 122.5  Rank= 176.0  Strength=100.0
+  392.34  DistATR= 2.19  Trade= 121.3  Rank= 155.2  Strength= 81.2
+  404.03  DistATR= 1.46  Trade=  84.5  Rank=  99.0  Strength= 55.0
+
+Top Valid Resistances
+  494.22  DistATR= 4.10  Trade=  12.8  Rank=  21.7  Strength=  7.7
+  443.60  DistATR= 0.98  Trade=  10.3  Rank=  11.4  Strength=  5.4
+  436.99  DistATR= 0.57  Trade=   1.0  Rank=   1.1  Strength=  1.1
+AVGO Price=427.76 POC=383.14 VAH=420.83 VAL=369.26
+[20/221] Scanning AXP
+Downloaded AXP
+
+Top Valid Supports
+  313.91  DistATR= 3.33  Trade= 175.4  Rank= 263.0  Strength=100.0
+  336.16  DistATR= 0.59  Trade=  69.2  Rank=  73.5  Strength= 26.5
+  306.47  DistATR= 4.25  Trade=  50.4  Rank=  87.6  Strength= 29.6
+
+Top Valid Resistances
+  363.54  DistATR= 2.79  Trade=  20.5  Rank=  28.5  Strength=  5.5
+  341.02  DistATR= 0.01  Trade=  10.8  Rank=  10.8  Strength=  2.8
+  374.77  DistATR= 4.18  Trade=   4.9  Rank=   8.4  Strength=  2.4
+AXP Price=340.91 POC=312.48 VAH=338.16 VAL=298.92
+[21/221] Scanning BABA
+Downloaded BABA
+
+Top Valid Supports
+  127.46  DistATR= 0.27  Trade=  67.8  Rank=  69.7  Strength= 34.7
+  119.47  DistATR= 2.53  Trade=  52.4  Rank=  70.1  Strength= 35.1
+  125.99  DistATR= 0.69  Trade=  49.9  Rank=  53.6  Strength= 27.6
+
+Top Valid Resistances
+  131.51  DistATR= 0.88  Trade= 180.6  Rank= 198.0  Strength=100.0
+  128.73  DistATR= 0.09  Trade=  50.1  Rank=  50.6  Strength= 27.6
+  141.93  DistATR= 3.83  Trade=  30.4  Rank=  49.2  Strength= 23.2
+BABA Price=128.41 POC=131.61 VAH=142.32 VAL=112.87
+[22/221] Scanning BAC
+Downloaded BAC
+
+Top Valid Supports
+   61.44  DistATR= 1.71  Trade=  57.6  Rank=  69.5  Strength= 22.5
+   56.84  DistATR= 6.25  Trade=   0.3  Rank=   0.8  Strength=  0.8
+   59.81  DistATR= 3.32  Trade=   0.0  Rank=   0.0  Strength=  0.0
+
+Top Valid Resistances
+   63.84  DistATR= 0.66  Trade=  15.4  Rank=  16.5  Strength=  2.5
+   66.79  DistATR= 3.58  Trade=   0.3  Rank=   0.4  Strength=  0.4
+   64.66  DistATR= 1.47  Trade=   0.3  Rank=   0.3  Strength=  0.3
+BAC Price=63.17 POC=51.84 VAH=57.91 VAL=47.80
+[23/221] Scanning BDX
+Downloaded BDX
+
+Top Valid Supports
+  146.02  DistATR= 6.95  Trade= 100.8  Rank= 288.0  Strength=100.0
+  155.50  DistATR= 4.81  Trade=  60.3  Rank= 116.2  Strength= 39.2
+  173.01  DistATR= 0.87  Trade=  35.1  Rank=  38.4  Strength= 12.4
+
+Top Valid Resistances
+  178.74  DistATR= 0.42  Trade=  42.6  Rank=  44.5  Strength=  9.5
+  184.61  DistATR= 1.75  Trade=  13.7  Rank=  16.6  Strength=  7.6
+  187.26  DistATR= 2.34  Trade=   0.3  Rank=   0.4  Strength=  0.4
+BDX Price=176.86 POC=153.86 VAH=157.79 VAL=144.43
+[24/221] Scanning BHP
+Downloaded BHP
+
+Top Valid Supports
+   83.23  DistATR= 3.04  Trade= 152.5  Rank= 219.0  Strength=100.0
+   79.76  DistATR= 4.50  Trade= 104.5  Rank= 190.1  Strength= 86.1
+   84.89  DistATR= 2.33  Trade=  45.5  Rank=  59.3  Strength= 27.3
+
+Top Valid Resistances
+   93.89  DistATR= 1.47  Trade=  34.4  Rank=  40.3  Strength= 14.3
+   91.32  DistATR= 0.38  Trade=   9.3  Rank=   9.7  Strength=  3.7
+BHP Price=90.41 POC=84.13 VAH=86.44 VAL=76.74
+[25/221] Scanning BITO
+Downloaded BITO
+
+Top Valid Supports
+    8.56  DistATR= 1.17  Trade= 227.7  Rank= 258.0  Strength=100.0
+    7.85  DistATR= 4.79  Trade=  15.4  Rank=  29.5  Strength=  6.5
+    8.14  DistATR= 3.31  Trade=   8.6  Rank=  12.8  Strength=  6.8
+
+Top Valid Resistances
+    8.87  DistATR= 0.41  Trade=  56.6  Rank=  59.0  Strength= 21.0
+    8.98  DistATR= 0.97  Trade=  38.2  Rank=  42.3  Strength= 13.3
+    9.12  DistATR= 1.68  Trade=  23.8  Rank=  28.6  Strength=  8.6
+BITO Price=8.79 POC=8.65 VAH=9.12 VAL=7.85
+[26/221] Scanning BKNG
+Downloaded BKNG
+
+Top Valid Supports
+  165.09  DistATR= 6.04  Trade=  96.9  Rank= 245.0  Strength=100.0
+  174.47  DistATR= 4.89  Trade=  88.1  Rank= 172.5  Strength= 69.5
+  181.07  DistATR= 4.09  Trade=  83.0  Rank= 140.4  Strength= 54.4
+
+Top Valid Resistances
+  219.29  DistATR= 0.60  Trade=   7.5  Rank=   8.0  Strength=  5.0
+  222.00  DistATR= 0.93  Trade=   2.7  Rank=   3.0  Strength=  3.0
+  223.43  DistATR= 1.10  Trade=   2.7  Rank=   3.0  Strength=  3.0
+BKNG Price=214.42 POC=167.56 VAH=185.36 VAL=162.95
+[27/221] Scanning BLK
+Downloaded BLK
+
+Top Valid Supports
+ 1040.61  DistATR= 3.73  Trade= 149.8  Rank= 239.0  Strength=100.0
+ 1059.03  DistATR= 3.01  Trade= 143.5  Rank= 205.4  Strength= 84.4
+ 1008.99  DistATR= 4.96  Trade=  84.4  Rank= 167.5  Strength= 64.5
+
+Top Valid Resistances
+ 1150.97  DistATR= 0.57  Trade=  26.2  Rank=  27.8  Strength=  4.8
+ 1168.97  DistATR= 1.27  Trade=  11.3  Rank=  12.9  Strength=  3.9
+ 1200.54  DistATR= 2.50  Trade=   0.3  Rank=   0.4  Strength=  0.4
+BLK Price=1136.39 POC=1043.96 VAH=1091.47 VAL=994.18
+[28/221] Scanning BOTZ
+Downloaded BOTZ
+
+Top Valid Supports
+   36.49  DistATR= 1.45  Trade= 186.3  Rank= 218.0  Strength=100.0
+   37.19  DistATR= 0.54  Trade= 132.4  Rank= 140.0  Strength= 67.0
+   37.50  DistATR= 0.14  Trade=  61.9  Rank=  62.8  Strength= 28.8
+
+Top Valid Resistances
+   38.12  DistATR= 0.66  Trade= 190.5  Rank= 204.0  Strength= 95.0
+   38.51  DistATR= 1.17  Trade=  81.3  Rank=  92.1  Strength= 43.1
+   40.22  DistATR= 3.38  Trade=  41.9  Rank=  63.4  Strength= 28.4
+BOTZ Price=37.61 POC=38.19 VAH=39.23 VAL=34.04
+[29/221] Scanning BRK-B
+Downloaded BRK-B
+
+Top Valid Supports
+  478.53  DistATR= 5.81  Trade= 111.5  Rank= 266.0  Strength=100.0
+  493.68  DistATR= 3.77  Trade=  68.7  Rank= 110.4  Strength= 43.4
+  485.89  DistATR= 4.82  Trade=  57.0  Rank= 110.0  Strength= 43.0
+
+Top Valid Resistances
+  525.44  DistATR= 0.49  Trade=   0.7  Rank=   0.7  Strength=  0.7
+  530.38  DistATR= 1.15  Trade=   0.6  Rank=   0.7  Strength=  0.7
+  536.52  DistATR= 1.98  Trade=   0.6  Rank=   0.7  Strength=  0.7
+BRK-B Price=521.80 POC=478.75 VAH=496.57 VAL=472.00
+[30/221] Scanning BUG
+Downloaded BUG
+
+Top Valid Supports
+   33.72  DistATR= 6.38  Trade=  76.7  Rank= 212.0  Strength=100.0
+   39.15  DistATR= 2.03  Trade=  68.8  Rank=  86.3  Strength= 33.3
+   40.75  DistATR= 0.75  Trade=  41.7  Rank=  45.1  Strength= 19.1
+
+Top Valid Resistances
+   42.63  DistATR= 0.76  Trade=  47.0  Rank=  50.9  Strength= 15.9
+   41.73  DistATR= 0.04  Trade=   0.9  Rank=   0.9  Strength=  0.9
+   46.51  DistATR= 3.87  Trade=   0.4  Rank=   0.6  Strength=  0.6
+BUG Price=41.68 POC=33.91 VAH=42.51 VAL=30.58
+[31/221] Scanning C
+Downloaded C
+
+Top Valid Supports
+  127.77  DistATR= 2.04  Trade= 234.1  Rank= 294.0  Strength=100.0
+  132.42  DistATR= 0.73  Trade=  67.8  Rank=  73.1  Strength= 23.1
+  123.24  DistATR= 3.32  Trade=  31.8  Rank=  47.5  Strength= 15.5
+
+Top Valid Resistances
+  138.74  DistATR= 1.05  Trade=  37.3  Rank=  41.7  Strength= 12.7
+  140.26  DistATR= 1.48  Trade=  25.0  Rank=  29.4  Strength=  9.4
+  142.41  DistATR= 2.09  Trade=  15.3  Rank=  19.3  Strength=  5.3
+C Price=135.00 POC=131.24 VAH=138.43 VAL=120.47
+[32/221] Scanning CAT
+Downloaded CAT
+
+Top Valid Supports
+  782.71  DistATR= 1.42  Trade=  21.9  Rank=  25.6  Strength=  8.6
+  664.61  DistATR= 4.25  Trade=  18.9  Rank=  32.8  Strength= 12.8
+  569.30  DistATR= 6.53  Trade=   6.7  Rank=  19.2  Strength=  5.2
+
+Top Valid Resistances
+  882.46  DistATR= 0.96  Trade= 208.7  Rank= 231.0  Strength=100.0
+  919.26  DistATR= 1.85  Trade=  80.4  Rank=  98.6  Strength= 45.6
+  989.07  DistATR= 3.52  Trade=  32.9  Rank=  50.7  Strength= 21.7
+CAT Price=842.19 POC=890.58 VAH=958.91 VAL=786.06
+[33/221] Scanning CAVA
+Downloaded CAVA
+
+Top Valid Supports
+   60.94  DistATR= 0.48  Trade= 126.7  Rank= 133.0  Strength= 72.0
+   58.29  DistATR= 1.33  Trade=   4.8  Rank=   5.5  Strength=  5.5
+   51.21  DistATR= 3.61  Trade=   0.3  Rank=   0.4  Strength=  0.4
+
+Top Valid Resistances
+   79.63  DistATR= 5.54  Trade=  77.7  Rank= 174.0  Strength=100.0
+   67.61  DistATR= 1.67  Trade=  72.4  Rank=  86.9  Strength= 48.9
+   76.98  DistATR= 4.68  Trade=  59.8  Rank= 112.5  Strength= 62.5
+CAVA Price=62.42 POC=79.46 VAH=96.52 VAL=71.88
+[34/221] Scanning CDNS
+Downloaded CDNS
+
+Top Valid Supports
+  334.65  DistATR= 0.34  Trade= 124.7  Rank= 129.0  Strength= 52.0
+  293.93  DistATR= 3.33  Trade=  82.2  Rank= 123.2  Strength= 49.2
+  319.36  DistATR= 1.46  Trade=  61.4  Rank=  71.9  Strength= 28.9
+
+Top Valid Resistances
+  379.47  DistATR= 2.96  Trade= 175.4  Rank= 249.0  Strength=100.0
+  344.38  DistATR= 0.38  Trade= 132.1  Rank= 137.3  Strength= 55.3
+  356.32  DistATR= 1.25  Trade=  37.2  Rank=  42.5  Strength= 16.5
+CDNS Price=339.24 POC=333.90 VAH=386.03 VAL=318.57
+[35/221] Scanning CEG
+Downloaded CEG
+
+Top Valid Supports
+  260.13  DistATR= 0.88  Trade= 169.7  Rank= 186.0  Strength=100.0
+  244.09  DistATR= 2.32  Trade=  60.1  Rank=  78.3  Strength= 37.3
+  267.65  DistATR= 0.20  Trade=  58.0  Rank=  59.2  Strength= 33.2
+
+Top Valid Resistances
+  272.97  DistATR= 0.28  Trade= 143.1  Rank= 147.2  Strength= 85.2
+  280.72  DistATR= 0.97  Trade=  86.8  Rank=  96.2  Strength= 52.2
+  312.09  DistATR= 3.80  Trade=  78.5  Rank= 126.6  Strength= 67.6
+CEG Price=269.89 POC=272.48 VAH=291.42 VAL=249.56
+[36/221] Scanning CI
+Downloaded CI
+
+Top Valid Supports
+  280.53  DistATR= 0.22  Trade= 228.0  Rank= 233.0  Strength=100.0
+  273.64  DistATR= 0.98  Trade= 117.9  Rank= 130.7  Strength= 54.7
+  265.78  DistATR= 1.84  Trade=  95.5  Rank= 117.1  Strength= 43.1
+
+Top Valid Resistances
+  286.48  DistATR= 0.44  Trade= 168.3  Rank= 176.1  Strength= 73.1
+  291.38  DistATR= 0.98  Trade= 108.6  Rank= 120.4  Strength= 47.4
+  283.66  DistATR= 0.13  Trade= 100.7  Rank= 102.0  Strength= 41.0
+CI Price=282.49 POC=282.45 VAH=290.28 VAL=273.15
+[37/221] Scanning CIBR
+Downloaded CIBR
+
+Top Valid Supports
+   90.89  DistATR= 2.85  Trade= 158.6  Rank= 222.0  Strength=100.0
+   84.02  DistATR= 5.67  Trade=  70.8  Rank= 163.6  Strength= 74.6
+   86.84  DistATR= 4.51  Trade=   0.3  Rank=   0.6  Strength=  0.6
+
+Top Valid Resistances
+   99.67  DistATR= 0.75  Trade=  39.4  Rank=  42.6  Strength= 14.6
+   98.59  DistATR= 0.30  Trade=   7.6  Rank=   7.8  Strength=  1.8
+  110.72  DistATR= 5.28  Trade=   0.2  Rank=   0.5  Strength=  0.5
+CIBR Price=97.85 POC=84.15 VAH=99.57 VAL=73.87
+[38/221] Scanning CL
+Downloaded CL
+
+Top Valid Supports
+   89.62  DistATR= 1.42  Trade= 217.8  Rank= 254.0  Strength=100.0
+   84.46  DistATR= 3.44  Trade=  84.5  Rank= 128.8  Strength= 45.8
+   90.51  DistATR= 1.08  Trade=  63.2  Rank=  70.8  Strength= 24.8
+
+Top Valid Resistances
+   93.80  DistATR= 0.21  Trade=  42.5  Rank=  43.4  Strength= 11.4
+   95.44  DistATR= 0.85  Trade=  25.4  Rank=  27.7  Strength=  7.7
+   96.91  DistATR= 1.42  Trade=  10.8  Rank=  12.6  Strength=  3.6
+CL Price=93.27 POC=90.23 VAH=93.48 VAL=85.14
+[39/221] Scanning CMCSA
+Downloaded CMCSA
+
+Top Valid Supports
+   23.79  DistATR= 1.66  Trade= 180.1  Rank= 216.0  Strength=100.0
+   24.89  DistATR= 0.50  Trade=  73.3  Rank=  77.1  Strength= 36.1
+   24.49  DistATR= 0.92  Trade=  55.4  Rank=  61.0  Strength= 29.0
+
+Top Valid Resistances
+   31.22  DistATR= 6.20  Trade=  57.3  Rank= 150.8  Strength= 71.8
+   25.52  DistATR= 0.17  Trade=  46.4  Rank=  47.2  Strength= 17.2
+   28.26  DistATR= 3.07  Trade=  42.3  Rank=  61.0  Strength= 26.0
+CMCSA Price=25.36 POC=23.77 VAH=25.32 VAL=21.90
+[40/221] Scanning COIN
+Downloaded COIN
+
+Top Valid Supports
+  144.15  DistATR= 0.91  Trade=  56.1  Rank=  61.7  Strength= 23.7
+  139.19  DistATR= 1.38  Trade=  27.6  Rank=  32.0  Strength= 12.0
+  152.64  DistATR= 0.09  Trade=   2.9  Rank=   2.9  Strength=  2.9
+
+Top Valid Resistances
+  168.18  DistATR= 1.40  Trade= 191.0  Rank= 222.0  Strength=100.0
+  161.31  DistATR= 0.74  Trade=  44.1  Rank=  47.6  Strength= 21.6
+  157.85  DistATR= 0.41  Trade=  22.4  Rank=  23.4  Strength=  9.4
+COIN Price=153.60 POC=164.08 VAH=191.55 VAL=144.94
+[41/221] Scanning COP
+Downloaded COP
+
+Top Valid Supports
+  116.47  DistATR= 0.33  Trade=  92.7  Rank=  95.8  Strength= 47.8
+  111.57  DistATR= 1.73  Trade=  40.5  Rank=  49.0  Strength= 22.0
+   92.50  DistATR= 7.19  Trade=  32.6  Rank=  93.3  Strength= 49.3
+
+Top Valid Resistances
+  120.49  DistATR= 0.83  Trade= 193.6  Rank= 211.0  Strength=100.0
+  124.73  DistATR= 2.04  Trade=  12.7  Rank=  16.0  Strength=  7.0
+  134.53  DistATR= 4.85  Trade=  10.0  Rank=  19.4  Strength=  5.4
+COP Price=117.61 POC=117.19 VAH=124.75 VAL=110.88
+[42/221] Scanning COST
+Downloaded COST
+
+Top Valid Supports
+  929.95  DistATR= 0.96  Trade=  87.6  Rank=  96.9  Strength= 46.9
+  917.55  DistATR= 1.63  Trade=  67.9  Rank=  81.1  Strength= 40.1
+  904.17  DistATR= 2.35  Trade=  52.0  Rank=  67.9  Strength= 27.9
+
+Top Valid Resistances
+  949.60  DistATR= 0.10  Trade= 211.0  Rank= 213.0  Strength=100.0
+  990.34  DistATR= 2.29  Trade= 112.9  Rank= 146.4  Strength= 75.4
+ 1003.04  DistATR= 2.97  Trade= 110.0  Rank= 156.5  Strength= 70.5
+COST Price=947.82 POC=949.24 VAH=1007.82 VAL=936.01
+[43/221] Scanning CRM
+Downloaded CRM
+
+Top Valid Supports
+  168.93  DistATR= 2.64  Trade= 200.9  Rank= 273.0  Strength=100.0
+  183.80  DistATR= 0.99  Trade= 134.0  Rank= 148.8  Strength= 56.8
+  178.21  DistATR= 1.61  Trade=  98.5  Rank= 117.4  Strength= 43.4
+
+Top Valid Resistances
+  260.41  DistATR= 7.51  Trade=  34.5  Rank=  98.5  Strength= 36.5
+  194.35  DistATR= 0.18  Trade=  28.5  Rank=  29.0  Strength=  6.0
+  210.80  DistATR= 2.00  Trade=  14.2  Rank=  17.8  Strength=  3.8
+CRM Price=192.74 POC=183.07 VAH=187.58 VAL=162.44
+[44/221] Scanning CRWD
+Downloaded CRWD
+
+Top Valid Supports
+  170.00  DistATR= 4.96  Trade=  92.2  Rank= 183.0  Strength=100.0
+  187.93  DistATR= 2.96  Trade=  87.7  Rank= 124.5  Strength= 68.5
+  164.21  DistATR= 5.61  Trade=   9.2  Rank=  20.9  Strength=  9.9
+
+Top Valid Resistances
+  217.86  DistATR= 0.38  Trade=  79.0  Rank=  82.1  Strength= 36.1
+  260.86  DistATR= 5.19  Trade=   0.3  Rank=   0.7  Strength=  0.7
+  244.30  DistATR= 3.34  Trade=   0.2  Rank=   0.3  Strength=  0.3
+CRWD Price=214.42 POC=168.06 VAH=216.79 VAL=120.61
+[45/221] Scanning CSCO
+Downloaded CSCO
+
+Top Valid Supports
+  116.22  DistATR= 1.41  Trade= 255.2  Rank= 297.0  Strength=100.0
+  108.72  DistATR= 3.43  Trade=   7.0  Rank=  10.6  Strength=  2.6
+  107.53  DistATR= 3.75  Trade=   4.8  Rank=   7.7  Strength=  1.7
+
+Top Valid Resistances
+  129.34  DistATR= 2.14  Trade=  37.9  Rank=  48.2  Strength= 11.2
+  122.10  DistATR= 0.18  Trade=  37.1  Rank=  37.8  Strength=  8.8
+  137.71  DistATR= 4.39  Trade=   0.2  Rank=   0.4  Strength=  0.4
+CSCO Price=121.43 POC=116.86 VAH=128.80 VAL=108.72
+[46/221] Scanning CVX
+Downloaded CVX
+
+Top Valid Supports
+  183.15  DistATR= 0.76  Trade= 183.1  Rank= 198.0  Strength=100.0
+  178.11  DistATR= 1.87  Trade=  14.8  Rank=  18.2  Strength=  9.2
+  164.78  DistATR= 4.82  Trade=  10.8  Rank=  20.8  Strength=  6.8
+
+Top Valid Resistances
+  189.39  DistATR= 0.63  Trade= 149.9  Rank= 159.9  Strength= 78.9
+  198.07  DistATR= 2.55  Trade=  17.2  Rank=  23.1  Strength= 11.1
+  195.21  DistATR= 1.92  Trade=   3.1  Rank=   3.8  Strength=  3.8
+CVX Price=186.56 POC=189.36 VAH=194.93 VAL=178.23
+[47/221] Scanning DDOG
+Downloaded DDOG
+
+Top Valid Supports
+  225.28  DistATR= 0.53  Trade= 187.6  Rank= 198.1  Strength= 88.1
+  127.75  DistATR= 6.53  Trade=  43.5  Rank= 124.4  Strength= 60.4
+  114.94  DistATR= 7.32  Trade=  38.5  Rank= 110.1  Strength= 52.1
+
+Top Valid Resistances
+  261.12  DistATR= 1.67  Trade= 189.8  Rank= 228.0  Strength=100.0
+  240.13  DistATR= 0.38  Trade=  28.2  Rank=  29.3  Strength= 12.3
+  289.67  DistATR= 3.43  Trade=  18.9  Rank=  28.7  Strength=  5.7
+DDOG Price=233.93 POC=223.63 VAH=273.53 VAL=183.32
+[48/221] Scanning DE
+Downloaded DE
+
+Top Valid Supports
+  579.81  DistATR= 2.28  Trade= 169.0  Rank= 219.0  Strength=100.0
+  590.02  DistATR= 1.71  Trade=  82.6  Rank=  99.7  Strength= 49.7
+  596.39  DistATR= 1.36  Trade=  82.3  Rank=  95.3  Strength= 45.3
+
+Top Valid Resistances
+  643.99  DistATR= 1.29  Trade=  16.8  Rank=  19.3  Strength=  5.3
+  638.14  DistATR= 0.96  Trade=   8.0  Rank=   8.9  Strength=  2.9
+  632.27  DistATR= 0.64  Trade=   0.7  Rank=   0.7  Strength=  0.7
+DE Price=620.83 POC=585.41 VAH=615.35 VAL=558.08
+[49/221] Scanning DHR
+Downloaded DHR
+
+Top Valid Supports
+  192.59  DistATR= 1.32  Trade= 200.6  Rank= 231.0  Strength= 89.0
+  179.42  DistATR= 2.74  Trade= 195.3  Rank= 269.0  Strength=100.0
+  196.90  DistATR= 0.85  Trade=  97.8  Rank= 106.9  Strength= 39.9
+
+Top Valid Resistances
+  209.97  DistATR= 0.56  Trade= 122.3  Rank= 129.6  Strength= 44.6
+  205.56  DistATR= 0.09  Trade=  54.4  Rank=  54.9  Strength= 17.9
+  233.73  DistATR= 3.13  Trade=  15.0  Rank=  21.8  Strength=  6.8
+DHR Price=204.76 POC=176.37 VAH=195.60 VAL=169.47
+[50/221] Scanning DIA
+Downloaded DIA
+
+Top Valid Supports
+  519.37  DistATR= 3.07  Trade=  89.8  Rank= 129.5  Strength= 58.5
+  489.63  DistATR= 7.57  Trade=  71.0  Rank= 203.0  Strength=100.0
+  524.69  DistATR= 2.26  Trade=  56.5  Rank=  73.0  Strength= 35.0
+
+Top Valid Resistances
+  541.62  DistATR= 0.30  Trade=   8.1  Rank=   8.3  Strength=  2.3
+  546.75  DistATR= 1.08  Trade=   0.5  Rank=   0.6  Strength=  0.6
+  548.91  DistATR= 1.41  Trade=   0.4  Rank=   0.5  Strength=  0.5
+DIA Price=539.62 POC=518.58 VAH=527.97 VAL=492.29
+[51/221] Scanning DIS
+Downloaded DIS
+
+Top Valid Supports
+   97.57  DistATR= 2.98  Trade= 256.2  Rank= 365.0  Strength=100.0
+  101.23  DistATR= 1.49  Trade= 109.2  Rank= 128.4  Strength= 34.4
+  102.16  DistATR= 1.12  Trade=  59.6  Rank=  67.1  Strength= 18.1
+
+Top Valid Resistances
+  111.78  DistATR= 2.79  Trade=  51.3  Rank=  71.1  Strength= 18.1
+  109.63  DistATR= 1.92  Trade=  33.0  Rank=  40.8  Strength=  6.8
+  110.35  DistATR= 2.21  Trade=  31.6  Rank=  40.6  Strength= 11.6
+DIS Price=104.91 POC=97.29 VAH=102.61 VAL=95.58
+[52/221] Scanning EEM
+Downloaded EEM
+
+Top Valid Supports
+   64.74  DistATR= 0.63  Trade= 174.9  Rank= 186.6  Strength= 76.6
+   62.87  DistATR= 1.93  Trade= 160.3  Rank= 198.5  Strength= 82.5
+   57.19  DistATR= 5.87  Trade=  12.1  Rank=  29.2  Strength= 14.2
+
+Top Valid Resistances
+   66.84  DistATR= 0.83  Trade= 220.0  Rank= 240.0  Strength=100.0
+   71.57  DistATR= 4.12  Trade=  10.8  Rank=  18.4  Strength=  4.4
+   70.49  DistATR= 3.37  Trade=   0.4  Rank=   0.6  Strength=  0.6
+EEM Price=65.64 POC=65.12 VAH=68.01 VAL=61.89
+[53/221] Scanning ELV
+Downloaded ELV
+
+Top Valid Supports
+  371.87  DistATR= 1.99  Trade= 203.4  Rank= 254.0  Strength=100.0
+  389.68  DistATR= 0.40  Trade= 124.0  Rank= 129.2  Strength= 53.2
+  381.54  DistATR= 1.13  Trade= 103.1  Rank= 116.2  Strength= 46.2
+
+Top Valid Resistances
+  418.33  DistATR= 2.15  Trade=  43.2  Rank=  55.1  Strength= 15.1
+  396.30  DistATR= 0.19  Trade=  42.5  Rank=  43.3  Strength= 14.3
+  404.21  DistATR= 0.89  Trade=  25.9  Rank=  28.4  Strength=  8.4
+ELV Price=394.20 POC=389.32 VAH=418.08 VAL=365.10
+[54/221] Scanning EMR
+Downloaded EMR
+
+Top Valid Supports
+  142.40  DistATR= 3.03  Trade= 187.5  Rank= 269.0  Strength=100.0
+  137.76  DistATR= 3.92  Trade= 116.3  Rank= 191.2  Strength= 73.2
+  124.58  DistATR= 6.44  Trade=  55.6  Rank= 156.0  Strength= 59.0
+
+Top Valid Resistances
+  164.35  DistATR= 1.16  Trade=  35.4  Rank=  40.1  Strength=  8.1
+  172.21  DistATR= 2.67  Trade=   0.2  Rank=   0.3  Strength=  0.3
+  184.16  DistATR= 4.95  Trade=   0.2  Rank=   0.4  Strength=  0.4
+EMR Price=158.26 POC=141.63 VAH=148.44 VAL=134.81
+[55/221] Scanning EOG
+Downloaded EOG
+
+Top Valid Supports
+  132.35  DistATR= 0.54  Trade= 224.2  Rank= 237.0  Strength=100.0
+  130.41  DistATR= 0.98  Trade=  59.1  Rank=  65.5  Strength= 27.5
+  102.88  DistATR= 7.19  Trade=  46.0  Rank= 131.4  Strength= 54.4
+
+Top Valid Resistances
+  135.82  DistATR= 0.24  Trade=  72.9  Rank=  74.7  Strength= 27.7
+  139.05  DistATR= 0.97  Trade=  25.4  Rank=  28.1  Strength= 11.1
+  149.31  DistATR= 3.29  Trade=  23.2  Rank=  34.6  Strength=  8.6
+EOG Price=134.74 POC=131.08 VAH=139.03 VAL=128.52
+[56/221] Scanning ETHA
+Downloaded ETHA
+
+Top Valid Supports
+   14.11  DistATR= 0.89  Trade= 116.9  Rank= 128.3  Strength= 93.3
+   14.39  DistATR= 0.20  Trade= 115.0  Rank= 117.3  Strength= 91.3
+   13.73  DistATR= 1.82  Trade=  74.6  Rank=  91.3  Strength= 59.3
+
+Top Valid Resistances
+   14.57  DistATR= 0.25  Trade=  80.2  Rank=  82.2  Strength= 62.2
+   15.89  DistATR= 3.50  Trade=  44.5  Rank=  68.4  Strength= 42.4
+   16.11  DistATR= 4.04  Trade=  29.2  Rank=  49.1  Strength= 35.1
+ETHA Price=14.47 POC=14.44 VAH=16.08 VAL=11.60
+[57/221] Scanning ETN
+Downloaded ETN
+
+Top Valid Supports
+  410.99  DistATR= 1.96  Trade= 154.3  Rank= 192.0  Strength=100.0
+  398.30  DistATR= 2.62  Trade= 104.2  Rank= 141.3  Strength= 76.3
+  403.02  DistATR= 2.38  Trade=  64.4  Rank=  84.5  Strength= 47.5
+
+Top Valid Resistances
+  455.77  DistATR= 0.37  Trade=  30.7  Rank=  31.9  Strength=  8.9
+  512.12  DistATR= 3.30  Trade=   0.2  Rank=   0.3  Strength=  0.3
+  475.56  DistATR= 1.40  Trade=   0.0  Rank=   0.0  Strength=  0.0
+ETN Price=448.68 POC=402.72 VAH=421.83 VAL=389.24
+[58/221] Scanning EWJ
+Downloaded EWJ
+
+Top Valid Supports
+   91.45  DistATR= 3.04  Trade= 183.1  Rank= 263.0  Strength=100.0
+   93.10  DistATR= 2.12  Trade=  54.7  Rank=  69.4  Strength= 25.4
+   90.19  DistATR= 3.74  Trade=  50.6  Rank=  80.8  Strength= 28.8
+
+Top Valid Resistances
+   97.52  DistATR= 0.35  Trade=  16.7  Rank=  17.3  Strength=  3.3
+  103.99  DistATR= 3.95  Trade=   0.2  Rank=   0.3  Strength=  0.3
+  100.47  DistATR= 1.99  Trade=   0.1  Rank=   0.1  Strength=  0.1
+EWJ Price=96.90 POC=91.68 VAH=93.73 VAL=87.57
+[59/221] Scanning EWZ
+Downloaded EWZ
+
+Top Valid Supports
+   34.44  DistATR= 1.45  Trade=  46.1  Rank=  53.9  Strength= 26.9
+   33.25  DistATR= 3.37  Trade=  27.7  Rank=  41.7  Strength= 15.7
+   35.34  DistATR= 0.00  Trade=  16.7  Rank=  16.7  Strength=  7.7
+
+Top Valid Resistances
+   35.92  DistATR= 0.93  Trade= 184.9  Rank= 204.0  Strength=100.0
+   36.80  DistATR= 2.35  Trade=  35.9  Rank=  47.0  Strength= 18.0
+   35.41  DistATR= 0.11  Trade=  26.2  Rank=  26.5  Strength= 12.5
+EWZ Price=35.34 POC=35.90 VAH=38.26 VAL=33.30
+[60/221] Scanning FBTC
+Downloaded FBTC
+
+Top Valid Supports
+   54.71  DistATR= 1.49  Trade= 161.6  Rank= 190.0  Strength=100.0
+   56.16  DistATR= 0.30  Trade=  28.7  Rank=  29.6  Strength= 17.6
+   50.48  DistATR= 4.96  Trade=  23.3  Rank=  46.3  Strength= 20.3
+
+Top Valid Resistances
+   59.42  DistATR= 2.37  Trade=  21.7  Rank=  28.5  Strength= 11.5
+   64.37  DistATR= 6.43  Trade=  13.9  Rank=  39.0  Strength= 18.0
+   58.34  DistATR= 1.49  Trade=  10.4  Rank=  12.2  Strength=  9.2
+FBTC Price=56.53 POC=55.53 VAH=64.16 VAL=50.48
+[61/221] Scanning FCX
+Downloaded FCX
+
+Top Valid Supports
+   61.19  DistATR= 2.86  Trade= 219.9  Rank= 308.0  Strength=100.0
+   55.93  DistATR= 4.64  Trade=  40.5  Rank=  75.7  Strength= 20.7
+   58.10  DistATR= 3.91  Trade=   4.0  Rank=   6.5  Strength=  3.5
+
+Top Valid Resistances
+   72.20  DistATR= 0.88  Trade=  29.6  Rank=  32.4  Strength=  6.4
+   70.80  DistATR= 0.40  Trade=   0.4  Rank=   0.4  Strength=  0.4
+   77.14  DistATR= 2.55  Trade=   0.2  Rank=   0.3  Strength=  0.3
+FCX Price=69.62 POC=61.89 VAH=65.41 VAL=56.36
+[62/221] Scanning FDN
+Downloaded FDN
+
+Top Valid Supports
+  264.15  DistATR= 3.99  Trade= 136.3  Rank= 227.0  Strength=100.0
+  259.89  DistATR= 4.67  Trade=  83.3  Rank= 156.3  Strength= 65.3
+  266.97  DistATR= 3.55  Trade=  64.4  Rank=  99.8  Strength= 44.8
+
+Top Valid Resistances
+  293.65  DistATR= 0.68  Trade=  15.9  Rank=  17.1  Strength=  3.1
+  291.31  DistATR= 0.31  Trade=   7.6  Rank=   7.8  Strength=  1.8
+  316.83  DistATR= 4.35  Trade=   0.1  Rank=   0.2  Strength=  0.2
+FDN Price=289.38 POC=266.86 VAH=274.71 VAL=257.06
+[63/221] Scanning FDX
+Downloaded FDX
+
+Top Valid Supports
+  311.61  DistATR= 1.02  Trade= 164.3  Rank= 183.0  Strength=100.0
+  316.43  DistATR= 0.31  Trade= 148.9  Rank= 153.7  Strength= 82.7
+  303.96  DistATR= 2.14  Trade=  57.7  Rank=  73.4  Strength= 35.4
+
+Top Valid Resistances
+  327.50  DistATR= 1.31  Trade= 125.1  Rank= 143.9  Strength= 75.9
+  321.10  DistATR= 0.37  Trade=  24.2  Rank=  25.1  Strength= 13.1
+  331.76  DistATR= 1.93  Trade=  17.0  Rank=  21.1  Strength= 10.1
+FDX Price=318.57 POC=313.65 VAH=331.91 VAL=302.83
+[64/221] Scanning FXI
+Downloaded FXI
+
+Top Valid Supports
+   34.81  DistATR= 3.21  Trade= 169.1  Rank= 249.0  Strength=100.0
+   36.00  DistATR= 0.40  Trade= 105.0  Rank= 109.4  Strength= 44.4
+   35.46  DistATR= 1.68  Trade=  19.8  Rank=  23.8  Strength=  6.8
+
+Top Valid Resistances
+   36.34  DistATR= 0.40  Trade=  88.6  Rank=  92.3  Strength= 36.3
+   37.00  DistATR= 1.96  Trade=  66.2  Rank=  82.3  Strength= 28.3
+   38.02  DistATR= 4.37  Trade=  29.0  Rank=  51.5  Strength= 11.5
+FXI Price=36.17 POC=36.00 VAH=36.96 VAL=33.87
+[65/221] Scanning GDX
+Downloaded GDX
+
+Top Valid Supports
+   75.27  DistATR= 4.22  Trade= 121.4  Rank= 210.0  Strength=100.0
+   86.62  DistATR= 0.94  Trade=  91.3  Rank= 100.8  Strength= 50.8
+   78.58  DistATR= 3.26  Trade=  23.5  Rank=  34.9  Strength= 14.9
+
+Top Valid Resistances
+  102.39  DistATR= 3.61  Trade=  12.8  Rank=  20.1  Strength=  6.1
+   90.17  DistATR= 0.08  Trade=   4.2  Rank=   4.2  Strength=  4.2
+  101.08  DistATR= 3.23  Trade=   2.6  Rank=   3.9  Strength=  3.9
+GDX Price=89.89 POC=86.72 VAH=101.08 VAL=77.58
+[66/221] Scanning GDXJ
+Downloaded GDXJ
+
+Top Valid Supports
+  114.30  DistATR= 0.68  Trade= 131.7  Rank= 141.3  Strength= 61.3
+   96.32  DistATR= 4.36  Trade= 121.9  Rank= 216.0  Strength=100.0
+  101.75  DistATR= 3.24  Trade=  19.0  Rank=  28.1  Strength= 11.1
+
+Top Valid Resistances
+  117.65  DistATR= 0.01  Trade=  28.5  Rank=  28.5  Strength= 10.5
+  136.55  DistATR= 3.87  Trade=  11.3  Rank=  18.5  Strength=  4.5
+  120.05  DistATR= 0.50  Trade=   0.0  Rank=   0.0  Strength=  0.0
+GDXJ Price=117.62 POC=97.31 VAH=117.39 VAL=94.03
+[67/221] Scanning GE
+Downloaded GE
+
+Top Valid Supports
+  357.35  DistATR= 1.29  Trade=  62.2  Rank=  71.4  Strength= 21.4
+  306.32  DistATR= 6.44  Trade=   7.8  Rank=  21.8  Strength=  4.8
+  310.49  DistATR= 6.02  Trade=   6.8  Rank=  17.0  Strength=  3.0
+
+Top Valid Resistances
+  381.04  DistATR= 1.11  Trade=  28.8  Rank=  32.4  Strength=  6.4
+  388.84  DistATR= 1.89  Trade=   0.5  Rank=   0.6  Strength=  0.6
+  428.46  DistATR= 5.89  Trade=   0.2  Rank=   0.5  Strength=  0.5
+GE Price=370.08 POC=285.41 VAH=347.95 VAL=268.58
+[68/221] Scanning GILD
+Downloaded GILD
+
+Top Valid Supports
+  130.48  DistATR= 0.67  Trade= 210.8  Rank= 226.0  Strength=100.0
+  127.80  DistATR= 1.33  Trade=  52.7  Rank=  60.8  Strength= 27.8
+  106.84  DistATR= 6.48  Trade=  44.8  Rank= 127.3  Strength= 62.3
+
+Top Valid Resistances
+  135.86  DistATR= 0.65  Trade=  64.2  Rank=  68.7  Strength= 30.7
+  141.90  DistATR= 2.14  Trade=  25.3  Rank=  32.2  Strength=  9.2
+  138.16  DistATR= 1.22  Trade=   7.9  Rank=   9.0  Strength=  3.0
+GILD Price=133.21 POC=129.39 VAH=135.39 VAL=126.17
+[69/221] Scanning GIS
+Downloaded GIS
+
+Top Valid Supports
+   34.55  DistATR= 2.09  Trade= 153.3  Rank= 193.7  Strength= 86.7
+   33.13  DistATR= 3.35  Trade= 147.6  Rank= 222.0  Strength=100.0
+   35.70  DistATR= 1.06  Trade=  89.0  Rank=  99.6  Strength= 46.6
+
+Top Valid Resistances
+   39.48  DistATR= 2.31  Trade=  24.1  Rank=  31.3  Strength=  8.3
+   44.29  DistATR= 6.60  Trade=  13.2  Rank=  37.8  Strength= 14.8
+   38.51  DistATR= 1.44  Trade=  12.8  Rank=  15.0  Strength=  6.0
+GIS Price=36.89 POC=33.05 VAH=35.97 VAL=32.38
+[70/221] Scanning GLD
+Downloaded GLD
+
+Top Valid Supports
+  372.14  DistATR= 3.51  Trade= 147.9  Rank= 228.0  Strength=100.0
+  396.33  DistATR= 0.29  Trade=  29.5  Rank=  30.4  Strength= 10.4
+  363.38  DistATR= 4.68  Trade=  24.8  Rank=  46.7  Strength= 17.7
+
+Top Valid Resistances
+  402.42  DistATR= 0.53  Trade=  29.8  Rank=  31.4  Strength= 11.4
+  430.77  DistATR= 4.31  Trade=  14.1  Rank=  24.7  Strength= 12.7
+  421.53  DistATR= 3.08  Trade=  11.0  Rank=  15.9  Strength=  6.9
+GLD Price=398.47 POC=371.00 VAH=421.38 VAL=363.32
+[71/221] Scanning GOOGL
+Downloaded GOOGL
+
+Top Valid Supports
+  344.58  DistATR= 0.73  Trade= 103.9  Rank= 112.1  Strength= 44.1
+  351.35  DistATR= 0.22  Trade=  76.7  Rank=  78.4  Strength= 31.4
+  337.20  DistATR= 1.29  Trade=  64.8  Rank=  74.4  Strength= 30.4
+
+Top Valid Resistances
+  363.70  DistATR= 0.71  Trade= 234.1  Rank= 252.0  Strength=100.0
+  384.35  DistATR= 2.27  Trade=  47.6  Rank=  61.6  Strength= 26.6
+  382.28  DistATR= 2.12  Trade=  21.9  Rank=  27.8  Strength=  7.8
+GOOGL Price=354.30 POC=357.10 VAH=383.39 VAL=329.50
+[72/221] Scanning GS
+Downloaded GS
+
+Top Valid Supports
+ 1022.82  DistATR= 0.47  Trade= 185.8  Rank= 195.0  Strength=100.0
+  922.38  DistATR= 3.30  Trade= 109.3  Rank= 163.3  Strength= 93.3
+  934.74  DistATR= 2.96  Trade=  73.3  Rank= 104.0  Strength= 58.0
+
+Top Valid Resistances
+ 1055.96  DistATR= 0.46  Trade= 170.6  Rank= 178.8  Strength= 89.8
+ 1089.51  DistATR= 1.41  Trade=  49.1  Rank=  57.2  Strength= 28.2
+ 1153.99  DistATR= 3.22  Trade=  14.6  Rank=  21.5  Strength=  7.5
+GS Price=1039.61 POC=924.61 VAH=1060.15 VAL=882.91
+[73/221] Scanning HACK
+Downloaded HACK
+
+Top Valid Supports
+  109.10  DistATR= 2.12  Trade= 172.7  Rank= 219.0  Strength=100.0
+  104.83  DistATR= 3.55  Trade=  35.6  Rank=  55.2  Strength= 26.2
+   95.41  DistATR= 6.70  Trade=  13.2  Rank=  37.8  Strength= 17.8
+
+Top Valid Resistances
+  116.50  DistATR= 0.36  Trade=  55.1  Rank=  57.2  Strength= 20.2
+  115.50  DistATR= 0.03  Trade=   1.3  Rank=   1.3  Strength=  1.3
+  127.86  DistATR= 4.17  Trade=   0.5  Rank=   0.9  Strength=  0.9
+HACK Price=115.42 POC=108.04 VAH=116.32 VAL=91.50
+[74/221] Scanning HD
+Downloaded HD
+
+Top Valid Supports
+  335.29  DistATR= 2.41  Trade= 224.6  Rank= 296.0  Strength=100.0
+  346.56  DistATR= 1.07  Trade= 116.7  Rank= 130.7  Strength= 42.7
+  319.63  DistATR= 4.27  Trade=  62.0  Rank= 108.1  Strength= 32.1
+
+Top Valid Resistances
+  358.99  DistATR= 0.40  Trade=  77.4  Rank=  80.6  Strength= 22.6
+  373.63  DistATR= 2.14  Trade=  32.6  Rank=  41.5  Strength= 12.5
+  385.05  DistATR= 3.49  Trade=  21.9  Rank=  33.7  Strength=  7.7
+HD Price=355.62 POC=335.12 VAH=350.22 VAL=314.27
+[75/221] Scanning HON
+Downloaded HON
+
+Top Valid Supports
+  242.80  DistATR= 0.44  Trade= 103.8  Rank= 108.6  Strength= 63.6
+  225.23  DistATR= 2.73  Trade= 101.7  Rank= 140.0  Strength= 83.0
+  214.54  DistATR= 4.13  Trade=  96.3  Rank= 164.0  Strength=100.0
+
+Top Valid Resistances
+  251.91  DistATR= 0.74  Trade=  38.1  Rank=  41.2  Strength= 21.2
+  256.78  DistATR= 1.38  Trade=  25.8  Rank=  29.9  Strength= 11.9
+  247.02  DistATR= 0.11  Trade=   0.9  Rank=   0.9  Strength=  0.9
+HON Price=246.21 POC=225.39 VAH=241.06 VAL=218.46
+[76/221] Scanning HOOD
+Downloaded HOOD
+
+Top Valid Supports
+   88.44  DistATR= 0.86  Trade= 206.8  Rank= 226.2  Strength= 98.2
+   75.22  DistATR= 3.19  Trade= 146.3  Rank= 215.0  Strength=100.0
+   84.06  DistATR= 1.63  Trade=  42.8  Rank=  51.1  Strength= 22.1
+
+Top Valid Resistances
+   95.04  DistATR= 0.31  Trade=  24.7  Rank=  25.5  Strength=  8.5
+  120.05  DistATR= 4.73  Trade=  10.2  Rank=  19.4  Strength=  5.4
+  102.94  DistATR= 1.71  Trade=   3.6  Rank=   4.3  Strength=  4.3
+HOOD Price=93.29 POC=76.15 VAH=95.36 VAL=67.37
+[77/221] Scanning HUBS
+Downloaded HUBS
+
+Top Valid Supports
+  197.82  DistATR= 0.59  Trade= 225.9  Rank= 240.0  Strength=100.0
+  172.43  DistATR= 1.77  Trade=  76.7  Rank=  93.2  Strength= 38.2
+
+Top Valid Resistances
+  260.57  DistATR= 2.33  Trade=  60.7  Rank=  79.2  Strength= 24.2
+  244.32  DistATR= 1.58  Trade=  40.3  Rank=  47.8  Strength= 15.8
+  226.03  DistATR= 0.72  Trade=  33.6  Rank=  36.2  Strength= 13.2
+HUBS Price=210.45 POC=204.88 VAH=225.28 VAL=176.12
+[78/221] Scanning HYG
+Downloaded HYG
+
+Top Valid Supports
+   78.86  DistATR= 3.45  Trade= 209.6  Rank= 320.0  Strength=100.0
+   79.13  DistATR= 2.21  Trade=  63.1  Rank=  81.0  Strength= 23.0
+   79.27  DistATR= 1.56  Trade=  50.3  Rank=  59.6  Strength= 15.6
+
+Top Valid Resistances
+   79.71  DistATR= 0.46  Trade=  24.9  Rank=  26.1  Strength=  3.1
+   80.76  DistATR= 5.29  Trade=   0.1  Rank=   0.2  Strength=  0.2
+   80.29  DistATR= 3.13  Trade=   0.1  Rank=   0.1  Strength=  0.1
+HYG Price=79.61 POC=78.87 VAH=79.37 VAL=78.67
+[79/221] Scanning IBB
+Downloaded IBB
+
+Top Valid Supports
+  169.06  DistATR= 7.78  Trade= 124.6  Rank= 356.0  Strength=100.0
+  189.27  DistATR= 2.29  Trade=  73.9  Rank=  95.9  Strength= 21.9
+  173.32  DistATR= 6.62  Trade=   0.6  Rank=   1.6  Strength=  1.6
+
+Top Valid Resistances
+  199.05  DistATR= 0.36  Trade=  15.6  Rank=  16.2  Strength=  2.2
+  207.57  DistATR= 2.68  Trade=   0.2  Rank=   0.3  Strength=  0.3
+  212.84  DistATR= 4.11  Trade=   0.2  Rank=   0.3  Strength=  0.3
+IBB Price=197.71 POC=170.20 VAH=187.21 VAL=162.06
+[80/221] Scanning IBIT
+Downloaded IBIT
+
+Top Valid Supports
+   35.71  DistATR= 1.37  Trade= 164.0  Rank= 190.0  Strength=100.0
+   32.84  DistATR= 4.97  Trade=  23.5  Rank=  46.6  Strength= 20.6
+   36.61  DistATR= 0.24  Trade=  16.8  Rank=  17.2  Strength= 11.2
+
+Top Valid Resistances
+   42.10  DistATR= 6.65  Trade=  14.5  Rank=  41.4  Strength= 20.4
+   37.99  DistATR= 1.49  Trade=  10.6  Rank=  12.5  Strength=  9.5
+   37.55  DistATR= 0.94  Trade=   8.1  Rank=   8.9  Strength=  2.9
+IBIT Price=36.80 POC=36.13 VAH=42.17 VAL=32.84
+[81/221] Scanning IBM
+Downloaded IBM
+
+Top Valid Supports
+  212.94  DistATR= 3.20  Trade= 113.1  Rank= 166.4  Strength= 95.4
+  228.86  DistATR= 1.11  Trade=  99.3  Rank= 111.7  Strength= 67.7
+  222.40  DistATR= 1.96  Trade=  88.5  Rank= 110.1  Strength= 62.1
+
+Top Valid Resistances
+  253.98  DistATR= 2.20  Trade= 128.8  Rank= 165.0  Strength=100.0
+  246.60  DistATR= 1.23  Trade=  81.6  Rank=  93.0  Strength= 55.0
+  241.38  DistATR= 0.54  Trade=  71.7  Rank=  75.8  Strength= 43.8
+IBM Price=237.28 POC=224.51 VAH=264.49 VAL=204.52
+[82/221] Scanning ICE
+Downloaded ICE
+
+Top Valid Supports
+  139.62  DistATR= 2.61  Trade=  88.3  Rank= 119.5  Strength= 53.5
+  148.78  DistATR= 0.37  Trade=  37.8  Rank=  39.3  Strength= 16.3
+  145.41  DistATR= 1.19  Trade=  24.3  Rank=  27.6  Strength= 10.6
+
+Top Valid Resistances
+  155.50  DistATR= 1.27  Trade= 161.2  Rank= 184.6  Strength= 95.6
+  160.58  DistATR= 2.51  Trade= 148.3  Rank= 198.0  Strength=100.0
+  153.39  DistATR= 0.75  Trade=  61.9  Rank=  67.0  Strength= 35.0
+ICE Price=150.30 POC=155.21 VAH=164.83 VAL=138.27
+[83/221] Scanning ICLN
+Downloaded ICLN
+
+Top Valid Supports
+   18.14  DistATR= 0.29  Trade= 101.9  Rank= 104.9  Strength= 66.9
+   17.87  DistATR= 0.78  Trade=  58.7  Rank=  63.6  Strength= 37.6
+   16.80  DistATR= 2.71  Trade=  47.6  Rank=  65.2  Strength= 31.2
+
+Top Valid Resistances
+   19.46  DistATR= 2.09  Trade=  72.9  Rank=  92.2  Strength= 53.2
+   18.39  DistATR= 0.16  Trade=  71.7  Rank=  72.9  Strength= 46.9
+   21.04  DistATR= 4.94  Trade=  58.7  Rank= 116.1  Strength= 68.1
+ICLN Price=18.30 POC=21.01 VAH=21.91 VAL=18.23
+[84/221] Scanning IEF
+Downloaded IEF
+
+Top Valid Supports
+   93.06  DistATR= 0.33  Trade= 146.8  Rank= 151.8  Strength= 72.8
+   92.02  DistATR= 3.46  Trade=  12.6  Rank=  19.2  Strength=  5.2
+   92.44  DistATR= 2.19  Trade=  11.8  Rank=  15.1  Strength=  6.1
+
+Top Valid Resistances
+   94.15  DistATR= 2.95  Trade= 143.9  Rank= 204.0  Strength=100.0
+   93.80  DistATR= 1.89  Trade= 143.5  Rank= 177.0  Strength= 89.0
+   93.56  DistATR= 1.17  Trade= 106.8  Rank= 121.0  Strength= 60.0
+IEF Price=93.17 POC=93.75 VAH=94.14 VAL=93.04
+[85/221] Scanning IFRA
+Downloaded IFRA
+
+Top Valid Supports
+   60.90  DistATR= 0.24  Trade=  81.6  Rank=  83.6  Strength= 21.6
+   60.21  DistATR= 0.96  Trade=  21.2  Rank=  23.5  Strength=  3.5
+   59.78  DistATR= 1.41  Trade=   4.6  Rank=   5.4  Strength=  2.4
+
+Top Valid Resistances
+   62.17  DistATR= 1.08  Trade= 317.4  Rank= 356.0  Strength=100.0
+   61.22  DistATR= 0.09  Trade=  44.2  Rank=  44.6  Strength= 10.6
+   64.17  DistATR= 3.17  Trade=  17.9  Rank=  26.2  Strength=  3.2
+IFRA Price=61.13 POC=62.52 VAH=63.01 VAL=60.29
+[86/221] Scanning IGV
+Downloaded IGV
+
+Top Valid Supports
+   85.80  DistATR= 5.74  Trade= 106.9  Rank= 251.0  Strength=100.0
+   90.90  DistATR= 4.01  Trade=  96.4  Rank= 160.9  Strength= 66.9
+   92.61  DistATR= 3.43  Trade=  76.6  Rank= 116.5  Strength= 46.5
+
+Top Valid Resistances
+  105.67  DistATR= 1.01  Trade=   6.9  Rank=   7.7  Strength=  4.7
+  109.50  DistATR= 2.31  Trade=   6.8  Rank=   8.9  Strength=  2.9
+  107.80  DistATR= 1.74  Trade=   6.4  Rank=   7.7  Strength=  4.7
+IGV Price=102.69 POC=92.68 VAH=94.73 VAL=82.11
+[87/221] Scanning INDA
+Downloaded INDA
+
+Top Valid Supports
+   49.56  DistATR= 1.59  Trade= 198.6  Rank= 236.0  Strength=100.0
+   49.07  DistATR= 2.55  Trade= 106.0  Rank= 142.2  Strength= 60.2
+   48.65  DistATR= 3.37  Trade=  80.0  Rank= 120.6  Strength= 46.6
+
+Top Valid Resistances
+   54.11  DistATR= 7.32  Trade=  25.3  Rank=  72.2  Strength= 31.2
+   53.79  DistATR= 6.70  Trade=  20.6  Rank=  58.9  Strength= 23.9
+   51.65  DistATR= 2.51  Trade=  13.9  Rank=  18.6  Strength=  4.6
+INDA Price=50.37 POC=49.37 VAH=50.13 VAL=47.85
+[88/221] Scanning INTC
+Downloaded INTC
+
+Top Valid Supports
+   99.74  DistATR= 0.25  Trade=  56.4  Rank=  57.8  Strength= 19.8
+   41.14  DistATR= 7.86  Trade=  24.1  Rank=  68.8  Strength= 22.8
+   86.76  DistATR= 1.93  Trade=  12.8  Rank=  15.8  Strength=  4.8
+
+Top Valid Resistances
+  111.42  DistATR= 1.27  Trade= 248.8  Rank= 285.0  Strength=100.0
+  127.05  DistATR= 3.30  Trade=  18.5  Rank=  27.6  Strength=  7.6
+  132.37  DistATR= 3.99  Trade=  16.9  Rank=  28.2  Strength=  8.2
+INTC Price=101.65 POC=106.08 VAH=132.28 VAL=86.94
+[89/221] Scanning INTU
+Downloaded INTU
+
+Top Valid Supports
+  267.16  DistATR= 3.80  Trade= 161.1  Rank= 260.0  Strength=100.0
+  310.82  DistATR= 0.94  Trade=  95.2  Rank= 105.1  Strength= 34.1
+  299.37  DistATR= 1.69  Trade=  35.9  Rank=  43.2  Strength= 14.2
+
+Top Valid Resistances
+  384.58  DistATR= 3.88  Trade=  13.4  Rank=  21.9  Strength=  4.9
+  338.15  DistATR= 0.84  Trade=   6.7  Rank=   7.3  Strength=  1.3
+  359.81  DistATR= 2.26  Trade=   5.9  Rank=   7.6  Strength=  1.6
+INTU Price=325.25 POC=313.47 VAH=329.81 VAL=255.36
+[90/221] Scanning ISRG
+Downloaded ISRG
+
+Top Valid Supports
+  352.96  DistATR= 2.08  Trade=  20.5  Rank=  25.9  Strength= 13.9
+  328.57  DistATR= 4.05  Trade=  12.0  Rank=  20.2  Strength=  6.2
+  378.15  DistATR= 0.05  Trade=   3.7  Rank=   3.7  Strength=  3.7
+
+Top Valid Resistances
+  403.68  DistATR= 2.01  Trade=  73.3  Rank=  91.7  Strength= 40.7
+  421.24  DistATR= 3.42  Trade=  30.8  Rank=  46.8  Strength= 22.8
+  472.29  DistATR= 7.54  Trade=  25.4  Rank=  72.6  Strength= 37.6
+ISRG Price=378.81 POC=404.98 VAH=473.27 VAL=377.34
+[91/221] Scanning ITA
+Downloaded ITA
+
+Top Valid Supports
+  231.55  DistATR= 3.35  Trade= 206.8  Rank= 311.0  Strength=100.0
+  224.14  DistATR= 4.64  Trade=  68.7  Rank= 128.2  Strength= 37.2
+  238.60  DistATR= 2.12  Trade=  43.7  Rank=  55.4  Strength= 15.4
+
+Top Valid Resistances
+  256.68  DistATR= 1.03  Trade=  14.6  Rank=  16.3  Strength=  2.3
+  250.90  DistATR= 0.03  Trade=   1.9  Rank=   1.9  Strength=  1.9
+  270.87  DistATR= 3.51  Trade=   0.3  Rank=   0.4  Strength=  0.4
+ITA Price=250.75 POC=230.54 VAH=240.43 VAL=217.96
+[92/221] Scanning IVV
+Downloaded IVV
+
+Top Valid Supports
+  741.41  DistATR= 3.82  Trade= 188.5  Rank= 305.0  Strength=100.0
+  754.94  DistATR= 2.36  Trade=  46.7  Rank=  61.1  Strength= 17.1
+  724.01  DistATR= 5.70  Trade=   0.2  Rank=   0.4  Strength=  0.4
+
+Top Valid Resistances
+  779.52  DistATR= 0.30  Trade=  15.2  Rank=  15.7  Strength=  1.7
+  802.11  DistATR= 2.75  Trade=   0.2  Rank=   0.3  Strength=  0.3
+  785.68  DistATR= 0.97  Trade=   0.2  Rank=   0.2  Strength=  0.2
+IVV Price=776.73 POC=750.93 VAH=759.42 VAL=731.13
+[93/221] Scanning IWM
+Downloaded IWM
+
+Top Valid Supports
+  295.80  DistATR= 1.33  Trade= 182.0  Rank= 210.0  Strength=100.0
+  289.71  DistATR= 2.75  Trade= 132.1  Rank= 182.1  Strength= 87.1
+  275.66  DistATR= 6.00  Trade=  53.6  Rank= 134.1  Strength= 63.1
+
+Top Valid Resistances
+  302.50  DistATR= 0.22  Trade=  30.7  Rank=  31.4  Strength=  8.4
+  326.81  DistATR= 5.85  Trade=   0.3  Rank=   0.8  Strength=  0.8
+  317.61  DistATR= 3.72  Trade=   0.3  Rank=   0.5  Strength=  0.5
+IWM Price=301.56 POC=295.69 VAH=300.60 VAL=276.05
+[94/221] Scanning JD
+Downloaded JD
+
+Top Valid Supports
+   30.31  DistATR= 4.44  Trade= 122.9  Rank= 221.0  Strength=100.0
+   28.58  DistATR= 7.32  Trade=  60.6  Rank= 173.1  Strength= 76.1
+   29.72  DistATR= 5.42  Trade=  54.7  Rank= 119.5  Strength= 49.5
+
+Top Valid Resistances
+   33.22  DistATR= 0.42  Trade=  87.8  Rank=  91.6  Strength= 39.6
+   33.73  DistATR= 1.27  Trade=  21.2  Rank=  24.3  Strength=  7.3
+   34.81  DistATR= 3.07  Trade=  18.1  Rank=  26.1  Strength=  9.1
+JD Price=32.97 POC=30.30 VAH=33.13 VAL=28.35
+[95/221] Scanning JPM
+Downloaded JPM
+
+Top Valid Supports
+  334.74  DistATR= 3.38  Trade=  59.4  Rank=  89.7  Strength= 33.7
+  310.16  DistATR= 7.03  Trade=  33.2  Rank=  95.0  Strength= 37.0
+  308.04  DistATR= 7.34  Trade=  23.1  Rank=  66.1  Strength= 26.1
+
+Top Valid Resistances
+  363.28  DistATR= 0.85  Trade=  26.2  Rank=  28.7  Strength=  5.7
+  358.70  DistATR= 0.18  Trade=   0.2  Rank=   0.2  Strength=  0.2
+JPM Price=357.52 POC=308.07 VAH=332.31 VAL=282.23
+[96/221] Scanning KBE
+Downloaded KBE
+
+Top Valid Supports
+   62.98  DistATR= 6.89  Trade=  70.0  Rank= 200.0  Strength=100.0
+   61.94  DistATR= 7.92  Trade=  40.7  Rank= 116.4  Strength= 58.4
+   69.40  DistATR= 0.56  Trade=  36.2  Rank=  38.4  Strength= 18.4
+
+Top Valid Resistances
+   71.39  DistATR= 1.40  Trade=   8.0  Rank=   9.3  Strength=  3.3
+   71.76  DistATR= 1.76  Trade=   0.7  Rank=   0.9  Strength=  0.9
+   74.98  DistATR= 4.94  Trade=   0.2  Rank=   0.5  Strength=  0.5
+KBE Price=69.97 POC=63.09 VAH=68.24 VAL=61.19
+[97/221] Scanning KHC
+Downloaded KHC
+
+Top Valid Supports
+   22.42  DistATR= 3.35  Trade= 298.1  Rank= 448.0  Strength=100.0
+   23.94  DistATR= 1.59  Trade=  50.5  Rank=  60.1  Strength= 13.1
+   23.44  DistATR= 2.17  Trade=  37.1  Rank=  47.4  Strength=  9.4
+
+Top Valid Resistances
+   25.72  DistATR= 0.46  Trade=  22.0  Rank=  23.1  Strength=  3.1
+   26.31  DistATR= 1.14  Trade=  20.6  Rank=  23.2  Strength=  3.2
+   28.10  DistATR= 3.21  Trade=  18.4  Rank=  27.1  Strength=  4.1
+KHC Price=25.32 POC=22.71 VAH=24.32 VAL=21.36
+[98/221] Scanning KLAC
+Downloaded KLAC
+
+Top Valid Supports
+  179.36  DistATR= 1.48  Trade= 209.6  Rank= 246.0  Strength=100.0
+  192.58  DistATR= 0.44  Trade=  31.7  Rank=  33.1  Strength= 13.1
+  166.74  DistATR= 2.47  Trade=  30.6  Rank=  40.6  Strength= 14.6
+
+Top Valid Resistances
+  215.65  DistATR= 1.38  Trade=  70.4  Rank=  81.7  Strength= 31.7
+  242.26  DistATR= 3.48  Trade=  10.8  Rank=  16.5  Strength=  5.5
+  250.11  DistATR= 4.10  Trade=   9.7  Rank=  16.5  Strength=  5.5
+KLAC Price=198.11 POC=178.36 VAH=230.30 VAL=166.63
+[99/221] Scanning KMB
+Downloaded KMB
+
+Top Valid Supports
+   95.65  DistATR= 3.99  Trade= 183.4  Rank= 305.0  Strength=100.0
+   97.90  DistATR= 3.35  Trade=  56.2  Rank=  84.5  Strength= 29.5
+  109.38  DistATR= 0.09  Trade=  42.2  Rank=  42.6  Strength= 13.6
+
+Top Valid Resistances
+  117.50  DistATR= 2.22  Trade=  29.1  Rank=  37.4  Strength=  8.4
+  122.65  DistATR= 3.69  Trade=  19.6  Rank=  31.0  Strength=  8.0
+  109.89  DistATR= 0.06  Trade=  14.5  Rank=  14.6  Strength=  3.6
+KMB Price=109.68 POC=96.04 VAH=107.33 VAL=91.94
+[100/221] Scanning KO
+Downloaded KO
+
+Top Valid Supports
+   81.44  DistATR= 3.01  Trade= 117.2  Rank= 167.8  Strength= 93.8
+   80.41  DistATR= 3.57  Trade=  97.4  Rank= 151.4  Strength= 86.4
+   78.94  DistATR= 4.36  Trade=  64.0  Rank= 113.5  Strength= 63.5
+
+Top Valid Resistances
+   90.92  DistATR= 2.08  Trade=  17.6  Rank=  22.2  Strength=  8.2
+  101.01  DistATR= 7.50  Trade=   0.5  Rank=   1.3  Strength=  1.3
+   97.16  DistATR= 5.43  Trade=   0.4  Rank=   0.9  Strength=  0.9
+KO Price=87.05 POC=81.15 VAH=84.35 VAL=77.27
+[101/221] Scanning KRE
+Downloaded KRE
+
+Top Valid Supports
+   68.85  DistATR= 6.34  Trade=  79.0  Rank= 216.0  Strength=100.0
+   75.77  DistATR= 0.38  Trade=  40.1  Rank=  41.7  Strength= 18.7
+   75.06  DistATR= 0.99  Trade=  33.3  Rank=  37.0  Strength= 17.0
+
+Top Valid Resistances
+   78.12  DistATR= 1.65  Trade=  25.5  Rank=  30.5  Strength=  7.5
+   76.84  DistATR= 0.54  Trade=   0.8  Rank=   0.8  Strength=  0.8
+   84.81  DistATR= 7.41  Trade=   0.2  Rank=   0.7  Strength=  0.7
+KRE Price=76.21 POC=68.70 VAH=74.84 VAL=66.65
+[102/221] Scanning KWEB
+Downloaded KWEB
+
+Top Valid Supports
+   28.03  DistATR= 1.30  Trade= 108.8  Rank= 125.1  Strength= 72.1
+   28.33  DistATR= 0.68  Trade= 102.6  Rank= 110.1  Strength= 69.1
+   28.51  DistATR= 0.31  Trade=  92.5  Rank=  95.4  Strength= 60.4
+
+Top Valid Resistances
+   29.42  DistATR= 1.57  Trade= 141.7  Rank= 168.1  Strength= 97.1
+   28.79  DistATR= 0.27  Trade=  84.2  Rank=  86.5  Strength= 51.5
+   30.75  DistATR= 4.31  Trade=  24.6  Rank=  43.3  Strength= 23.3
+KWEB Price=28.66 POC=28.49 VAH=29.46 VAL=26.08
+[103/221] Scanning LHX
+Downloaded LHX
+
+Top Valid Supports
+  282.01  DistATR= 0.44  Trade=  76.3  Rank=  79.8  Strength= 38.8
+  271.83  DistATR= 1.40  Trade=  66.5  Rank=  77.3  Strength= 36.3
+  206.59  DistATR= 7.57  Trade=  45.3  Rank= 129.4  Strength= 67.4
+
+Top Valid Resistances
+  305.11  DistATR= 1.74  Trade= 169.3  Rank= 205.0  Strength=100.0
+  291.85  DistATR= 0.49  Trade= 114.1  Rank= 120.0  Strength= 61.0
+  287.90  DistATR= 0.12  Trade=  47.9  Rank=  48.5  Strength= 25.5
+LHX Price=286.67 POC=307.73 VAH=313.74 VAL=276.70
+[104/221] Scanning LIN
+Downloaded LIN
+
+Top Valid Supports
+  446.35  DistATR= 3.79  Trade=  69.0  Rank= 111.2  Strength= 58.2
+  460.45  DistATR= 2.57  Trade=  41.9  Rank=  56.3  Strength= 27.3
+  455.44  DistATR= 3.00  Trade=  39.4  Rank=  56.3  Strength= 27.3
+
+Top Valid Resistances
+  513.64  DistATR= 2.06  Trade= 172.4  Rank= 217.0  Strength=100.0
+  497.23  DistATR= 0.63  Trade= 132.1  Rank= 141.0  Strength= 63.0
+  504.69  DistATR= 1.28  Trade=  53.5  Rank=  61.3  Strength= 31.3
+LIN Price=489.98 POC=510.79 VAH=518.92 VAL=492.09
+[105/221] Scanning LLY
+Downloaded LLY
+
+Top Valid Supports
+ 1138.66  DistATR= 1.14  Trade= 102.5  Rank= 115.6  Strength= 59.6
+ 1161.15  DistATR= 0.59  Trade= 101.3  Rank= 107.7  Strength= 48.7
+ 1120.45  DistATR= 1.58  Trade=  81.5  Rank=  96.7  Strength= 46.7
+
+Top Valid Resistances
+ 1249.67  DistATR= 1.54  Trade=  45.4  Rank=  53.7  Strength= 18.7
+ 1228.87  DistATR= 1.04  Trade=  28.3  Rank=  31.6  Strength=  8.6
+ 1207.41  DistATR= 0.52  Trade=  13.5  Rank=  14.2  Strength=  8.2
+LLY Price=1185.71 POC=1137.34 VAH=1245.45 VAL=969.17
+[106/221] Scanning LOW
+Downloaded LOW
+
+Top Valid Supports
+  213.16  DistATR= 1.88  Trade= 260.6  Rank= 321.0  Strength=100.0
+  221.37  DistATR= 0.37  Trade=  53.8  Rank=  55.8  Strength= 17.8
+  219.47  DistATR= 0.72  Trade=  36.6  Rank=  39.4  Strength= 13.4
+
+Top Valid Resistances
+  241.60  DistATR= 3.37  Trade=  71.1  Rank= 107.3  Strength= 33.3
+  224.32  DistATR= 0.18  Trade=  58.0  Rank=  59.1  Strength= 18.1
+  225.89  DistATR= 0.47  Trade=  36.2  Rank=  38.0  Strength=  9.0
+LOW Price=223.35 POC=219.71 VAH=224.65 VAL=202.69
+[107/221] Scanning LQD
+Downloaded LQD
+
+Top Valid Supports
+  106.54  DistATR= 0.02  Trade=  56.2  Rank=  56.3  Strength= 16.3
+  105.58  DistATR= 2.20  Trade=  28.8  Rank=  37.0  Strength=  8.0
+  104.37  DistATR= 4.95  Trade=   0.9  Rank=   1.7  Strength=  1.7
+
+Top Valid Resistances
+  108.10  DistATR= 3.52  Trade= 187.9  Rank= 290.0  Strength=100.0
+  107.26  DistATR= 1.61  Trade= 105.4  Rank= 125.7  Strength= 43.7
+  107.59  DistATR= 2.36  Trade=  52.9  Rank=  69.3  Strength= 20.3
+LQD Price=106.55 POC=107.25 VAH=108.32 VAL=106.58
+[108/221] Scanning LRCX
+Downloaded LRCX
+
+Top Valid Supports
+  301.50  DistATR= 0.41  Trade= 178.4  Rank= 186.0  Strength=100.0
+  262.50  DistATR= 2.03  Trade= 118.7  Rank= 148.8  Strength= 83.8
+  245.79  DistATR= 2.72  Trade=  32.7  Rank=  44.9  Strength= 21.9
+
+Top Valid Resistances
+  319.39  DistATR= 0.33  Trade= 143.4  Rank= 148.4  Strength= 83.4
+  352.05  DistATR= 1.69  Trade=  29.3  Rank=  35.3  Strength= 15.3
+  438.50  DistATR= 5.27  Trade=  10.3  Rank=  21.7  Strength=  7.7
+LRCX Price=311.35 POC=318.33 VAH=351.32 VAL=245.28
+[109/221] Scanning LVMUY
+$MMC: possibly delisted; no price data found  (period=2y) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MMC']: possibly delisted; no price data found  (period=2y) (Yahoo error = "No data found, symbol may be delisted")
+Downloaded LVMUY
+
+Top Valid Supports
+  109.97  DistATR= 0.39  Trade= 217.7  Rank= 226.6  Strength= 78.6
+  105.14  DistATR= 1.99  Trade= 205.1  Rank= 256.0  Strength=100.0
+  100.21  DistATR= 3.61  Trade=   0.1  Rank=   0.2  Strength=  0.2
+
+Top Valid Resistances
+  112.89  DistATR= 0.57  Trade= 239.9  Rank= 254.4  Strength= 91.4
+  111.43  DistATR= 0.09  Trade=  65.0  Rank=  65.6  Strength= 22.6
+  116.50  DistATR= 1.76  Trade=  21.8  Rank=  26.5  Strength=  6.5
+LVMUY Price=111.16 POC=111.86 VAH=113.77 VAL=106.32
+[110/221] Scanning MA
+Downloaded MA
+
+Top Valid Supports
+  501.61  DistATR= 5.04  Trade=  74.3  Rank= 150.0  Strength= 79.0
+  489.38  DistATR= 6.05  Trade=  73.9  Rank= 187.0  Strength=100.0
+  561.41  DistATR= 0.13  Trade=  59.3  Rank=  60.1  Strength= 34.1
+
+Top Valid Resistances
+  580.98  DistATR= 1.48  Trade= 111.8  Rank= 131.2  Strength= 64.2
+  564.76  DistATR= 0.15  Trade=  63.5  Rank=  64.5  Strength= 35.5
+  570.94  DistATR= 0.66  Trade=  42.8  Rank=  45.8  Strength= 19.8
+MA Price=562.95 POC=491.34 VAH=521.33 VAL=482.94
+[111/221] Scanning MAR
+Downloaded MAR
+
+Top Valid Supports
+  351.63  DistATR= 0.23  Trade=  30.7  Rank=  31.4  Strength= 11.4
+  353.20  DistATR= 0.07  Trade=  20.6  Rank=  20.7  Strength=  6.7
+  349.51  DistATR= 0.43  Trade=  20.4  Rank=  21.3  Strength=  7.3
+
+Top Valid Resistances
+  372.83  DistATR= 1.87  Trade= 217.1  Rank= 267.0  Strength=100.0
+  356.53  DistATR= 0.26  Trade= 101.0  Rank= 103.7  Strength= 38.7
+  363.15  DistATR= 0.91  Trade=  83.0  Rank=  91.3  Strength= 35.3
+MAR Price=353.91 POC=372.99 VAH=383.85 VAL=349.48
+[112/221] Scanning MCD
+Downloaded MCD
+
+Top Valid Supports
+  271.81  DistATR= 0.49  Trade= 146.7  Rank= 154.2  Strength= 58.2
+  260.98  DistATR= 2.45  Trade=  22.0  Rank=  29.1  Strength=  6.1
+  266.25  DistATR= 1.50  Trade=  11.7  Rank=  13.8  Strength=  4.8
+
+Top Valid Resistances
+  306.78  DistATR= 5.87  Trade=  91.2  Rank= 221.0  Strength=100.0
+  275.70  DistATR= 0.22  Trade=  52.1  Rank=  53.3  Strength= 21.3
+  291.12  DistATR= 3.02  Trade=  45.3  Rank=  64.9  Strength= 23.9
+MCD Price=274.48 POC=272.83 VAH=284.71 VAL=265.91
+[113/221] Scanning MCHP
+Downloaded MCHP
+
+Top Valid Supports
+   64.58  DistATR= 4.31  Trade=  43.3  Rank=  76.2  Strength= 23.2
+   54.08  DistATR= 6.56  Trade=  37.4  Rank= 106.8  Strength= 32.8
+   59.58  DistATR= 5.39  Trade=  28.1  Rank=  60.8  Strength= 19.8
+
+Top Valid Resistances
+   93.90  DistATR= 1.98  Trade= 260.0  Rank= 324.0  Strength=100.0
+   87.74  DistATR= 0.65  Trade=  72.9  Rank=  78.0  Strength= 25.0
+  105.38  DistATR= 4.44  Trade=   9.2  Rank=  16.6  Strength=  2.6
+MCHP Price=84.69 POC=88.47 VAH=100.49 VAL=81.35
+[114/221] Scanning MDB
+Downloaded MDB
+
+Top Valid Supports
+  311.13  DistATR= 4.69  Trade= 141.3  Rank= 266.0  Strength=100.0
+  327.86  DistATR= 3.79  Trade= 126.8  Rank= 204.4  Strength= 80.4
+  347.21  DistATR= 2.76  Trade=  33.2  Rank=  45.9  Strength= 16.9
+
+Top Valid Resistances
+  412.00  DistATR= 0.71  Trade=  16.1  Rank=  17.3  Strength=  3.3
+  425.02  DistATR= 1.40  Trade=   7.0  Rank=   8.2  Strength=  2.2
+  442.70  DistATR= 2.35  Trade=   1.7  Rank=   2.2  Strength=  2.2
+MDB Price=398.80 POC=323.66 VAH=378.63 VAL=290.28
+[115/221] Scanning MDT
+Downloaded MDT
+
+Top Valid Supports
+   80.07  DistATR= 3.32  Trade= 162.3  Rank= 243.0  Strength=100.0
+   86.18  DistATR= 0.46  Trade=  68.9  Rank=  72.2  Strength= 31.2
+   85.55  DistATR= 0.75  Trade=  38.7  Rank=  41.9  Strength= 15.9
+
+Top Valid Resistances
+   88.78  DistATR= 0.76  Trade=  75.3  Rank=  81.5  Strength= 29.5
+   87.57  DistATR= 0.19  Trade=  45.9  Rank=  46.8  Strength= 17.8
+   90.11  DistATR= 1.38  Trade=  20.6  Rank=  23.9  Strength=  6.9
+MDT Price=87.16 POC=79.84 VAH=83.92 VAL=74.61
+[116/221] Scanning MELI
+Downloaded MELI
+
+Top Valid Supports
+ 1625.02  DistATR= 3.43  Trade= 151.2  Rank= 230.0  Strength=100.0
+ 1690.43  DistATR= 2.28  Trade=  59.3  Rank=  76.8  Strength= 32.8
+ 1495.00  DistATR= 5.71  Trade=  17.7  Rank=  41.2  Strength= 10.2
+
+Top Valid Resistances
+ 1847.63  DistATR= 0.47  Trade= 115.9  Rank= 121.6  Strength= 50.6
+ 2055.43  DistATR= 4.11  Trade=  51.8  Rank=  87.9  Strength= 34.9
+ 1995.24  DistATR= 3.06  Trade=  45.5  Rank=  65.5  Strength= 27.5
+MELI Price=1820.69 POC=1621.00 VAH=1809.99 VAL=1535.50
+[117/221] Scanning META
+Downloaded META
+
+Top Valid Supports
+  585.15  DistATR= 0.31  Trade=  99.5  Rank= 102.7  Strength= 32.7
+  557.92  DistATR= 1.53  Trade=  48.9  Rank=  57.8  Strength= 17.8
+  522.92  DistATR= 3.10  Trade=  15.2  Rank=  22.1  Strength=  5.1
+
+Top Valid Resistances
+  608.60  DistATR= 0.74  Trade= 265.8  Rank= 287.0  Strength=100.0
+  596.36  DistATR= 0.19  Trade=  88.3  Rank=  90.0  Strength= 32.0
+  650.10  DistATR= 2.60  Trade=  67.6  Rank=  91.4  Strength= 29.4
+META Price=592.10 POC=607.68 VAH=634.31 VAL=559.43
+[118/221] Scanning MMC
+Downloaded MMC
+[119/221] Scanning MO
+Downloaded MO
+
+Top Valid Supports
+   67.88  DistATR= 0.22  Trade=  92.2  Rank=  94.3  Strength= 35.3
+   61.85  DistATR= 3.02  Trade=  40.2  Rank=  57.6  Strength= 22.6
+   53.14  DistATR= 7.08  Trade=  36.3  Rank= 103.8  Strength= 41.8
+
+Top Valid Resistances
+   72.34  DistATR= 1.86  Trade= 217.4  Rank= 267.0  Strength=100.0
+   70.26  DistATR= 0.89  Trade=  29.3  Rank=  32.2  Strength= 12.2
+   68.44  DistATR= 0.04  Trade=  28.3  Rank=  28.4  Strength=  8.4
+MO Price=68.35 POC=72.05 VAH=73.62 VAL=67.32
+[120/221] Scanning MPC
+Downloaded MPC
+
+Top Valid Supports
+  246.16  DistATR= 4.96  Trade= 129.9  Rank= 258.0  Strength=100.0
+  257.84  DistATR= 3.85  Trade=  48.3  Rank=  78.6  Strength= 31.6
+  262.53  DistATR= 3.40  Trade=  32.5  Rank=  49.3  Strength= 20.3
+
+Top Valid Resistances
+  326.92  DistATR= 2.74  Trade=  13.3  Rank=  18.3  Strength=  4.3
+  381.70  DistATR= 7.96  Trade=   0.2  Rank=   0.5  Strength=  0.5
+  351.03  DistATR= 5.04  Trade=   0.1  Rank=   0.3  Strength=  0.3
+MPC Price=298.20 POC=250.82 VAH=270.72 VAL=220.38
+[121/221] Scanning MPWR
+Downloaded MPWR
+
+Top Valid Supports
+ 1342.63  DistATR= 0.64  Trade= 244.4  Rank= 261.0  Strength=100.0
+ 1258.46  DistATR= 1.55  Trade=  23.6  Rank=  27.9  Strength=  7.9
+  901.07  DistATR= 5.42  Trade=  22.2  Rank=  48.5  Strength= 19.5
+
+Top Valid Resistances
+ 1556.07  DistATR= 1.67  Trade= 199.7  Rank= 239.8  Strength= 90.8
+ 1663.43  DistATR= 2.83  Trade=  13.8  Rank=  19.3  Strength=  7.3
+ 1711.48  DistATR= 3.35  Trade=  11.8  Rank=  17.7  Strength=  3.7
+MPWR Price=1401.54 POC=1359.16 VAH=1556.46 VAL=1260.51
+[122/221] Scanning MRK
+Downloaded MRK
+
+Top Valid Supports
+  119.21  DistATR= 3.04  Trade= 135.7  Rank= 195.0  Strength=100.0
+  127.79  DistATR= 0.26  Trade=  90.5  Rank=  92.9  Strength= 48.9
+  111.88  DistATR= 5.42  Trade=  63.3  Rank= 138.3  Strength= 76.3
+
+Top Valid Resistances
+  128.85  DistATR= 0.09  Trade=  32.8  Rank=  33.1  Strength= 16.1
+  131.72  DistATR= 1.02  Trade=  19.1  Rank=  21.3  Strength=  7.3
+  135.05  DistATR= 2.10  Trade=  17.0  Rank=  21.5  Strength=  7.5
+MRK Price=128.58 POC=119.41 VAH=124.72 VAL=109.92
+[123/221] Scanning MS
+Downloaded MS
+
+Top Valid Supports
+  210.89  DistATR= 0.91  Trade= 215.4  Rank= 237.0  Strength=100.0
+  188.45  DistATR= 4.68  Trade=  45.9  Rank=  86.2  Strength= 39.2
+  191.12  DistATR= 4.23  Trade=  35.5  Rank=  61.5  Strength= 26.5
+
+Top Valid Resistances
+  218.54  DistATR= 0.37  Trade= 135.1  Rank= 140.3  Strength= 60.3
+  230.98  DistATR= 2.46  Trade=  14.2  Rank=  18.9  Strength=  4.9
+  229.21  DistATR= 2.16  Trade=   0.8  Rank=   1.0  Strength=  1.0
+MS Price=216.33 POC=189.34 VAH=218.56 VAL=184.23
+[124/221] Scanning MSFT
+Downloaded MSFT
+
+Top Valid Supports
+  379.02  DistATR= 6.91  Trade=  89.2  Rank= 255.0  Strength=100.0
+  400.14  DistATR= 5.71  Trade=  61.2  Rank= 142.6  Strength= 59.6
+  409.26  DistATR= 5.18  Trade=  47.5  Rank=  98.7  Strength= 42.7
+
+Top Valid Resistances
+  516.25  DistATR= 0.93  Trade=   7.7  Rank=   8.5  Strength=  2.5
+  528.09  DistATR= 1.61  Trade=   2.6  Rank=   3.1  Strength=  3.1
+  550.64  DistATR= 2.89  Trade=   2.2  Rank=   3.1  Strength=  3.1
+MSFT Price=499.99 POC=414.71 VAH=427.19 VAL=369.48
+[125/221] Scanning MTUM
+Downloaded MTUM
+
+Top Valid Supports
+  299.51  DistATR= 0.92  Trade= 223.5  Rank= 246.0  Strength=100.0
+  250.14  DistATR= 5.52  Trade=  47.6  Rank= 106.2  Strength= 50.2
+  235.73  DistATR= 6.87  Trade=  43.0  Rank= 122.8  Strength= 55.8
+
+Top Valid Resistances
+  313.63  DistATR= 0.40  Trade= 147.5  Rank= 153.7  Strength= 61.7
+  327.52  DistATR= 1.70  Trade=  63.4  Rank=  76.3  Strength= 26.3
+  345.21  DistATR= 3.35  Trade=  16.0  Rank=  24.1  Strength=  7.1
+MTUM Price=309.32 POC=312.98 VAH=328.72 VAL=291.62
+[126/221] Scanning MU
+Downloaded MU
+
+Top Valid Supports
+  867.54  DistATR= 0.12  Trade=  65.2  Rank=  66.0  Strength= 31.0
+  388.49  DistATR= 5.78  Trade=  43.1  Rank= 102.0  Strength= 49.0
+  809.57  DistATR= 0.80  Trade=  30.6  Rank=  33.3  Strength= 13.3
+
+Top Valid Resistances
+  933.65  DistATR= 0.66  Trade= 196.1  Rank= 210.0  Strength=100.0
+ 1189.20  DistATR= 3.68  Trade=  20.8  Rank=  32.9  Strength= 12.9
+  886.89  DistATR= 0.11  Trade=  18.5  Rank=  18.7  Strength=  7.7
+MU Price=877.57 POC=896.33 VAH=1188.77 VAL=698.22
+[127/221] Scanning NEM
+Downloaded NEM
+
+Top Valid Supports
+  108.16  DistATR= 1.18  Trade= 115.6  Rank= 131.0  Strength= 86.0
+   95.02  DistATR= 4.39  Trade=  58.8  Rank= 104.8  Strength= 68.8
+  106.70  DistATR= 1.53  Trade=  37.2  Rank=  44.0  Strength= 29.0
+
+Top Valid Resistances
+  121.24  DistATR= 2.02  Trade=  36.9  Rank=  46.2  Strength= 26.2
+  126.79  DistATR= 3.37  Trade=   1.7  Rank=   2.6  Strength=  2.6
+  131.41  DistATR= 4.50  Trade=   1.4  Rank=   2.6  Strength=  2.6
+NEM Price=112.98 POC=94.02 VAH=110.18 VAL=88.75
+[128/221] Scanning NET
+Downloaded NET
+
+Top Valid Supports
+  209.87  DistATR= 5.49  Trade=  98.4  Rank= 218.0  Strength=100.0
+  191.81  DistATR= 6.58  Trade=  77.4  Rank= 221.2  Strength= 97.2
+  268.55  DistATR= 1.93  Trade=  61.7  Rank=  76.4  Strength= 32.4
+
+Top Valid Resistances
+  300.91  DistATR= 0.04  Trade=   7.4  Rank=   7.4  Strength=  1.4
+  324.73  DistATR= 1.48  Trade=   0.4  Rank=   0.5  Strength=  0.5
+  356.22  DistATR= 3.40  Trade=   0.3  Rank=   0.4  Strength=  0.4
+NET Price=300.27 POC=207.43 VAH=260.46 VAL=181.72
+[129/221] Scanning NFLX
+Downloaded NFLX
+
+Top Valid Supports
+   73.24  DistATR= 0.42  Trade=  62.8  Rank=  65.5  Strength= 41.5
+   71.66  DistATR= 1.15  Trade=  30.9  Rank=  34.9  Strength= 22.9
+   65.08  DistATR= 4.19  Trade=  30.4  Rank=  52.4  Strength= 26.4
+
+Top Valid Resistances
+   87.48  DistATR= 6.17  Trade=  64.4  Rank= 168.0  Strength=100.0
+   76.33  DistATR= 1.01  Trade=  31.8  Rank=  35.4  Strength= 20.4
+   91.21  DistATR= 7.89  Trade=  21.0  Rank=  60.0  Strength= 37.0
+NFLX Price=74.14 POC=73.42 VAH=88.33 VAL=65.08
+[130/221] Scanning NKE
+Downloaded NKE
+
+Top Valid Supports
+   41.29  DistATR= 0.34  Trade=  80.9  Rank=  83.7  Strength= 18.7
+   40.00  DistATR= 1.39  Trade=  35.1  Rank=  40.8  Strength=  6.8
+
+Top Valid Resistances
+   44.36  DistATR= 2.18  Trade= 279.3  Rank= 357.0  Strength=100.0
+   42.20  DistATR= 0.41  Trade=  78.9  Rank=  82.3  Strength= 20.3
+   47.23  DistATR= 4.52  Trade=   0.1  Rank=   0.1  Strength=  0.1
+NKE Price=41.70 POC=43.16 VAH=44.55 VAL=41.14
+[131/221] Scanning NLR
+Downloaded NLR
+
+Top Valid Supports
+  106.74  DistATR= 2.73  Trade=  37.4  Rank=  51.4  Strength= 28.4
+  101.85  DistATR= 3.94  Trade=  36.7  Rank=  60.6  Strength= 31.6
+  117.03  DistATR= 0.19  Trade=   7.1  Rank=   7.2  Strength=  7.2
+
+Top Valid Resistances
+  131.08  DistATR= 3.27  Trade= 113.0  Rank= 168.0  Strength=100.0
+  144.69  DistATR= 6.63  Trade=  51.7  Rank= 147.7  Strength= 91.7
+  127.68  DistATR= 2.43  Trade=  45.7  Rank=  60.4  Strength= 34.4
+NLR Price=117.82 POC=132.04 VAH=138.84 VAL=106.78
+[132/221] Scanning NOC
+Downloaded NOC
+
+Top Valid Supports
+  545.79  DistATR= 1.50  Trade= 150.4  Rank= 177.0  Strength=100.0
+  481.55  DistATR= 5.25  Trade=  55.8  Rank= 117.6  Strength= 62.6
+  555.41  DistATR= 0.94  Trade=  55.6  Rank=  61.4  Strength= 35.4
+
+Top Valid Resistances
+  580.03  DistATR= 0.49  Trade= 160.0  Rank= 168.3  Strength= 91.3
+  705.45  DistATR= 7.81  Trade=   7.3  Rank=  21.0  Strength=  7.0
+  633.49  DistATR= 3.61  Trade=   0.4  Rank=   0.6  Strength=  0.6
+NOC Price=571.58 POC=546.95 VAH=560.53 VAL=501.66
+[133/221] Scanning NOW
+Downloaded NOW
+
+Top Valid Supports
+  100.23  DistATR= 3.42  Trade= 206.5  Rank= 314.0  Strength=100.0
+   90.77  DistATR= 4.74  Trade= 145.0  Rank= 275.5  Strength= 88.5
+  105.72  DistATR= 2.66  Trade=  56.3  Rank=  76.7  Strength= 24.7
+
+Top Valid Resistances
+  139.20  DistATR= 1.99  Trade=  13.4  Rank=  16.7  Strength=  2.7
+  166.09  DistATR= 5.72  Trade=   9.3  Rank=  21.7  Strength=  4.7
+  127.11  DistATR= 0.31  Trade=   7.7  Rank=   7.9  Strength=  1.9
+NOW Price=124.88 POC=103.26 VAH=107.90 VAL=87.04
+[134/221] Scanning NSC
+Downloaded NSC
+
+Top Valid Supports
+  310.90  DistATR= 2.96  Trade= 172.4  Rank= 245.0  Strength=100.0
+  275.30  DistATR= 7.46  Trade=  59.0  Rank= 168.5  Strength= 71.5
+  302.17  DistATR= 4.06  Trade=  45.9  Rank=  77.3  Strength= 30.3
+
+Top Valid Resistances
+  357.19  DistATR= 2.88  Trade=  12.9  Rank=  18.2  Strength=  4.2
+  386.89  DistATR= 6.63  Trade=   0.2  Rank=   0.7  Strength=  0.7
+  375.54  DistATR= 5.20  Trade=   0.2  Rank=   0.5  Strength=  0.5
+NSC Price=334.36 POC=312.08 VAH=325.30 VAL=290.30
+[135/221] Scanning NVDA
+Downloaded NVDA
+
+Top Valid Supports
+  204.35  DistATR= 2.50  Trade= 229.4  Rank= 306.0  Strength=100.0
+  174.07  DistATR= 6.37  Trade=  52.6  Rank= 145.0  Strength= 51.0
+  212.81  DistATR= 1.42  Trade=  37.9  Rank=  44.2  Strength= 15.2
+
+Top Valid Resistances
+  224.17  DistATR= 0.03  Trade=  16.3  Rank=  16.3  Strength=  2.3
+  236.26  DistATR= 1.57  Trade=  14.3  Rank=  17.0  Strength=  3.0
+  232.01  DistATR= 1.03  Trade=   0.4  Rank=   0.4  Strength=  0.4
+NVDA Price=223.96 POC=199.43 VAH=217.50 VAL=193.18
+[136/221] Scanning ON
+Downloaded ON
+
+Top Valid Supports
+   53.87  DistATR= 5.57  Trade=  31.7  Rank=  71.7  Strength= 24.7
+   49.24  DistATR= 6.52  Trade=  27.8  Rank=  79.4  Strength= 23.4
+   80.38  DistATR= 0.16  Trade=  27.2  Rank=  27.7  Strength=  7.7
+
+Top Valid Resistances
+   94.73  DistATR= 2.77  Trade= 234.3  Rank= 324.0  Strength=100.0
+   83.49  DistATR= 0.47  Trade=   9.4  Rank=   9.9  Strength=  1.9
+  115.30  DistATR= 6.97  Trade=   9.0  Rank=  25.6  Strength=  5.6
+ON Price=81.17 POC=88.95 VAH=115.44 VAL=76.48
+[137/221] Scanning ORCL
+Downloaded ORCL
+
+Top Valid Supports
+  140.72  DistATR= 0.88  Trade= 205.2  Rank= 225.0  Strength=100.0
+  124.30  DistATR= 3.17  Trade=  59.7  Rank=  87.5  Strength= 34.5
+  114.50  DistATR= 4.54  Trade=  21.2  Rank=  38.9  Strength= 12.9
+
+Top Valid Resistances
+  181.04  DistATR= 4.75  Trade=  56.8  Rank= 108.2  Strength= 46.2
+  148.81  DistATR= 0.25  Trade=  36.4  Rank=  37.3  Strength= 11.3
+  154.22  DistATR= 1.01  Trade=  33.4  Rank=  37.1  Strength= 14.1
+ORCL Price=147.02 POC=142.83 VAH=179.24 VAL=114.50
+[138/221] Scanning OXY
+Downloaded OXY
+
+Top Valid Supports
+   55.14  DistATR= 0.43  Trade=  97.5  Rank= 101.8  Strength= 27.8
+   53.72  DistATR= 1.21  Trade=  94.6  Rank= 107.7  Strength= 27.7
+   47.79  DistATR= 4.50  Trade=  31.1  Rank=  56.5  Strength= 13.5
+
+Top Valid Resistances
+   57.81  DistATR= 1.05  Trade= 297.9  Rank= 333.0  Strength=100.0
+   67.25  DistATR= 6.29  Trade=  10.1  Rank=  27.2  Strength=  4.2
+   64.23  DistATR= 4.61  Trade=   0.1  Rank=   0.1  Strength=  0.1
+OXY Price=55.91 POC=56.10 VAH=59.78 VAL=53.19
+[139/221] Scanning PANW
+Downloaded PANW
+
+Top Valid Supports
+  282.19  DistATR= 5.61  Trade=  43.6  Rank=  99.4  Strength= 34.4
+  329.58  DistATR= 2.36  Trade=  12.0  Rank=  15.7  Strength=  4.7
+  307.89  DistATR= 3.85  Trade=   5.0  Rank=   8.1  Strength=  2.1
+
+Top Valid Resistances
+  376.51  DistATR= 0.87  Trade=  15.2  Rank=  16.6  Strength=  2.6
+  368.49  DistATR= 0.32  Trade=   2.6  Rank=   2.7  Strength=  2.7
+  466.30  DistATR= 7.04  Trade=   0.2  Rank=   0.5  Strength=  0.5
+PANW Price=363.86 POC=160.31 VAH=297.99 VAL=151.28
+[140/221] Scanning PAVE
+Downloaded PAVE
+
+Top Valid Supports
+   57.06  DistATR= 1.47  Trade= 171.9  Rank= 201.6  Strength= 89.6
+   55.45  DistATR= 2.93  Trade= 152.1  Rank= 215.0  Strength=100.0
+   56.27  DistATR= 2.19  Trade= 132.1  Rank= 169.0  Strength= 78.0
+
+Top Valid Resistances
+   58.88  DistATR= 0.17  Trade=  85.2  Rank=  86.7  Strength= 34.7
+   60.35  DistATR= 1.50  Trade=  26.9  Rank=  31.6  Strength=  8.6
+   63.79  DistATR= 4.61  Trade=   0.3  Rank=   0.5  Strength=  0.5
+PAVE Price=58.69 POC=56.44 VAH=58.17 VAL=54.72
+[141/221] Scanning PDD
+Downloaded PDD
+
+Top Valid Supports
+   83.95  DistATR= 3.78  Trade= 138.7  Rank= 223.0  Strength=100.0
+   88.01  DistATR= 1.81  Trade=   1.1  Rank=   1.3  Strength=  1.3
+
+Top Valid Resistances
+   97.58  DistATR= 2.82  Trade=  84.4  Rank= 117.5  Strength= 55.5
+   99.43  DistATR= 3.71  Trade=  24.0  Rank=  38.1  Strength= 18.1
+  103.24  DistATR= 5.56  Trade=  20.8  Rank=  46.9  Strength= 20.9
+PDD Price=91.76 POC=84.64 VAH=96.62 VAL=73.03
+[142/221] Scanning PEP
+Downloaded PEP
+
+Top Valid Supports
+  136.71  DistATR= 0.84  Trade= 123.8  Rank= 135.1  Strength= 49.1
+  133.56  DistATR= 1.98  Trade=  62.2  Rank=  77.6  Strength= 25.6
+  121.61  DistATR= 6.32  Trade=   0.7  Rank=   2.0  Strength=  2.0
+
+Top Valid Resistances
+  143.15  DistATR= 1.50  Trade= 229.5  Rank= 270.0  Strength=100.0
+  140.99  DistATR= 0.71  Trade=  50.3  Rank=  54.2  Strength= 22.2
+  140.01  DistATR= 0.36  Trade=  37.7  Rank=  39.1  Strength= 13.1
+PEP Price=139.02 POC=142.35 VAH=147.77 VAL=134.47
+[143/221] Scanning PFE
+Downloaded PFE
+
+Top Valid Supports
+   25.61  DistATR= 2.27  Trade=  73.2  Rank=  94.6  Strength= 52.6
+   23.70  DistATR= 6.03  Trade=  70.2  Rank= 177.0  Strength=100.0
+   25.40  DistATR= 2.68  Trade=  48.3  Rank=  66.0  Strength= 39.0
+
+Top Valid Resistances
+   27.80  DistATR= 2.05  Trade=  17.0  Rank=  21.4  Strength=  7.4
+   26.88  DistATR= 0.24  Trade=  16.7  Rank=  17.1  Strength= 11.1
+   28.44  DistATR= 3.31  Trade=   0.6  Rank=   0.9  Strength=  0.9
+PFE Price=26.76 POC=25.37 VAH=26.42 VAL=24.41
+[144/221] Scanning PG
+Downloaded PG
+
+Top Valid Supports
+  141.77  DistATR= 1.10  Trade= 258.2  Rank= 290.0  Strength=100.0
+  145.53  DistATR= 0.07  Trade=  36.4  Rank=  36.7  Strength= 10.7
+  144.87  DistATR= 0.25  Trade=   1.9  Rank=   2.0  Strength=  2.0
+
+Top Valid Resistances
+  147.85  DistATR= 0.56  Trade= 146.9  Rank= 155.7  Strength= 48.7
+  146.22  DistATR= 0.12  Trade=  65.0  Rank=  65.8  Strength= 21.8
+  153.97  DistATR= 2.23  Trade=  59.2  Rank=  76.2  Strength= 24.2
+PG Price=145.79 POC=147.18 VAH=149.72 VAL=141.79
+[145/221] Scanning PH
+Downloaded PH
+
+Top Valid Supports
+  961.43  DistATR= 3.72  Trade= 137.5  Rank= 219.0  Strength=100.0
+  857.82  DistATR= 7.15  Trade=  40.4  Rank= 115.5  Strength= 56.5
+  873.15  DistATR= 6.64  Trade=  37.8  Rank= 108.1  Strength= 52.1
+
+Top Valid Resistances
+ 1097.58  DistATR= 0.78  Trade=  17.4  Rank=  18.9  Strength=  4.9
+PH Price=1073.87 POC=963.17 VAH=1003.06 VAL=877.69
+[146/221] Scanning PLTR
+Downloaded PLTR
+
+Top Valid Supports
+  129.71  DistATR= 4.56  Trade= 122.3  Rank= 225.0  Strength=100.0
+  134.43  DistATR= 4.05  Trade=  33.8  Rank=  56.8  Strength= 27.8
+  124.04  DistATR= 5.18  Trade=  25.6  Rank=  53.1  Strength= 24.1
+
+Top Valid Resistances
+  188.32  DistATR= 1.76  Trade=  15.8  Rank=  19.2  Strength= 10.2
+  172.41  DistATR= 0.04  Trade=   0.7  Rank=   0.7  Strength=  0.7
+  198.88  DistATR= 2.90  Trade=   0.5  Rank=   0.7  Strength=  0.7
+PLTR Price=172.01 POC=134.11 VAH=147.98 VAL=124.86
+[147/221] Scanning PM
+Downloaded PM
+
+Top Valid Supports
+  180.72  DistATR= 1.52  Trade= 147.5  Rank= 174.0  Strength=100.0
+  186.53  DistATR= 0.52  Trade= 106.0  Rank= 111.8  Strength= 64.8
+  176.96  DistATR= 2.17  Trade=  77.2  Rank=  98.5  Strength= 55.5
+
+Top Valid Resistances
+  190.64  DistATR= 0.18  Trade=  62.0  Rank=  63.2  Strength= 34.2
+  195.14  DistATR= 0.96  Trade=  20.9  Rank=  23.1  Strength= 12.1
+  207.76  DistATR= 3.13  Trade=  15.6  Rank=  22.7  Strength=  8.7
+PM Price=189.57 POC=180.22 VAH=195.14 VAL=167.60
+[148/221] Scanning PSX
+Downloaded PSX
+
+Top Valid Supports
+  174.13  DistATR= 4.41  Trade= 172.2  Rank= 308.0  Strength=100.0
+  165.32  DistATR= 5.71  Trade=  31.2  Rank=  72.8  Strength= 22.8
+  152.47  DistATR= 7.61  Trade=   5.9  Rank=  16.9  Strength=  2.9
+
+Top Valid Resistances
+  215.64  DistATR= 1.74  Trade=  35.2  Rank=  42.6  Strength=  7.6
+  235.33  DistATR= 4.65  Trade=   0.3  Rank=   0.6  Strength=  0.6
+  227.18  DistATR= 3.44  Trade=   0.3  Rank=   0.4  Strength=  0.4
+PSX Price=203.91 POC=174.10 VAH=185.55 VAL=157.56
+[149/221] Scanning PYPL
+Downloaded PYPL
+
+Top Valid Supports
+   55.69  DistATR= 2.31  Trade=  31.4  Rank=  40.9  Strength= 11.9
+   58.97  DistATR= 0.07  Trade=  22.1  Rank=  22.3  Strength=  5.3
+   56.79  DistATR= 1.56  Trade=   1.9  Rank=   2.3  Strength=  2.3
+
+Top Valid Resistances
+   59.66  DistATR= 0.40  Trade=  46.3  Rank=  48.2  Strength= 11.2
+   62.46  DistATR= 2.32  Trade=  14.1  Rank=  18.3  Strength=  3.3
+   69.95  DistATR= 7.43  Trade=  11.2  Rank=  31.9  Strength=  8.9
+PYPL Price=59.07 POC=44.36 VAH=50.10 VAL=40.40
+[150/221] Scanning QCOM
+Downloaded QCOM
+
+Top Valid Supports
+  164.27  DistATR= 0.47  Trade= 129.0  Rank= 135.3  Strength= 74.3
+  147.73  DistATR= 2.61  Trade= 101.9  Rank= 137.9  Strength= 75.9
+  153.78  DistATR= 1.82  Trade=  66.5  Rank=  81.4  Strength= 46.4
+
+Top Valid Resistances
+  199.09  DistATR= 4.05  Trade= 112.5  Rank= 189.0  Strength=100.0
+  169.81  DistATR= 0.25  Trade=  82.5  Rank=  84.6  Strength= 44.6
+  171.22  DistATR= 0.44  Trade=  80.9  Rank=  84.6  Strength= 44.6
+QCOM Price=167.86 POC=199.87 VAH=236.98 VAL=162.77
+[151/221] Scanning QQQ
+Downloaded QQQ
+
+Top Valid Supports
+  706.95  DistATR= 1.08  Trade= 232.9  Rank= 261.0  Strength=100.0
+  605.71  DistATR= 7.85  Trade=  18.5  Rank=  52.9  Strength= 20.9
+  722.27  DistATR= 0.05  Trade=  16.1  Rank=  16.2  Strength=  5.2
+
+Top Valid Resistances
+  741.61  DistATR= 1.24  Trade=  93.3  Rank= 106.6  Strength= 36.6
+  724.78  DistATR= 0.12  Trade=  26.6  Rank=  26.9  Strength=  9.9
+  730.47  DistATR= 0.50  Trade=   0.4  Rank=   0.4  Strength=  0.4
+QQQ Price=723.03 POC=709.14 VAH=744.14 VAL=675.98
+[152/221] Scanning QUAL
+Downloaded QUAL
+
+Top Valid Supports
+  215.25  DistATR= 4.58  Trade= 132.7  Rank= 245.0  Strength=100.0
+  218.36  DistATR= 3.22  Trade=  55.1  Rank=  81.2  Strength= 28.2
+  209.93  DistATR= 6.92  Trade=  19.6  Rank=  55.9  Strength= 20.9
+
+Top Valid Resistances
+  227.14  DistATR= 0.64  Trade=  16.7  Rank=  17.8  Strength=  3.8
+  230.80  DistATR= 2.24  Trade=   0.6  Rank=   0.8  Strength=  0.8
+  225.93  DistATR= 0.11  Trade=   0.0  Rank=   0.0  Strength=  0.0
+QUAL Price=225.69 POC=215.39 VAH=220.10 VAL=210.28
+[153/221] Scanning RACE
+Downloaded RACE
+
+Top Valid Supports
+  334.64  DistATR= 7.52  Trade=  97.3  Rank= 278.0  Strength=100.0
+  349.92  DistATR= 6.04  Trade=  64.6  Rank= 163.1  Strength= 59.1
+  371.42  DistATR= 3.96  Trade=  63.4  Rank= 104.9  Strength= 37.9
+
+Top Valid Resistances
+  427.58  DistATR= 1.48  Trade=  28.9  Rank=  33.9  Strength=  7.9
+  415.66  DistATR= 0.33  Trade=  15.4  Rank=  15.9  Strength=  1.9
+  483.60  DistATR= 6.91  Trade=   2.2  Rank=   6.4  Strength=  3.4
+RACE Price=412.26 POC=350.06 VAH=368.07 VAL=322.56
+[154/221] Scanning REET
+Downloaded REET
+
+Top Valid Supports
+   27.22  DistATR= 3.22  Trade= 105.0  Rank= 154.9  Strength= 93.9
+   27.03  DistATR= 3.83  Trade= 103.1  Rank= 167.0  Strength=100.0
+   27.81  DistATR= 1.34  Trade=  81.8  Rank=  94.5  Strength= 50.5
+
+Top Valid Resistances
+   28.38  DistATR= 0.48  Trade= 130.2  Rank= 136.7  Strength= 74.7
+   29.06  DistATR= 2.65  Trade=  16.9  Rank=  23.0  Strength=  9.0
+   30.50  DistATR= 7.24  Trade=   0.5  Rank=   1.4  Strength=  1.4
+REET Price=28.23 POC=27.28 VAH=28.28 VAL=26.54
+[155/221] Scanning REGN
+Downloaded REGN
+
+Top Valid Supports
+  752.44  DistATR= 1.43  Trade=  88.3  Rank= 103.0  Strength= 62.0
+  627.96  DistATR= 7.00  Trade=  62.3  Rank= 178.0  Strength=100.0
+  741.49  DistATR= 1.92  Trade=  42.6  Rank=  52.7  Strength= 29.7
+
+Top Valid Resistances
+  792.06  DistATR= 0.34  Trade=  61.6  Rank=  63.8  Strength= 31.8
+  812.81  DistATR= 1.27  Trade=   0.9  Rank=   1.0  Strength=  1.0
+  818.90  DistATR= 1.55  Trade=   0.8  Rank=   1.0  Strength=  1.0
+REGN Price=784.36 POC=609.02 VAH=708.20 VAL=593.46
+[156/221] Scanning RIO
+Downloaded RIO
+
+Top Valid Supports
+   99.80  DistATR= 0.58  Trade= 135.6  Rank= 143.9  Strength= 87.9
+  100.68  DistATR= 0.19  Trade=  72.8  Rank=  74.2  Strength= 45.2
+   99.13  DistATR= 0.87  Trade=  67.7  Rank=  74.2  Strength= 45.2
+
+Top Valid Resistances
+  101.67  DistATR= 0.25  Trade=  55.1  Rank=  56.5  Strength= 27.5
+  112.46  DistATR= 5.03  Trade=  15.9  Rank=  31.9  Strength= 14.9
+  102.73  DistATR= 0.72  Trade=   1.0  Rank=   1.1  Strength=  1.1
+RIO Price=101.10 POC=99.65 VAH=101.72 VAL=88.53
+[157/221] Scanning ROBO
+Downloaded ROBO
+
+Top Valid Supports
+   82.73  DistATR= 0.88  Trade= 217.9  Rank= 239.0  Strength= 82.0
+   79.27  DistATR= 2.67  Trade=  55.1  Rank=  75.2  Strength= 23.2
+   73.05  DistATR= 5.88  Trade=  33.0  Rank=  80.0  Strength= 27.0
+
+Top Valid Resistances
+   85.92  DistATR= 0.76  Trade= 254.0  Rank= 275.0  Strength=100.0
+   89.22  DistATR= 2.47  Trade=  30.6  Rank=  40.7  Strength= 11.7
+   90.51  DistATR= 3.13  Trade=  11.9  Rank=  17.3  Strength=  3.3
+ROBO Price=84.44 POC=84.96 VAH=87.13 VAL=78.68
+[158/221] Scanning ROK
+Downloaded ROK
+
+Top Valid Supports
+  400.39  DistATR= 2.42  Trade=  83.6  Rank= 110.3  Strength= 43.3
+  438.82  DistATR= 0.13  Trade=  34.3  Rank=  34.8  Strength=  8.8
+  335.75  DistATR= 6.28  Trade=  34.2  Rank=  91.7  Strength= 35.7
+
+Top Valid Resistances
+  466.34  DistATR= 1.51  Trade= 224.2  Rank= 264.0  Strength=100.0
+  446.57  DistATR= 0.33  Trade=  74.6  Rank=  77.1  Strength= 30.1
+  452.80  DistATR= 0.70  Trade=  47.8  Rank=  51.4  Strength= 19.4
+ROK Price=441.04 POC=457.23 VAH=483.98 VAL=437.91
+[159/221] Scanning RTX
+Downloaded RTX
+
+Top Valid Supports
+  192.84  DistATR= 4.97  Trade=  36.0  Rank=  71.5  Strength= 22.5
+  196.08  DistATR= 4.44  Trade=  29.9  Rank=  53.7  Strength= 16.7
+  194.62  DistATR= 4.68  Trade=  20.5  Rank=  38.6  Strength= 10.6
+
+Top Valid Resistances
+  225.65  DistATR= 0.43  Trade=   0.6  Rank=   0.6  Strength=  0.6
+  252.66  DistATR= 4.88  Trade=   0.3  Rank=   0.5  Strength=  0.5
+  240.70  DistATR= 2.91  Trade=   0.2  Rank=   0.3  Strength=  0.3
+RTX Price=223.03 POC=174.52 VAH=195.64 VAL=170.63
+[160/221] Scanning SAP
+Downloaded SAP
+
+Top Valid Supports
+  169.89  DistATR= 4.47  Trade= 114.5  Rank= 207.0  Strength=100.0
+  158.31  DistATR= 5.90  Trade=  72.9  Rank= 177.6  Strength= 79.6
+  176.16  DistATR= 3.70  Trade=  45.3  Rank=  71.9  Strength= 33.9
+
+Top Valid Resistances
+  208.94  DistATR= 0.34  Trade=  29.5  Rank=  30.5  Strength=  7.5
+  242.94  DistATR= 4.53  Trade=  14.1  Rank=  25.7  Strength=  8.7
+  266.62  DistATR= 7.45  Trade=  13.5  Rank=  38.5  Strength= 15.5
+SAP Price=206.16 POC=168.12 VAH=180.00 VAL=155.61
+[161/221] Scanning SBUX
+Downloaded SBUX
+
+Top Valid Supports
+  104.61  DistATR= 0.33  Trade= 142.8  Rank= 147.6  Strength= 67.6
+  102.79  DistATR= 0.95  Trade= 115.9  Rank= 128.0  Strength= 57.0
+   82.32  DistATR= 7.88  Trade=  72.5  Rank= 207.0  Strength=100.0
+
+Top Valid Resistances
+  106.25  DistATR= 0.23  Trade= 102.9  Rank= 105.3  Strength= 49.3
+  108.05  DistATR= 0.84  Trade=  48.3  Rank=  52.7  Strength= 20.7
+  109.23  DistATR= 1.24  Trade=  16.7  Rank=  19.1  Strength=  5.1
+SBUX Price=105.58 POC=104.11 VAH=107.89 VAL=99.43
+[162/221] Scanning SCCO
+Downloaded SCCO
+
+Top Valid Supports
+  174.74  DistATR= 2.84  Trade= 209.8  Rank= 293.0  Strength=100.0
+  165.78  DistATR= 3.88  Trade=  48.1  Rank=  78.6  Strength= 20.6
+  185.69  DistATR= 1.56  Trade=  44.6  Rank=  52.8  Strength= 14.8
+
+Top Valid Resistances
+  203.18  DistATR= 0.48  Trade=  32.3  Rank=  33.9  Strength=  7.9
+  212.47  DistATR= 1.57  Trade=   7.0  Rank=   8.3  Strength=  2.3
+  221.19  DistATR= 2.58  Trade=   6.2  Rank=   8.3  Strength=  2.3
+SCCO Price=199.06 POC=174.62 VAH=189.54 VAL=168.22
+[163/221] Scanning SCHW
+Downloaded SCHW
+
+Top Valid Supports
+   90.80  DistATR= 7.67  Trade= 111.0  Rank= 317.0  Strength=100.0
+   93.01  DistATR= 6.66  Trade=  27.5  Rank=  78.5  Strength= 23.5
+  102.40  DistATR= 2.37  Trade=  19.1  Rank=  25.1  Strength=  7.1
+
+Top Valid Resistances
+  108.79  DistATR= 0.54  Trade=  25.0  Rank=  26.4  Strength=  3.4
+  111.33  DistATR= 1.70  Trade=   0.2  Rank=   0.2  Strength=  0.2
+SCHW Price=107.60 POC=91.49 VAH=95.25 VAL=85.47
+[164/221] Scanning SHOP
+Downloaded SHOP
+
+Top Valid Supports
+  106.96  DistATR= 5.29  Trade= 131.0  Rank= 278.0  Strength=100.0
+  122.72  DistATR= 3.42  Trade=  92.5  Rank= 140.5  Strength= 49.5
+  113.80  DistATR= 4.48  Trade=  83.1  Rank= 150.5  Strength= 56.5
+
+Top Valid Resistances
+  171.17  DistATR= 2.32  Trade=  13.4  Rank=  17.4  Strength=  5.4
+  157.60  DistATR= 0.71  Trade=  11.5  Rank=  12.4  Strength=  3.4
+  153.88  DistATR= 0.27  Trade=   0.4  Rank=   0.4  Strength=  0.4
+SHOP Price=151.57 POC=107.77 VAH=126.34 VAL=104.78
+[165/221] Scanning SHW
+Downloaded SHW
+
+Top Valid Supports
+  322.06  DistATR= 4.12  Trade= 130.4  Rank= 222.0  Strength=100.0
+  341.05  DistATR= 2.48  Trade=  87.8  Rank= 116.8  Strength= 54.8
+  331.52  DistATR= 3.31  Trade=  73.4  Rank= 109.6  Strength= 53.6
+
+Top Valid Resistances
+  371.92  DistATR= 0.19  Trade=  84.7  Rank=  86.3  Strength= 33.3
+  386.26  DistATR= 1.43  Trade=  13.5  Rank=  15.7  Strength=  6.7
+  394.98  DistATR= 2.18  Trade=   0.5  Rank=   0.6  Strength=  0.6
+SHW Price=369.73 POC=319.49 VAH=337.59 VAL=298.91
+[166/221] Scanning SHY
+Downloaded SHY
+
+Top Valid Supports
+   81.50  DistATR= 4.99  Trade= 178.4  Rank= 356.0  Strength=100.0
+   81.37  DistATR= 6.53  Trade=  18.2  Rank=  51.9  Strength= 11.9
+   81.27  DistATR= 7.72  Trade=  14.0  Rank=  40.1  Strength=  6.1
+
+Top Valid Resistances
+   81.94  DistATR= 0.24  Trade=  25.0  Rank=  25.6  Strength=  2.6
+   82.37  DistATR= 5.34  Trade=   0.1  Rank=   0.2  Strength=  0.2
+   82.17  DistATR= 2.97  Trade=   0.1  Rank=   0.1  Strength=  0.1
+SHY Price=81.92 POC=81.48 VAH=81.67 VAL=81.36
+[167/221] Scanning SLB
+Downloaded SLB
+
+Top Valid Supports
+   47.11  DistATR= 1.73  Trade= 120.1  Rank= 145.2  Strength= 65.2
+   34.95  DistATR= 7.88  Trade=  22.2  Rank=  63.5  Strength= 28.5
+   39.71  DistATR= 5.47  Trade=  20.2  Rank=  44.6  Strength= 20.6
+
+Top Valid Resistances
+   55.43  DistATR= 2.48  Trade= 182.8  Rank= 243.0  Strength=100.0
+   58.32  DistATR= 3.94  Trade=  22.6  Rank=  37.3  Strength= 11.3
+   52.16  DistATR= 0.82  Trade=   3.1  Rank=   3.4  Strength=  3.4
+SLB Price=50.53 POC=47.24 VAH=54.75 VAL=45.84
+[168/221] Scanning SLV
+Downloaded SLV
+
+Top Valid Supports
+   52.42  DistATR= 2.72  Trade=  47.8  Rank=  65.7  Strength= 29.7
+   49.53  DistATR= 4.27  Trade=  18.3  Rank=  31.9  Strength=  8.9
+   57.28  DistATR= 0.12  Trade=  16.3  Rank=  16.5  Strength=  7.5
+
+Top Valid Resistances
+   67.95  DistATR= 5.60  Trade=  92.4  Rank= 210.0  Strength=100.0
+   71.33  DistATR= 7.41  Trade=  15.3  Rank=  43.7  Strength= 20.7
+   65.50  DistATR= 4.29  Trade=   2.2  Rank=   3.9  Strength=  3.9
+SLV Price=57.50 POC=68.36 VAH=77.42 VAL=57.11
+[169/221] Scanning SMH
+Downloaded SMH
+
+Top Valid Supports
+  555.76  DistATR= 1.07  Trade= 249.0  Rank= 279.0  Strength=100.0
+  388.06  DistATR= 7.76  Trade=  10.8  Rank=  31.0  Strength= 13.0
+  503.63  DistATR= 3.15  Trade=   0.6  Rank=   0.8  Strength=  0.8
+
+Top Valid Resistances
+  604.10  DistATR= 0.85  Trade= 190.9  Rank= 208.7  Strength= 71.7
+  640.06  DistATR= 2.29  Trade=  21.7  Rank=  28.1  Strength=  8.1
+  671.83  DistATR= 3.55  Trade=  11.4  Rank=  17.7  Strength=  3.7
+SMH Price=582.70 POC=565.52 VAH=638.42 VAL=532.11
+[170/221] Scanning SNOW
+Downloaded SNOW
+
+Top Valid Supports
+  263.38  DistATR= 4.41  Trade=  40.8  Rank=  73.0  Strength= 26.0
+  240.72  DistATR= 5.90  Trade=  32.7  Rank=  79.8  Strength= 29.8
+  211.08  DistATR= 7.85  Trade=  23.1  Rank=  66.0  Strength= 25.0
+
+Top Valid Resistances
+SNOW Price=330.49 POC=150.27 VAH=246.16 VAL=118.30
+[171/221] Scanning SNPS
+Downloaded SNPS
+
+Top Valid Supports
+  405.54  DistATR= 0.75  Trade=  49.6  Rank=  53.7  Strength= 30.7
+  394.91  DistATR= 1.52  Trade=  30.9  Rank=  36.4  Strength= 21.4
+  387.41  DistATR= 2.06  Trade=  26.8  Rank=  33.8  Strength= 18.8
+
+Top Valid Resistances
+  448.83  DistATR= 2.37  Trade= 121.3  Rank= 159.0  Strength=100.0
+  454.41  DistATR= 2.77  Trade= 101.4  Rank= 140.3  Strength= 87.3
+  473.63  DistATR= 4.16  Trade=  67.8  Rank= 116.1  Strength= 66.1
+SNPS Price=415.99 POC=452.74 VAH=518.66 VAL=409.37
+[172/221] Scanning SONY
+Downloaded SONY
+
+Top Valid Supports
+   20.96  DistATR= 3.99  Trade= 140.7  Rank= 234.0  Strength=100.0
+   22.31  DistATR= 1.83  Trade=  84.0  Rank= 102.9  Strength= 40.9
+   20.51  DistATR= 4.70  Trade=  22.4  Rank=  42.3  Strength= 16.3
+
+Top Valid Resistances
+   24.82  DistATR= 2.17  Trade=  56.5  Rank=  72.2  Strength= 28.2
+   25.41  DistATR= 3.11  Trade=  46.6  Rank=  67.7  Strength= 26.7
+   23.96  DistATR= 0.80  Trade=  27.3  Rank=  29.7  Strength=  6.7
+SONY Price=23.46 POC=20.76 VAH=22.12 VAL=19.46
+[173/221] Scanning SOXQ
+Downloaded SOXQ
+
+Top Valid Supports
+   94.15  DistATR= 0.63  Trade=  89.6  Rank=  95.7  Strength= 25.7
+   87.92  DistATR= 1.93  Trade=  73.9  Rank=  91.5  Strength= 20.5
+   96.23  DistATR= 0.20  Trade=  60.0  Rank=  61.2  Strength= 15.2
+
+Top Valid Resistances
+  103.14  DistATR= 1.23  Trade= 312.1  Rank= 356.0  Strength=100.0
+  115.33  DistATR= 3.77  Trade=  10.0  Rank=  16.0  Strength=  2.0
+  112.77  DistATR= 3.24  Trade=   0.2  Rank=   0.3  Strength=  0.3
+SOXQ Price=97.20 POC=103.12 VAH=109.52 VAL=89.15
+[174/221] Scanning SOXX
+Downloaded SOXX
+
+Top Valid Supports
+  507.09  DistATR= 1.27  Trade= 238.4  Rank= 273.0  Strength=100.0
+  537.99  DistATR= 0.18  Trade=  54.0  Rank=  55.0  Strength= 20.0
+  329.48  DistATR= 7.49  Trade=  24.2  Rank=  69.3  Strength= 25.3
+
+Top Valid Resistances
+  575.28  DistATR= 1.12  Trade= 244.8  Rank= 275.7  Strength= 99.7
+  655.95  DistATR= 3.95  Trade=  10.5  Rank=  17.4  Strength=  3.4
+  644.94  DistATR= 3.56  Trade=   0.3  Rank=   0.5  Strength=  0.5
+SOXX Price=543.27 POC=529.70 VAH=611.59 VAL=485.34
+[175/221] Scanning SPGI
+Downloaded SPGI
+
+Top Valid Supports
+  396.13  DistATR= 0.95  Trade= 336.6  Rank= 372.0  Strength=100.0
+  371.84  DistATR= 2.87  Trade=  11.3  Rank=  15.9  Strength=  1.9
+  378.79  DistATR= 2.32  Trade=   3.9  Rank=   5.1  Strength=  2.1
+
+Top Valid Resistances
+  411.87  DistATR= 0.29  Trade=  54.6  Rank=  56.2  Strength= 14.2
+  460.61  DistATR= 4.14  Trade=  48.1  Rank=  82.1  Strength= 21.1
+  472.70  DistATR= 5.09  Trade=  16.8  Rank=  34.3  Strength=  8.3
+SPGI Price=408.19 POC=397.09 VAH=418.73 VAL=384.46
+[176/221] Scanning SPY
+Downloaded SPY
+
+Top Valid Supports
+  738.40  DistATR= 3.82  Trade= 153.9  Rank= 249.0  Strength=100.0
+  751.53  DistATR= 2.38  Trade=  58.8  Rank=  77.2  Strength= 30.2
+  708.24  DistATR= 7.12  Trade=  18.8  Rank=  53.8  Strength= 21.8
+
+Top Valid Resistances
+  775.87  DistATR= 0.29  Trade=  16.6  Rank=  17.1  Strength=  3.1
+  798.42  DistATR= 2.76  Trade=   0.7  Rank=   0.9  Strength=  0.9
+  782.06  DistATR= 0.96  Trade=   0.6  Rank=   0.7  Strength=  0.7
+SPY Price=773.26 POC=747.34 VAH=757.18 VAL=712.22
+[177/221] Scanning SYK
+Downloaded SYK
+
+Top Valid Supports
+  307.75  DistATR= 2.67  Trade= 219.8  Rank= 300.0  Strength=100.0
+  316.92  DistATR= 1.89  Trade=  44.9  Rank=  55.4  Strength= 17.4
+  329.67  DistATR= 0.80  Trade=  42.6  Rank=  46.3  Strength= 14.3
+
+Top Valid Resistances
+  387.68  DistATR= 4.16  Trade=  75.7  Rank= 129.6  Strength= 43.6
+  352.05  DistATR= 1.11  Trade=  72.8  Rank=  81.9  Strength= 26.9
+  376.54  DistATR= 3.20  Trade=  63.3  Rank=  93.2  Strength= 31.2
+SYK Price=339.03 POC=309.87 VAH=333.71 VAL=299.03
+[178/221] Scanning T
+Downloaded T
+
+Top Valid Supports
+   22.81  DistATR= 1.25  Trade= 168.0  Rank= 192.0  Strength=100.0
+   21.89  DistATR= 2.42  Trade=  87.5  Rank= 115.5  Strength= 61.5
+   23.56  DistATR= 0.29  Trade=  66.4  Rank=  68.4  Strength= 36.4
+
+Top Valid Resistances
+   25.15  DistATR= 1.73  Trade= 120.6  Rank= 145.9  Strength= 80.9
+   24.80  DistATR= 1.29  Trade=  50.0  Rank=  57.4  Strength= 34.4
+   24.53  DistATR= 0.94  Trade=  32.4  Rank=  35.8  Strength= 18.8
+T Price=23.79 POC=21.97 VAH=25.36 VAL=21.19
+[179/221] Scanning TEAM
+Downloaded TEAM
+
+Top Valid Supports
+   89.45  DistATR= 6.09  Trade=  93.0  Rank= 237.7  Strength= 95.7
+   81.93  DistATR= 6.85  Trade=  52.1  Rank= 149.0  Strength= 64.0
+   94.89  DistATR= 5.53  Trade=   4.8  Rank=  10.8  Strength=  2.8
+
+Top Valid Resistances
+  168.35  DistATR= 1.97  Trade=  48.1  Rank=  59.9  Strength= 24.9
+  158.66  DistATR= 0.98  Trade=  21.3  Rank=  23.6  Strength=  6.6
+  164.01  DistATR= 1.53  Trade=   7.1  Rank=   8.4  Strength=  5.4
+TEAM Price=149.07 POC=90.03 VAH=110.44 VAL=69.62
+[180/221] Scanning TGT
+Downloaded TGT
+
+Top Valid Supports
+  127.34  DistATR= 5.78  Trade=  88.8  Rank= 210.4  Strength= 82.4
+  120.99  DistATR= 7.42  Trade=  83.7  Rank= 239.0  Strength=100.0
+  124.33  DistATR= 6.56  Trade=   8.6  Rank=  24.6  Strength=  7.6
+
+Top Valid Resistances
+  150.33  DistATR= 0.16  Trade=  18.1  Rank=  18.4  Strength=  4.4
+  156.18  DistATR= 1.67  Trade=   7.9  Rank=   9.5  Strength=  3.5
+  151.88  DistATR= 0.56  Trade=   7.7  Rank=   8.2  Strength=  2.2
+TGT Price=149.70 POC=126.38 VAH=132.56 VAL=117.45
+[181/221] Scanning TJX
+Downloaded TJX
+
+Top Valid Supports
+  154.76  DistATR= 1.92  Trade= 176.2  Rank= 218.0  Strength=100.0
+  159.57  DistATR= 0.52  Trade= 110.9  Rank= 117.0  Strength= 49.0
+  157.46  DistATR= 1.13  Trade=  91.2  Rank= 102.8  Strength= 44.8
+
+Top Valid Resistances
+  161.40  DistATR= 0.01  Trade=  48.9  Rank=  49.0  Strength= 20.0
+  169.93  DistATR= 2.49  Trade=  23.1  Rank=  30.8  Strength=  7.8
+  163.38  DistATR= 0.59  Trade=   7.5  Rank=   8.0  Strength=  2.0
+TJX Price=161.36 POC=159.78 VAH=161.24 VAL=150.77
+[182/221] Scanning TLT
+Downloaded TLT
+
+Top Valid Supports
+   82.01  DistATR= 1.29  Trade=  52.1  Rank=  59.8  Strength= 24.8
+   81.56  DistATR= 2.06  Trade=  15.5  Rank=  19.5  Strength=  5.5
+   82.67  DistATR= 0.15  Trade=   8.7  Rank=   8.8  Strength=  5.8
+
+Top Valid Resistances
+   85.15  DistATR= 4.10  Trade= 122.2  Rank= 207.0  Strength=100.0
+   84.15  DistATR= 2.38  Trade=  53.3  Rank=  70.0  Strength= 34.0
+   85.61  DistATR= 4.89  Trade=  50.0  Rank=  97.7  Strength= 44.7
+TLT Price=82.76 POC=85.06 VAH=85.84 VAL=82.95
+[183/221] Scanning TMO
+Downloaded TMO
+
+Top Valid Supports
+  471.06  DistATR= 6.10  Trade=  99.1  Rank= 254.0  Strength=100.0
+  510.38  DistATR= 4.15  Trade=  72.3  Rank= 123.6  Strength= 47.6
+  522.98  DistATR= 3.52  Trade=  20.9  Rank=  32.2  Strength= 12.2
+
+Top Valid Resistances
+  595.57  DistATR= 0.08  Trade=  17.0  Rank=  17.1  Strength=  3.1
+  604.59  DistATR= 0.53  Trade=  16.7  Rank=  17.6  Strength=  5.6
+  622.53  DistATR= 1.42  Trade=  10.1  Rank=  11.8  Strength=  5.8
+TMO Price=594.00 POC=469.91 VAH=519.33 VAL=442.81
+[184/221] Scanning TMUS
+Downloaded TMUS
+
+Top Valid Supports
+  166.10  DistATR= 1.48  Trade=  28.0  Rank=  32.9  Strength=  9.9
+  169.82  DistATR= 0.99  Trade=   4.1  Rank=   4.5  Strength=  4.5
+  177.09  DistATR= 0.01  Trade=   3.2  Rank=   3.2  Strength=  3.2
+
+Top Valid Resistances
+  189.75  DistATR= 1.68  Trade= 150.6  Rank= 181.0  Strength= 95.0
+  193.92  DistATR= 2.24  Trade= 137.4  Rank= 177.0  Strength=100.0
+  185.11  DistATR= 1.06  Trade=  65.4  Rank=  73.1  Strength= 38.1
+TMUS Price=177.19 POC=188.60 VAH=194.82 VAL=178.09
+[185/221] Scanning TSLA
+Downloaded TSLA
+
+Top Valid Supports
+  326.28  DistATR= 0.15  Trade=  68.3  Rank=  69.4  Strength= 40.4
+  298.25  DistATR= 2.03  Trade=  31.5  Rank=  39.5  Strength= 19.5
+  313.15  DistATR= 1.03  Trade=  27.6  Rank=  30.8  Strength= 13.8
+
+Top Valid Resistances
+  401.80  DistATR= 4.90  Trade=  93.3  Rank= 183.0  Strength=100.0
+  391.16  DistATR= 4.19  Trade=  53.5  Rank=  92.0  Strength= 54.0
+  432.08  DistATR= 6.93  Trade=  44.5  Rank= 127.3  Strength= 71.3
+TSLA Price=328.58 POC=392.55 VAH=430.00 VAL=364.47
+[186/221] Scanning TT
+Downloaded TT
+
+Top Valid Supports
+  461.41  DistATR= 1.31  Trade= 177.5  Rank= 204.3  Strength= 95.3
+  452.84  DistATR= 1.85  Trade= 121.2  Rank= 148.7  Strength= 65.7
+  408.39  DistATR= 4.64  Trade=  77.3  Rank= 144.2  Strength= 65.2
+
+Top Valid Resistances
+  483.07  DistATR= 0.05  Trade= 226.9  Rank= 228.0  Strength=100.0
+  503.97  DistATR= 1.36  Trade=  32.3  Rank=  37.4  Strength= 11.4
+  537.30  DistATR= 3.45  Trade=   0.5  Rank=   0.8  Strength=  0.8
+TT Price=482.31 POC=482.48 VAH=485.53 VAL=454.01
+[187/221] Scanning TXN
+Downloaded TXN
+
+Top Valid Supports
+  277.75  DistATR= 0.71  Trade= 157.3  Rank= 169.4  Strength= 56.4
+  285.81  DistATR= 0.02  Trade=  15.2  Rank=  15.2  Strength=  4.2
+  193.70  DistATR= 7.93  Trade=   7.4  Rank=  21.2  Strength=  9.2
+
+Top Valid Resistances
+  300.61  DistATR= 1.25  Trade= 254.7  Rank= 291.0  Strength=100.0
+  331.49  DistATR= 3.90  Trade=  13.7  Rank=  22.5  Strength=  5.5
+  377.42  DistATR= 7.84  Trade=   0.2  Rank=   0.7  Strength=  0.7
+TXN Price=286.08 POC=279.85 VAH=310.46 VAL=272.56
+[188/221] Scanning UBER
+Downloaded UBER
+
+Top Valid Supports
+   71.61  DistATR= 1.26  Trade= 301.5  Rank= 345.0  Strength=100.0
+   74.05  DistATR= 0.36  Trade=  61.7  Rank=  64.0  Strength= 20.0
+   74.73  DistATR= 0.11  Trade=  45.2  Rank=  45.7  Strength= 13.7
+
+Top Valid Resistances
+   75.64  DistATR= 0.23  Trade=  64.0  Rank=  65.5  Strength= 18.5
+   78.92  DistATR= 1.44  Trade=  13.8  Rank=  16.1  Strength=  4.1
+   80.83  DistATR= 2.15  Trade=  12.8  Rank=  16.3  Strength=  2.3
+UBER Price=75.02 POC=71.73 VAH=75.28 VAL=69.88
+[189/221] Scanning UL
+Downloaded UL
+
+Top Valid Supports
+   56.95  DistATR= 3.93  Trade= 156.6  Rank= 258.0  Strength=100.0
+   62.58  DistATR= 0.25  Trade=  58.2  Rank=  59.7  Strength= 24.7
+   60.50  DistATR= 1.61  Trade=  53.1  Rank=  63.3  Strength= 23.3
+
+Top Valid Resistances
+   65.99  DistATR= 1.98  Trade=  74.3  Rank=  92.7  Strength= 36.7
+   63.13  DistATR= 0.11  Trade=  46.7  Rank=  47.2  Strength= 18.2
+   69.00  DistATR= 3.95  Trade=  44.1  Rank=  72.8  Strength= 28.8
+UL Price=62.96 POC=57.07 VAH=60.04 VAL=53.97
+[190/221] Scanning UNG
+Downloaded UNG
+
+Top Valid Supports
+    9.54  DistATR= 0.80  Trade=  19.4  Rank=  21.1  Strength=  7.1
+
+Top Valid Resistances
+   10.46  DistATR= 2.89  Trade= 102.4  Rank= 144.0  Strength=100.0
+   10.34  DistATR= 2.41  Trade=  59.6  Rank=  78.5  Strength= 52.5
+   10.62  DistATR= 3.53  Trade=  50.8  Rank=  78.5  Strength= 52.5
+UNG Price=9.74 POC=10.49 VAH=11.61 VAL=10.22
+[191/221] Scanning UNH
+Downloaded UNH
+
+Top Valid Supports
+  404.79  DistATR= 0.19  Trade= 110.1  Rank= 112.3  Strength= 74.3
+  399.45  DistATR= 0.65  Trade=  95.0  Rank= 101.6  Strength= 63.6
+  379.02  DistATR= 2.39  Trade=  89.3  Rank= 117.3  Strength= 73.3
+
+Top Valid Resistances
+  410.94  DistATR= 0.33  Trade= 118.6  Rank= 122.6  Strength= 75.6
+  426.53  DistATR= 1.66  Trade=  90.0  Rank= 107.8  Strength= 66.8
+  418.45  DistATR= 0.97  Trade=  82.9  Rank=  91.8  Strength= 56.8
+UNH Price=407.08 POC=405.48 VAH=435.55 VAL=359.36
+[192/221] Scanning UPS
+Downloaded UPS
+
+Top Valid Supports
+  104.04  DistATR= 0.14  Trade=  72.3  Rank=  73.3  Strength= 38.3
+   93.90  DistATR= 3.25  Trade=  69.5  Rank= 103.0  Strength= 51.0
+   98.45  DistATR= 1.85  Trade=  65.7  Rank=  80.6  Strength= 39.6
+
+Top Valid Resistances
+  105.13  DistATR= 0.19  Trade= 181.4  Rank= 185.0  Strength=100.0
+  107.28  DistATR= 0.85  Trade= 165.2  Rank= 180.6  Strength= 85.6
+  111.00  DistATR= 1.99  Trade=  33.7  Rank=  42.1  Strength= 19.1
+UPS Price=104.50 POC=105.16 VAH=111.05 VAL=98.04
+[193/221] Scanning URA
+Downloaded URA
+
+Top Valid Supports
+   42.77  DistATR= 1.25  Trade=  81.1  Rank=  92.7  Strength= 56.7
+   44.69  DistATR= 0.13  Trade=  64.3  Rank=  65.1  Strength= 39.1
+   37.15  DistATR= 4.52  Trade=  28.0  Rank=  51.1  Strength= 25.1
+
+Top Valid Resistances
+   50.24  DistATR= 3.11  Trade= 111.7  Rank= 162.0  Strength=100.0
+   55.37  DistATR= 6.09  Trade=  54.8  Rank= 140.4  Strength= 87.4
+   47.23  DistATR= 1.35  Trade=  46.5  Rank=  53.8  Strength= 30.8
+URA Price=44.91 POC=55.27 VAH=57.66 VAL=43.93
+[194/221] Scanning URI
+Downloaded URI
+
+Top Valid Supports
+ 1071.39  DistATR= 2.30  Trade= 149.7  Rank= 194.5  Strength= 87.5
+  938.51  DistATR= 5.65  Trade=  86.9  Rank= 200.0  Strength=100.0
+  954.07  DistATR= 5.26  Trade=  22.8  Rank=  48.2  Strength= 20.2
+
+Top Valid Resistances
+ 1175.04  DistATR= 0.31  Trade=  30.8  Rank=  31.8  Strength=  8.8
+ 1303.02  DistATR= 3.53  Trade=   0.6  Rank=   0.9  Strength=  0.9
+ 1255.14  DistATR= 2.33  Trade=   0.5  Rank=   0.7  Strength=  0.7
+URI Price=1162.84 POC=938.87 VAH=1113.21 VAL=920.02
+[195/221] Scanning URNM
+Downloaded URNM
+
+Top Valid Supports
+   52.05  DistATR= 1.28  Trade=  16.0  Rank=  18.3  Strength= 12.3
+   43.65  DistATR= 5.62  Trade=  13.8  Rank=  31.5  Strength= 14.5
+   46.82  DistATR= 3.98  Trade=  13.6  Rank=  22.6  Strength=  8.6
+
+Top Valid Resistances
+   60.03  DistATR= 2.84  Trade= 128.9  Rank= 180.0  Strength=100.0
+   57.54  DistATR= 1.55  Trade=  26.6  Rank=  31.5  Strength= 14.5
+   58.76  DistATR= 2.18  Trade=  24.6  Rank=  31.5  Strength= 14.5
+URNM Price=54.53 POC=60.34 VAH=70.04 VAL=54.73
+[196/221] Scanning USO
+Downloaded USO
+
+Top Valid Supports
+  115.93  DistATR= 0.34  Trade=  53.1  Rank=  55.0  Strength= 20.0
+   71.65  DistATR= 7.62  Trade=  22.8  Rank=  65.1  Strength= 27.1
+  102.42  DistATR= 2.56  Trade=  13.0  Rank=  17.5  Strength=  3.5
+
+Top Valid Resistances
+  123.77  DistATR= 0.95  Trade= 215.6  Rank= 238.3  Strength= 93.3
+  132.53  DistATR= 2.39  Trade= 210.0  Rank= 276.0  Strength=100.0
+  126.96  DistATR= 1.48  Trade=  27.0  Rank=  31.7  Strength= 11.7
+USO Price=117.98 POC=124.12 VAH=140.65 VAL=119.47
+[197/221] Scanning V
+Downloaded V
+
+Top Valid Supports
+  329.72  DistATR= 4.18  Trade= 168.8  Rank= 290.0  Strength=100.0
+  322.40  DistATR= 5.11  Trade=  78.5  Rank= 160.7  Strength= 54.7
+  338.02  DistATR= 3.12  Trade=  35.8  Rank=  52.1  Strength= 17.1
+
+Top Valid Resistances
+  373.56  DistATR= 1.41  Trade=  28.1  Rank=  32.7  Strength=  6.7
+  364.87  DistATR= 0.30  Trade=  10.4  Rank=  10.7  Strength=  4.7
+  415.18  DistATR= 6.72  Trade=   0.1  Rank=   0.4  Strength=  0.4
+V Price=362.50 POC=331.21 VAH=345.73 VAL=299.74
+[198/221] Scanning VGT
+Downloaded VGT
+
+Top Valid Supports
+  113.17  DistATR= 2.60  Trade= 159.8  Rank= 216.0  Strength=100.0
+  116.92  DistATR= 1.42  Trade= 107.8  Rank= 125.7  Strength= 54.7
+  120.20  DistATR= 0.39  Trade=  35.3  Rank=  36.7  Strength= 16.7
+
+Top Valid Resistances
+  122.95  DistATR= 0.47  Trade=  23.8  Rank=  25.0  Strength=  8.0
+  125.85  DistATR= 1.38  Trade=  16.6  Rank=  19.2  Strength=  5.2
+  121.79  DistATR= 0.11  Trade=   8.7  Rank=   8.8  Strength=  2.8
+VGT Price=121.45 POC=114.68 VAH=122.95 VAL=108.47
+[199/221] Scanning VNQ
+Downloaded VNQ
+
+Top Valid Supports
+   97.52  DistATR= 0.68  Trade= 170.8  Rank= 183.2  Strength= 82.2
+   95.31  DistATR= 2.32  Trade= 170.4  Rank= 222.0  Strength=100.0
+   96.67  DistATR= 1.31  Trade=  45.7  Rank=  52.6  Strength= 23.6
+
+Top Valid Resistances
+   98.63  DistATR= 0.15  Trade=  43.1  Rank=  43.8  Strength= 17.8
+  101.80  DistATR= 2.51  Trade=  14.8  Rank=  19.7  Strength=  5.7
+  105.03  DistATR= 4.92  Trade=   0.4  Rank=   0.7  Strength=  0.7
+VNQ Price=98.43 POC=97.33 VAH=98.52 VAL=93.60
+[200/221] Scanning VOO
+Downloaded VOO
+
+Top Valid Supports
+  678.06  DistATR= 3.89  Trade= 184.5  Rank= 302.0  Strength=100.0
+  690.85  DistATR= 2.37  Trade=  50.1  Rank=  65.6  Strength= 18.6
+  649.88  DistATR= 7.25  Trade=   6.5  Rank=  18.5  Strength=  4.5
+
+Top Valid Resistances
+  713.19  DistATR= 0.30  Trade=  15.2  Rank=  15.7  Strength=  1.7
+  733.88  DistATR= 2.76  Trade=   0.2  Rank=   0.3  Strength=  0.3
+  718.84  DistATR= 0.97  Trade=   0.2  Rank=   0.2  Strength=  0.2
+VOO Price=710.71 POC=686.99 VAH=696.05 VAL=666.30
+[201/221] Scanning VRTX
+Downloaded VRTX
+
+Top Valid Supports
+  437.29  DistATR= 4.43  Trade= 131.4  Rank= 236.0  Strength=100.0
+  445.02  DistATR= 3.85  Trade=  97.6  Rank= 158.7  Strength= 67.7
+  467.51  DistATR= 2.15  Trade=  64.8  Rank=  82.6  Strength= 32.6
+
+Top Valid Resistances
+  501.17  DistATR= 0.38  Trade=  51.4  Rank=  53.5  Strength= 18.5
+  533.67  DistATR= 2.84  Trade=  12.9  Rank=  18.0  Strength=  4.0
+  509.99  DistATR= 1.05  Trade=  12.2  Rank=  13.6  Strength=  4.6
+VRTX Price=496.07 POC=436.55 VAH=481.47 VAL=420.77
+[202/221] Scanning VST
+Downloaded VST
+
+Top Valid Supports
+  131.72  DistATR= 1.11  Trade=  56.9  Rank=  64.0  Strength= 21.0
+  136.75  DistATR= 0.48  Trade=   7.3  Rank=   7.7  Strength=  1.7
+  103.08  DistATR= 4.71  Trade=   1.2  Rank=   2.2  Strength=  2.2
+
+Top Valid Resistances
+  167.23  DistATR= 3.35  Trade= 162.3  Rank= 244.0  Strength=100.0
+  156.15  DistATR= 1.96  Trade= 147.9  Rank= 183.8  Strength= 74.8
+  160.34  DistATR= 2.48  Trade=  97.7  Rank= 130.0  Strength= 51.0
+VST Price=140.59 POC=158.13 VAH=165.13 VAL=147.64
+[203/221] Scanning VTI
+Downloaded VTI
+
+Top Valid Supports
+  363.29  DistATR= 4.08  Trade= 136.1  Rank= 230.0  Strength=100.0
+  369.86  DistATR= 2.63  Trade=  99.8  Rank= 135.5  Strength= 55.5
+  349.37  DistATR= 7.15  Trade=  19.6  Rank=  56.0  Strength= 24.0
+
+Top Valid Resistances
+  382.78  DistATR= 0.22  Trade=  16.6  Rank=  17.0  Strength=  3.0
+  393.63  DistATR= 2.62  Trade=   0.4  Rank=   0.6  Strength=  0.6
+  385.74  DistATR= 0.87  Trade=   0.4  Rank=   0.4  Strength=  0.4
+VTI Price=381.78 POC=370.10 VAH=373.57 VAL=351.35
+[204/221] Scanning VZ
+Downloaded VZ
+
+Top Valid Supports
+   45.94  DistATR= 0.76  Trade= 231.0  Rank= 250.0  Strength=100.0
+   38.38  DistATR= 5.89  Trade=  53.4  Rank= 130.0  Strength= 62.0
+   40.13  DistATR= 4.70  Trade=  35.0  Rank=  66.0  Strength= 26.0
+
+Top Valid Resistances
+   48.96  DistATR= 1.29  Trade=  37.8  Rank=  43.4  Strength= 14.4
+   47.71  DistATR= 0.44  Trade=  30.2  Rank=  31.6  Strength= 13.6
+   47.21  DistATR= 0.10  Trade=  24.2  Rank=  24.5  Strength= 12.5
+VZ Price=47.06 POC=46.51 VAH=47.67 VAL=44.10
+[205/221] Scanning WM
+Downloaded WM
+
+Top Valid Supports
+  222.97  DistATR= 0.90  Trade= 166.5  Rank= 183.0  Strength=100.0
+  224.89  DistATR= 0.53  Trade= 133.8  Rank= 141.3  Strength= 79.3
+  215.69  DistATR= 2.30  Trade=  98.0  Rank= 127.2  Strength= 68.2
+
+Top Valid Resistances
+  229.27  DistATR= 0.30  Trade= 113.0  Rank= 116.6  Strength= 60.6
+  234.97  DistATR= 1.40  Trade=  35.6  Rank=  41.4  Strength= 23.4
+  246.32  DistATR= 3.57  Trade=  25.2  Rank=  39.2  Strength= 13.2
+WM Price=227.68 POC=224.39 VAH=229.70 VAL=213.77
+[206/221] Scanning WMT
+Downloaded WMT
+
+Top Valid Supports
+   95.98  DistATR= 6.03  Trade=  39.6  Rank=  99.7  Strength= 46.7
+   93.53  DistATR= 6.96  Trade=  22.4  Rank=  64.1  Strength= 29.1
+  106.94  DistATR= 1.87  Trade=  20.9  Rank=  25.7  Strength=  8.7
+
+Top Valid Resistances
+  118.97  DistATR= 2.71  Trade= 155.4  Rank= 213.0  Strength=100.0
+  116.62  DistATR= 1.81  Trade=  97.0  Rank= 118.5  Strength= 53.5
+  113.60  DistATR= 0.67  Trade=  61.3  Rank=  65.7  Strength= 29.7
+WMT Price=111.85 POC=117.85 VAH=123.81 VAL=107.92
+[207/221] Scanning XAR
+Downloaded XAR
+
+Top Valid Supports
+  266.00  DistATR= 2.63  Trade= 286.9  Rank= 389.0  Strength=100.0
+  274.37  DistATR= 1.57  Trade= 122.2  Rank= 145.0  Strength= 39.0
+  277.63  DistATR= 1.16  Trade=  56.8  Rank=  64.3  Strength= 15.3
+
+Top Valid Resistances
+  290.85  DistATR= 0.51  Trade=  33.3  Rank=  35.1  Strength=  6.1
+  294.61  DistATR= 0.98  Trade=  22.3  Rank=  24.7  Strength=  4.7
+  286.94  DistATR= 0.01  Trade=   7.2  Rank=   7.2  Strength=  1.2
+XAR Price=286.83 POC=272.23 VAH=281.13 VAL=259.36
+[208/221] Scanning XBI
+Downloaded XBI
+
+Top Valid Supports
+  134.49  DistATR= 5.61  Trade=  93.5  Rank= 213.0  Strength=100.0
+  127.87  DistATR= 7.24  Trade=  38.2  Rank= 109.1  Strength= 54.1
+  129.98  DistATR= 6.72  Trade=  35.6  Rank= 101.6  Strength= 51.6
+
+Top Valid Resistances
+  165.71  DistATR= 2.05  Trade=  16.2  Rank=  20.4  Strength=  6.4
+  182.27  DistATR= 6.11  Trade=   0.4  Rank=   1.0  Strength=  1.0
+  175.94  DistATR= 4.55  Trade=   0.4  Rank=   0.7  Strength=  0.7
+XBI Price=157.37 POC=132.96 VAH=149.77 VAL=122.62
+[209/221] Scanning XLB
+Downloaded XLB
+
+Top Valid Supports
+   50.90  DistATR= 2.08  Trade= 305.8  Rank= 386.0  Strength=100.0
+   51.72  DistATR= 1.21  Trade= 159.9  Rank= 181.9  Strength= 45.9
+   48.71  DistATR= 4.40  Trade=   8.8  Rank=  15.8  Strength=  1.8
+
+Top Valid Resistances
+   53.04  DistATR= 0.19  Trade=  56.2  Rank=  57.3  Strength= 10.3
+   56.94  DistATR= 4.33  Trade=   0.1  Rank=   0.2  Strength=  0.2
+   55.35  DistATR= 2.64  Trade=   0.1  Rank=   0.1  Strength=  0.1
+XLB Price=52.86 POC=51.44 VAH=52.01 VAL=50.29
+[210/221] Scanning XLC
+Downloaded XLC
+
+Top Valid Supports
+  110.10  DistATR= 0.51  Trade=  88.3  Rank=  93.0  Strength= 40.0
+  105.21  DistATR= 2.66  Trade=  40.4  Rank=  55.0  Strength= 17.0
+  111.06  DistATR= 0.08  Trade=  40.0  Rank=  40.3  Strength= 17.3
+
+Top Valid Resistances
+  116.18  DistATR= 2.17  Trade= 180.8  Rank= 231.0  Strength=100.0
+  113.63  DistATR= 1.05  Trade=  90.3  Rank= 100.9  Strength= 41.9
+  111.47  DistATR= 0.10  Trade=  68.8  Rank=  69.5  Strength= 31.5
+XLC Price=111.25 POC=111.39 VAH=114.36 VAL=105.17
+[211/221] Scanning XLE
+Downloaded XLE
+
+Top Valid Supports
+   56.63  DistATR= 0.67  Trade= 196.7  Rank= 210.8  Strength= 89.8
+   57.27  DistATR= 0.18  Trade=  77.8  Rank=  79.2  Strength= 33.2
+   54.81  DistATR= 2.07  Trade=  23.9  Rank=  30.1  Strength= 10.1
+
+Top Valid Resistances
+   58.32  DistATR= 0.63  Trade= 236.1  Rank= 252.0  Strength=100.0
+   62.48  DistATR= 3.83  Trade=  10.7  Rank=  17.4  Strength=  3.4
+   60.45  DistATR= 2.27  Trade=   0.7  Rank=   0.9  Strength=  0.9
+XLE Price=57.50 POC=58.48 VAH=59.26 VAL=54.86
+[212/221] Scanning XLF
+Downloaded XLF
+
+Top Valid Supports
+   52.31  DistATR= 7.85  Trade=  29.2  Rank=  83.4  Strength= 43.4
+   53.71  DistATR= 5.77  Trade=  20.9  Rank=  49.3  Strength= 26.3
+   56.09  DistATR= 2.24  Trade=  16.4  Rank=  21.1  Strength= 10.1
+
+Top Valid Resistances
+   58.42  DistATR= 1.22  Trade=  18.9  Rank=  21.5  Strength=  7.5
+   59.35  DistATR= 2.60  Trade=   1.2  Rank=   1.6  Strength=  1.6
+   57.86  DistATR= 0.39  Trade=   0.9  Rank=   0.9  Strength=  0.9
+XLF Price=57.60 POC=51.26 VAH=55.59 VAL=50.25
+[213/221] Scanning XLI
+Downloaded XLI
+
+Top Valid Supports
+  171.59  DistATR= 4.52  Trade= 175.3  Rank= 320.0  Strength=100.0
+  179.78  DistATR= 1.80  Trade=  67.0  Rank=  81.7  Strength= 22.7
+  181.59  DistATR= 1.19  Trade=  47.1  Rank=  53.5  Strength= 15.5
+
+Top Valid Resistances
+  186.43  DistATR= 0.42  Trade=  40.9  Rank=  42.7  Strength=  7.7
+  188.19  DistATR= 1.00  Trade=   0.3  Rank=   0.3  Strength=  0.3
+  198.11  DistATR= 4.30  Trade=   0.1  Rank=   0.2  Strength=  0.2
+XLI Price=185.18 POC=172.32 VAH=180.86 VAL=168.35
+[214/221] Scanning XLK
+Downloaded XLK
+
+Top Valid Supports
+  183.96  DistATR= 0.73  Trade= 176.9  Rank= 190.8  Strength= 83.8
+  175.56  DistATR= 2.25  Trade= 172.1  Rank= 222.0  Strength=100.0
+  146.02  DistATR= 7.60  Trade=   5.3  Rank=  15.3  Strength=  9.3
+
+Top Valid Resistances
+  190.72  DistATR= 0.50  Trade=  46.6  Rank=  49.1  Strength= 17.1
+  195.33  DistATR= 1.33  Trade=  26.5  Rank=  30.6  Strength= 10.6
+  198.19  DistATR= 1.85  Trade=  25.6  Rank=  31.4  Strength=  8.4
+XLK Price=187.97 POC=185.26 VAH=195.71 VAL=169.93
+[215/221] Scanning XLP
+Downloaded XLP
+
+Top Valid Supports
+   83.77  DistATR= 0.87  Trade= 224.6  Rank= 246.0  Strength=100.0
+   84.77  DistATR= 0.23  Trade= 134.3  Rank= 137.4  Strength= 63.4
+   82.76  DistATR= 1.52  Trade= 125.9  Rank= 148.5  Strength= 65.5
+
+Top Valid Resistances
+   85.23  DistATR= 0.07  Trade=  56.3  Rank=  56.7  Strength= 24.7
+   88.88  DistATR= 2.42  Trade=  23.9  Rank=  31.5  Strength= 11.5
+   87.25  DistATR= 1.37  Trade=   7.2  Rank=   8.4  Strength=  2.4
+XLP Price=85.12 POC=84.61 VAH=85.32 VAL=81.86
+[216/221] Scanning XLRE
+Downloaded XLRE
+
+Top Valid Supports
+   43.85  DistATR= 1.74  Trade= 205.6  Rank= 249.0  Strength=100.0
+   44.81  DistATR= 0.26  Trade=  90.1  Rank=  92.5  Strength= 36.5
+   44.41  DistATR= 0.88  Trade=  71.1  Rank=  77.9  Strength= 30.9
+
+Top Valid Resistances
+   45.16  DistATR= 0.28  Trade=  94.6  Rank=  97.3  Strength= 41.3
+   46.46  DistATR= 2.28  Trade=  14.3  Rank=  18.5  Strength=  4.5
+   48.86  DistATR= 5.98  Trade=   0.3  Rank=   0.7  Strength=  0.7
+XLRE Price=44.98 POC=44.13 VAH=45.23 VAL=43.23
+[217/221] Scanning XLU
+Downloaded XLU
+
+Top Valid Supports
+   41.62  DistATR= 2.50  Trade=  51.0  Rank=  68.1  Strength= 30.1
+   41.98  DistATR= 2.05  Trade=  28.8  Rank=  36.2  Strength= 13.2
+   37.70  DistATR= 7.43  Trade=  17.9  Rank=  51.2  Strength= 19.2
+
+Top Valid Resistances
+   45.77  DistATR= 2.72  Trade= 181.3  Rank= 249.0  Strength=100.0
+   45.14  DistATR= 1.92  Trade=  68.9  Rank=  85.3  Strength= 35.3
+   46.93  DistATR= 4.18  Trade=  38.5  Rank=  66.2  Strength= 22.2
+XLU Price=43.61 POC=45.79 VAH=46.16 VAL=44.18
+[218/221] Scanning XLV
+Downloaded XLV
+
+Top Valid Supports
+  161.80  DistATR= 1.32  Trade= 107.1  Rank= 123.4  Strength= 61.4
+  153.30  DistATR= 4.21  Trade=  46.5  Rank=  80.3  Strength= 45.3
+  147.34  DistATR= 6.24  Trade=  35.1  Rank=  93.4  Strength= 48.4
+
+Top Valid Resistances
+  168.53  DistATR= 0.97  Trade=  19.3  Rank=  21.4  Strength=  7.4
+  176.33  DistATR= 3.62  Trade=   0.7  Rank=   1.1  Strength=  1.1
+  173.35  DistATR= 2.61  Trade=   0.7  Rank=   0.9  Strength=  0.9
+XLV Price=165.68 POC=145.42 VAH=159.02 VAL=141.35
+[219/221] Scanning XLY
+Downloaded XLY
+
+Top Valid Supports
+  115.00  DistATR= 2.27  Trade= 258.8  Rank= 335.0  Strength=100.0
+  117.69  DistATR= 1.02  Trade= 121.4  Rank= 135.1  Strength= 41.1
+  116.86  DistATR= 1.40  Trade= 103.2  Rank= 120.0  Strength= 38.0
+
+Top Valid Resistances
+  120.97  DistATR= 0.52  Trade=  90.3  Rank=  95.3  Strength= 22.3
+  124.44  DistATR= 2.14  Trade=   6.1  Rank=   7.8  Strength=  1.8
+  123.05  DistATR= 1.49  Trade=   1.4  Rank=   1.7  Strength=  1.7
+XLY Price=119.86 POC=117.08 VAH=119.59 VAL=114.09
+[220/221] Scanning XOM
+Downloaded XOM
+
+Top Valid Supports
+  148.48  DistATR= 1.14  Trade= 249.9  Rank= 282.0  Strength=100.0
+  136.26  DistATR= 4.18  Trade=  42.3  Rank=  72.7  Strength= 22.7
+  140.89  DistATR= 3.03  Trade=   9.3  Rank=  13.4  Strength=  4.4
+
+Top Valid Resistances
+  153.89  DistATR= 0.21  Trade=  77.1  Rank=  78.8  Strength= 28.8
+  158.75  DistATR= 1.42  Trade=  15.9  Rank=  18.6  Strength=  6.6
+  173.59  DistATR= 5.12  Trade=   8.2  Rank=  16.9  Strength=  2.9
+XOM Price=153.04 POC=153.31 VAH=158.67 VAL=141.07
+[221/221] Scanning ZS
+Downloaded ZS
+
+Top Valid Supports
+  126.43  DistATR= 5.87  Trade= 125.9  Rank= 305.0  Strength=100.0
+  136.89  DistATR= 4.42  Trade= 120.0  Rank= 215.0  Strength= 70.0
+  149.66  DistATR= 2.64  Trade=  51.9  Rank=  70.5  Strength= 21.5
+
+Top Valid Resistances
+  202.58  DistATR= 4.71  Trade=  19.0  Rank=  35.9  Strength=  9.9
+  191.25  DistATR= 3.14  Trade=  11.3  Rank=  16.5  Strength=  2.5
+  175.20  DistATR= 0.91  Trade=   7.0  Rank=   7.7  Strength=  1.7
+ZS Price=168.68 POC=125.35 VAH=147.57 VAL=120.76
+
+==================================================
+
+Ticker: NET
+
+Price: 300.27
+
+Score: 78.72
+
+Classification: A
+
+BreakoutScore: 20
+
+DistanceToPOC: 44.76%
+
+BreakoutRVOL: 2.48
+
+ResistanceScore: 100
+
+AcceptanceScore: 54.84
+
+Signal: BUY
+
+Setup: NONE
+
+Entry: 300.27
+
+Stop: 276.74
+
+Target1: 324.73
+
+Target1RR: 1.04
+
+Target1Reason: 52 Week High
+
+Target2: 331.31
+
+Target2RR: 1.32
+
+Target2Reason: Fib 200
+
+Target3: 356.22
+
+Target3RR: 2.38
+
+Target3Reason: Fib 261
+
+RR: 1.04
+
+Shares: 42
+
+Distance50EMA: 16.23%
+
+Distance200EMA: 35.73%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: ABNB
+
+Price: 178.07
+
+Score: 77.6
+
+Classification: A
+
+BreakoutScore: 0
+
+DistanceToPOC: 27.43%
+
+BreakoutRVOL: 3.69
+
+ResistanceScore: 100
+
+AcceptanceScore: 60
+
+Signal: BUY
+
+Setup: NONE
+
+Entry: 178.07
+
+Stop: 168.98
+
+Target1: 190.12
+
+Target1RR: 1.33
+
+Target1Reason: Fib 261
+
+Target2: 202.24
+
+Target2RR: 2.66
+
+Target2Reason: ATR Extension
+
+Target3: 214.36
+
+Target3RR: 3.99
+
+Target3Reason: ATR Extension
+
+RR: 1.33
+
+Shares: 110
+
+Distance50EMA: 22.47%
+
+Distance200EMA: 30.69%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: ARKG
+
+Price: 43.04
+
+Score: 70.51
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 43.9%
+
+BreakoutRVOL: 0.91
+
+ResistanceScore: 67.95
+
+AcceptanceScore: 39.06
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 43.04
+
+Stop: 40.77
+
+Target1: 46.6
+
+Target1RR: 1.57
+
+Target1Reason: Fib 127
+
+Target2: 49.32
+
+Target2RR: 2.77
+
+Target2Reason: Fib 161
+
+Target3: 52.31
+
+Target3RR: 4.08
+
+Target3Reason: Fib 200
+
+RR: 1.57
+
+Shares: 440
+
+Distance50EMA: 13.37%
+
+Distance200EMA: 32.44%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: TGT
+
+Price: 149.7
+
+Score: 68.35
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 18.45%
+
+BreakoutRVOL: 0.82
+
+ResistanceScore: 100
+
+AcceptanceScore: 48.17
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 149.7
+
+Stop: 143.89
+
+Target1: 156.1
+
+Target1RR: 1.1
+
+Target1Reason: Fib 200, Swing High
+
+Target2: 163.57
+
+Target2RR: 2.39
+
+Target2Reason: Fib 261
+
+Target3: 171.31
+
+Target3RR: 3.72
+
+Target3Reason: ATR Extension
+
+RR: 1.1
+
+Shares: 172
+
+Distance50EMA: 9.82%
+
+Distance200EMA: 24.41%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: PYPL
+
+Price: 59.07
+
+Score: 67.39
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 33.16%
+
+BreakoutRVOL: 0.45
+
+ResistanceScore: 93.27
+
+AcceptanceScore: 34.45
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 59.07
+
+Stop: 56.87
+
+Target1: 62.27
+
+Target1RR: 1.45
+
+Target1Reason: Fib 161, Swing High, Upper Bollinger
+
+Target2: 63.53
+
+Target2RR: 2.03
+
+Target2Reason: Swing High
+
+Target3: 64.01
+
+Target3RR: 2.25
+
+Target3Reason: Fib 200
+
+RR: 1.45
+
+Shares: 454
+
+Distance50EMA: 15.28%
+
+Distance200EMA: 12.65%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: BKNG
+
+Price: 214.42
+
+Score: 66.88
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 27.97%
+
+BreakoutRVOL: 1.12
+
+ResistanceScore: 100
+
+AcceptanceScore: 41.17
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 214.42
+
+Stop: 202.18
+
+Target1: 229.86
+
+Target1RR: 1.26
+
+Target1Reason: Swing High
+
+Target2: 246.18
+
+Target2RR: 2.6
+
+Target2Reason: ATR Extension
+
+Target3: 262.5
+
+Target3RR: 3.93
+
+Target3Reason: ATR Extension
+
+RR: 1.26
+
+Shares: 81
+
+Distance50EMA: 17.23%
+
+Distance200EMA: 16.48%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: SHOP
+
+Price: 151.57
+
+Score: 66.88
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 40.64%
+
+BreakoutRVOL: 1.16
+
+ResistanceScore: 100
+
+AcceptanceScore: 41.64
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 151.57
+
+Stop: 138.91
+
+Target1: 169.69
+
+Target1RR: 1.43
+
+Target1Reason: Fib 261, Swing High
+
+Target2: 182.19
+
+Target2RR: 2.42
+
+Target2Reason: Swing High
+
+Target3: 199.07
+
+Target3RR: 3.75
+
+Target3Reason: ATR Extension
+
+RR: 1.43
+
+Shares: 78
+
+Distance50EMA: 24.23%
+
+Distance200EMA: 21.29%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: RTX
+
+Price: 223.03
+
+Score: 66.41
+
+Classification: B
+
+BreakoutScore: 0
+
+DistanceToPOC: 27.8%
+
+BreakoutRVOL: 0.93
+
+ResistanceScore: 100
+
+AcceptanceScore: 39.32
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 223.03
+
+Stop: 213.92
+
+Target1: 240.7
+
+Target1RR: 1.94
+
+Target1Reason: Fib 161
+
+Target2: 252.66
+
+Target2RR: 3.25
+
+Target2Reason: Fib 200
+
+Target3: 264.81
+
+Target3RR: 4.59
+
+Target3Reason: ATR Extension
+
+RR: 1.94
+
+Shares: 109
+
+Distance50EMA: 11.58%
+
+Distance200EMA: 20.35%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: TMO
+
+Price: 594.0
+
+Score: 66.17
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 26.41%
+
+BreakoutRVOL: 0.96
+
+ResistanceScore: 100
+
+AcceptanceScore: 39.62
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 594.0
+
+Stop: 563.76
+
+Target1: 642.71
+
+Target1RR: 1.61
+
+Target1Reason: Fib 161, Swing High
+
+Target2: 682.08
+
+Target2RR: 2.91
+
+Target2Reason: Fib 200
+
+Target3: 739.88
+
+Target3RR: 4.82
+
+Target3Reason: Fib 261
+
+RR: 1.61
+
+Shares: 33
+
+Distance50EMA: 12.13%
+
+Distance200EMA: 15.51%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: CRWD
+
+Price: 214.42
+
+Score: 66.13
+
+Classification: B
+
+BreakoutScore: 0
+
+DistanceToPOC: 27.59%
+
+BreakoutRVOL: 0.72
+
+ResistanceScore: 85.84
+
+AcceptanceScore: 37.16
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 214.42
+
+Stop: 200.99
+
+Target1: 229.29
+
+Target1RR: 1.11
+
+Target1Reason: Fib 127
+
+Target2: 244.3
+
+Target2RR: 2.22
+
+Target2Reason: Fib 161
+
+Target3: 260.86
+
+Target3RR: 3.46
+
+Target3Reason: Fib 200
+
+RR: 1.11
+
+Shares: 74
+
+Distance50EMA: 17.6%
+
+Distance200EMA: 48.81%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: CIBR
+
+Price: 97.85
+
+Score: 65.51
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 16.28%
+
+BreakoutRVOL: 0.85
+
+ResistanceScore: 100
+
+AcceptanceScore: 48.45
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 97.85
+
+Stop: 94.19
+
+Target1: 101.6
+
+Target1RR: 1.02
+
+Target1Reason: Fib 161
+
+Target2: 105.08
+
+Target2RR: 1.98
+
+Target2Reason: Fib 200
+
+Target3: 110.72
+
+Target3RR: 3.52
+
+Target3Reason: Fib 261
+
+RR: 1.02
+
+Shares: 273
+
+Distance50EMA: 10.59%
+
+Distance200EMA: 25.46%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: SCHW
+
+Price: 107.6
+
+Score: 65.0
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 17.61%
+
+BreakoutRVOL: 0.85
+
+ResistanceScore: 100
+
+AcceptanceScore: 48.5
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 107.6
+
+Stop: 104.31
+
+Target1: 111.33
+
+Target1RR: 1.13
+
+Target1Reason: Fib 261
+
+Target2: 115.71
+
+Target2RR: 2.47
+
+Target2Reason: ATR Extension
+
+Target3: 120.09
+
+Target3RR: 3.8
+
+Target3Reason: ATR Extension
+
+RR: 1.13
+
+Shares: 303
+
+Distance50EMA: 8.27%
+
+Distance200EMA: 13.46%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: ZS
+
+Price: 168.68
+
+Score: 64.12
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 34.57%
+
+BreakoutRVOL: 0.96
+
+ResistanceScore: 0
+
+AcceptanceScore: 39.56
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 168.68
+
+Stop: 157.89
+
+Target1: 179.9
+
+Target1RR: 1.04
+
+Target1Reason: Swing High
+
+Target2: 185.68
+
+Target2RR: 1.58
+
+Target2Reason: Fib 261
+
+Target3: 191.25
+
+Target3RR: 2.09
+
+Target3Reason: 52 Week High, Swing High
+
+RR: 1.04
+
+Shares: 92
+
+Distance50EMA: 14.28%
+
+Distance200EMA: -4.02%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: GE
+
+Price: 370.08
+
+Score: 63.64
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 29.67%
+
+BreakoutRVOL: 0.65
+
+ResistanceScore: 67.55
+
+AcceptanceScore: 36.47
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 370.08
+
+Stop: 358.19
+
+Target1: 388.84
+
+Target1RR: 1.58
+
+Target1Reason: 52 Week High
+
+Target2: 395.0
+
+Target2RR: 2.1
+
+Target2Reason: Fib 127
+
+Target3: 410.9
+
+Target3RR: 3.43
+
+Target3Reason: Fib 161
+
+RR: 1.58
+
+Shares: 84
+
+Distance50EMA: 5.89%
+
+Distance200EMA: 17.14%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: URI
+
+Price: 1162.84
+
+Score: 63.4
+
+Classification: C
+
+BreakoutScore: 0
+
+DistanceToPOC: 23.86%
+
+BreakoutRVOL: 0.68
+
+ResistanceScore: 87.41
+
+AcceptanceScore: 36.85
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 1162.84
+
+Stop: 1107.16
+
+Target1: 1255.14
+
+Target1RR: 1.66
+
+Target1Reason: Fib 161
+
+Target2: 1303.02
+
+Target2RR: 2.52
+
+Target2Reason: Fib 200
+
+Target3: 1380.49
+
+Target3RR: 3.91
+
+Target3Reason: Fib 261
+
+RR: 1.66
+
+Shares: 17
+
+Distance50EMA: 9.16%
+
+Distance200EMA: 23.69%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: XLV
+
+Price: 165.68
+
+Score: 63.33
+
+Classification: C
+
+BreakoutScore: 60
+
+DistanceToPOC: 13.93%
+
+BreakoutRVOL: 0.81
+
+ResistanceScore: 83.09
+
+AcceptanceScore: 48.11
+
+Signal: NEUTRAL
+
+Setup: LVN_EXPANSION
+
+Entry: 165.68
+
+Stop: 162.15
+
+Target1: 170.65
+
+Target1RR: 1.41
+
+Target1Reason: Fib 127
+
+Target2: 173.35
+
+Target2RR: 2.17
+
+Target2Reason: Fib 161
+
+Target3: 176.33
+
+Target3RR: 3.02
+
+Target3Reason: Fib 200
+
+RR: 1.41
+
+Shares: 283
+
+Distance50EMA: 4.54%
+
+Distance200EMA: 9.61%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: BAC
+
+Price: 63.17
+
+Score: 63.05
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 21.86%
+
+BreakoutRVOL: 0.68
+
+ResistanceScore: 100
+
+AcceptanceScore: 36.85
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 63.17
+
+Stop: 61.65
+
+Target1: 66.79
+
+Target1RR: 2.38
+
+Target1Reason: Fib 161
+
+Target2: 69.14
+
+Target2RR: 3.93
+
+Target2Reason: Fib 200
+
+Target3: 71.16
+
+Target3RR: 5.26
+
+Target3Reason: ATR Extension
+
+RR: 2.38
+
+Shares: 657
+
+Distance50EMA: 7.22%
+
+Distance200EMA: 17.72%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: AMAT
+
+Price: 539.14
+
+Score: 62.23
+
+Classification: C
+
+BreakoutScore: 0
+
+DistanceToPOC: 39.22%
+
+BreakoutRVOL: 0.62
+
+ResistanceScore: 0
+
+AcceptanceScore: 36.16
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 539.14
+
+Stop: 495.29
+
+Target1: 608.29
+
+Target1RR: 1.58
+
+Target1Reason: Upper Bollinger
+
+Target2: 618.05
+
+Target2RR: 1.8
+
+Target2Reason: Anchored HVN, Daily HVN, Previous Daily HVN
+
+Target3: 739.67
+
+Target3RR: 4.57
+
+Target3Reason: 52 Week High, Swing High
+
+RR: 1.58
+
+Shares: 22
+
+Distance50EMA: 1.92%
+
+Distance200EMA: 32.02%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: HON
+
+Price: 246.21
+
+Score: 61.85
+
+Classification: C
+
+BreakoutScore: 80
+
+DistanceToPOC: 9.24%
+
+BreakoutRVOL: 0.84
+
+ResistanceScore: 77.02
+
+AcceptanceScore: 58.44
+
+Signal: NEUTRAL
+
+Setup: POC_BREAKOUT
+
+Entry: 246.21
+
+Stop: 237.0
+
+Target1: 261.05
+
+Target1RR: 1.61
+
+Target1Reason: Fib 161
+
+Target2: 266.64
+
+Target2RR: 2.22
+
+Target2Reason: Fib 200
+
+Target3: 275.69
+
+Target3RR: 3.2
+
+Target3Reason: Fib 261
+
+RR: 1.61
+
+Shares: 108
+
+Distance50EMA: 4.39%
+
+Distance200EMA: 7.6%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: NOW
+
+Price: 124.88
+
+Score: 61.08
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 20.94%
+
+BreakoutRVOL: 1.04
+
+ResistanceScore: 0
+
+AcceptanceScore: 40.42
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 124.88
+
+Stop: 114.08
+
+Target1: 136.05
+
+Target1RR: 1.03
+
+Target1Reason: Fib 200, Swing High
+
+Target2: 139.2
+
+Target2RR: 1.33
+
+Target2Reason: 52 Week High, Swing High
+
+Target3: 149.81
+
+Target3RR: 2.31
+
+Target3Reason: Fib 261
+
+RR: 1.03
+
+Shares: 92
+
+Distance50EMA: 16.8%
+
+Distance200EMA: 2.17%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+TOP BREAKOUT SETUPS
+
+
+==================================================
+
+Ticker: BRK-B
+
+Classification: C
+
+Score: 55.49
+
+BreakoutRank: 73.68
+
+BreakoutScore: 80
+
+ResistanceScore: 100
+
+V2Resistance: 512.58
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.8%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 4
+
+V2Quality: 79.0
+
+V2Classification: A
+
+EntryQuality: 85
+
+EntryClassification: EXCELLENT
+
+FinalBreakoutRank: 81.4
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.87
+
+DistanceToPOC: 8.99%
+
+Distance50EMA: 4.79%
+
+Extension: NORMAL
+
+Setup: POC_BREAKOUT
+
+Signal: NEUTRAL
+
+V2Entry: 521.8
+
+V2Stop: 508.74
+
+V2FixedTarget1: 541.4
+
+V2FixedTarget2: 554.46
+
+V2FixedRR: 1.5
+
+V2NearestResistance: 536.52
+
+V2NearestResistanceRR: 1.13
+
+V2PrimaryTarget: 536.52
+
+V2PrimaryTargetRR: 1.13
+
+V2RiskPerShare: 13.06
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 521.8
+
+Stop: 510.62
+
+Target1: 536.52
+
+Target2: 539.0
+
+RR: 1.32
+
+Shares: 89
+
+==================================================
+
+
+==================================================
+
+Ticker: XLF
+
+Classification: D
+
+Score: 52.59
+
+BreakoutRank: 48.01
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 56.94
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.16%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 4
+
+V2Quality: 76.0
+
+V2Classification: A
+
+EntryQuality: 80
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 77.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.62
+
+DistanceToPOC: 12.37%
+
+Distance50EMA: 4.37%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 57.6
+
+V2Stop: 56.51
+
+V2FixedTarget1: 59.23
+
+V2FixedTarget2: 60.32
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 1.09
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 57.6
+
+Stop: 56.74
+
+Target1: 59.35
+
+Target2: 60.7
+
+RR: 2.03
+
+Shares: 1162
+
+==================================================
+
+
+==================================================
+
+Ticker: BAC
+
+Classification: C
+
+Score: 63.05
+
+BreakoutRank: 46.35
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 62.99
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 0.29%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 2
+
+V2Quality: 76.0
+
+V2Classification: A
+
+EntryQuality: 75
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 75.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.68
+
+DistanceToPOC: 21.86%
+
+Distance50EMA: 7.22%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 63.17
+
+V2Stop: 62.52
+
+V2FixedTarget1: 64.15
+
+V2FixedTarget2: 64.8
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 0.65
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 63.17
+
+Stop: 61.65
+
+Target1: 66.79
+
+Target2: 69.14
+
+RR: 2.38
+
+Shares: 657
+
+==================================================
+
+
+==================================================
+
+Ticker: JPM
+
+Classification: C
+
+Score: 60.37
+
+BreakoutRank: 47.03
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 351.24
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.79%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 5
+
+V2Quality: 76.0
+
+V2Classification: A
+
+EntryQuality: 75
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 75.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.56
+
+DistanceToPOC: 16.05%
+
+Distance50EMA: 6.39%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 357.52
+
+V2Stop: 348.61
+
+V2FixedTarget1: 370.89
+
+V2FixedTarget2: 379.81
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 8.91
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 357.52
+
+Stop: 349.15
+
+Target1: 371.0
+
+Target2: 384.48
+
+RR: 1.61
+
+Shares: 119
+
+==================================================
+
+
+==================================================
+
+Ticker: DIA
+
+Classification: D
+
+Score: 46.38
+
+BreakoutRank: 65.43
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 532.39
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.36%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 71.0
+
+V2Classification: B
+
+EntryQuality: 80
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 74.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.56
+
+DistanceToPOC: 4.06%
+
+Distance50EMA: 3.94%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: SELL WATCH
+
+V2Entry: 539.62
+
+V2Stop: 528.4
+
+V2FixedTarget1: 556.45
+
+V2FixedTarget2: 567.68
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 11.22
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 539.62
+
+Stop: 529.71
+
+Target1: 552.83
+
+Target2: 566.04
+
+RR: 1.33
+
+Shares: 100
+
+==================================================
+
+
+==================================================
+
+Ticker: MA
+
+Classification: IGNORE
+
+Score: 25.62
+
+BreakoutRank: 48.97
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 560.02
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 0.52%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 8
+
+V2Quality: 71.0
+
+V2Classification: B
+
+EntryQuality: 80
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 74.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.97
+
+DistanceToPOC: 14.57%
+
+Distance50EMA: 5.62%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: SELL
+
+V2Entry: 562.95
+
+V2Stop: 555.82
+
+V2FixedTarget1: 573.65
+
+V2FixedTarget2: 580.78
+
+V2FixedRR: 1.5
+
+V2NearestResistance: 566.45
+
+V2NearestResistanceRR: 0.49
+
+V2PrimaryTarget: 570.91
+
+V2PrimaryTargetRR: 1.12
+
+V2RiskPerShare: 7.13
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 562.95
+
+Stop: 548.36
+
+Target1: 590.23
+
+Target2: 594.87
+
+RR: 1.87
+
+Shares: 68
+
+==================================================
+
+
+==================================================
+
+Ticker: IVV
+
+Classification: D
+
+Score: 48.67
+
+BreakoutRank: 66.83
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 761.95
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.94%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 67.0
+
+V2Classification: B
+
+EntryQuality: 85
+
+EntryClassification: EXCELLENT
+
+FinalBreakoutRank: 74.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.88
+
+DistanceToPOC: 3.44%
+
+Distance50EMA: 3.95%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: SELL WATCH
+
+V2Entry: 776.73
+
+V2Stop: 756.24
+
+V2FixedTarget1: 807.47
+
+V2FixedTarget2: 827.97
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 20.49
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 776.73
+
+Stop: 762.86
+
+Target1: 802.11
+
+Target2: 820.6
+
+RR: 1.83
+
+Shares: 72
+
+==================================================
+
+
+==================================================
+
+Ticker: SPY
+
+Classification: D
+
+Score: 49.21
+
+BreakoutRank: 66.83
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 758.45
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.95%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 67.0
+
+V2Classification: B
+
+EntryQuality: 85
+
+EntryClassification: EXCELLENT
+
+FinalBreakoutRank: 74.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.88
+
+DistanceToPOC: 3.47%
+
+Distance50EMA: 3.95%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: SELL WATCH
+
+V2Entry: 773.26
+
+V2Stop: 752.76
+
+V2FixedTarget1: 804.01
+
+V2FixedTarget2: 824.51
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 20.5
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 773.26
+
+Stop: 759.56
+
+Target1: 798.42
+
+Target2: 816.68
+
+RR: 1.84
+
+Shares: 72
+
+==================================================
+
+
+==================================================
+
+Ticker: VOO
+
+Classification: D
+
+Score: 48.62
+
+BreakoutRank: 66.67
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 697.12
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.95%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 67.0
+
+V2Classification: B
+
+EntryQuality: 85
+
+EntryClassification: EXCELLENT
+
+FinalBreakoutRank: 74.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.84
+
+DistanceToPOC: 3.45%
+
+Distance50EMA: 3.95%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: SELL WATCH
+
+V2Entry: 710.71
+
+V2Stop: 691.89
+
+V2FixedTarget1: 738.94
+
+V2FixedTarget2: 757.76
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 18.82
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 710.71
+
+Stop: 698.12
+
+Target1: 733.88
+
+Target2: 750.66
+
+RR: 1.84
+
+Shares: 79
+
+==================================================
+
+
+==================================================
+
+Ticker: QUAL
+
+Classification: C
+
+Score: 57.33
+
+BreakoutRank: 66.04
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 221.16
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 2.05%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 4
+
+V2Quality: 72.0
+
+V2Classification: B
+
+EntryQuality: 75
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 73.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.75
+
+DistanceToPOC: 4.78%
+
+Distance50EMA: 3.99%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: NEUTRAL
+
+V2Entry: 225.69
+
+V2Stop: 219.5
+
+V2FixedTarget1: 234.97
+
+V2FixedTarget2: 241.16
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 6.19
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 225.69
+
+Stop: 222.27
+
+Target1: 230.8
+
+Target2: 235.35
+
+RR: 1.49
+
+Shares: 292
+
+==================================================
+
+
+==================================================
+
+Ticker: VTI
+
+Classification: D
+
+Score: 47.98
+
+BreakoutRank: 66.49
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 373.63
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 2.18%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 4
+
+V2Quality: 67.0
+
+V2Classification: B
+
+EntryQuality: 75
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 70.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.78
+
+DistanceToPOC: 3.16%
+
+Distance50EMA: 3.98%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: SELL WATCH
+
+V2Entry: 381.78
+
+V2Stop: 370.83
+
+V2FixedTarget1: 398.21
+
+V2FixedTarget2: 409.16
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 10.95
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 381.78
+
+Stop: 374.98
+
+Target1: 393.63
+
+Target2: 402.69
+
+RR: 1.74
+
+Shares: 147
+
+==================================================
+
+
+==================================================
+
+Ticker: CIBR
+
+Classification: B
+
+Score: 65.51
+
+BreakoutRank: 48.14
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 95.96
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.97%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 76.0
+
+V2Classification: A
+
+EntryQuality: 55
+
+EntryClassification: ACCEPTABLE
+
+FinalBreakoutRank: 67.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.85
+
+DistanceToPOC: 16.28%
+
+Distance50EMA: 10.59%
+
+Extension: EXTENDED
+
+Setup: NONE
+
+Signal: WATCH
+
+V2Entry: 97.85
+
+V2Stop: 95.24
+
+V2FixedTarget1: 101.76
+
+V2FixedTarget2: 104.37
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 2.61
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 97.85
+
+Stop: 94.19
+
+Target1: 101.6
+
+Target2: 105.08
+
+RR: 1.02
+
+Shares: 273
+
+==================================================
+
+
+==================================================
+
+Ticker: RTX
+
+Classification: B
+
+Score: 66.41
+
+BreakoutRank: 38.16
+
+BreakoutScore: 0
+
+ResistanceScore: 100
+
+V2Resistance: 221.34
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 0.76%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 2
+
+V2Quality: 69.0
+
+V2Classification: B
+
+EntryQuality: 55
+
+EntryClassification: ACCEPTABLE
+
+FinalBreakoutRank: 63.4
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.93
+
+DistanceToPOC: 27.8%
+
+Distance50EMA: 11.58%
+
+Extension: EXTENDED
+
+Setup: NONE
+
+Signal: WATCH
+
+V2Entry: 223.03
+
+V2Stop: 219.68
+
+V2FixedTarget1: 228.06
+
+V2FixedTarget2: 231.41
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 3.35
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 223.03
+
+Stop: 213.92
+
+Target1: 240.7
+
+Target2: 252.66
+
+RR: 1.94
+
+Shares: 109
+
+==================================================
+
+
+==================================================
+
+Ticker: PH
+
+Classification: D
+
+Score: 50.13
+
+BreakoutRank: 50.66
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 1032.63
+
+V2Stage: CONFIRMED_BREAKOUT
+
+V2Distance: 3.99%
+
+V2ClosesAbove: 2
+
+V2Retest: False
+
+V2BreakoutAge: 1
+
+V2Quality: 67.5
+
+V2Classification: B
+
+EntryQuality: 39
+
+EntryClassification: AVOID
+
+FinalBreakoutRank: 56.1
+
+V2ValidSetup: True
+
+BreakoutRVOL: 1.24
+
+DistanceToPOC: 11.49%
+
+Distance50EMA: 11.82%
+
+Extension: EXTENDED
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 1073.87
+
+V2Stop: 1024.89
+
+V2FixedTarget1: 1147.35
+
+V2FixedTarget2: 1196.33
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 48.98
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 1073.87
+
+Stop: 1028.53
+
+Target1: 1134.33
+
+Target2: 1194.79
+
+RR: 1.33
+
+Shares: 22
+
+==================================================
+
+
+==================================================
+
+Ticker: RACE
+
+Classification: C
+
+Score: 55.07
+
+BreakoutRank: 49.33
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 398.41
+
+V2Stage: CONFIRMED_BREAKOUT
+
+V2Distance: 3.48%
+
+V2ClosesAbove: 2
+
+V2Retest: False
+
+V2BreakoutAge: 4
+
+V2Quality: 67.5
+
+V2Classification: B
+
+EntryQuality: 39
+
+EntryClassification: AVOID
+
+FinalBreakoutRank: 56.1
+
+V2ValidSetup: True
+
+BreakoutRVOL: 1.22
+
+DistanceToPOC: 17.77%
+
+Distance50EMA: 10.23%
+
+Extension: EXTENDED
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 412.26
+
+V2Stop: 395.42
+
+V2FixedTarget1: 437.52
+
+V2FixedTarget2: 454.36
+
+V2FixedRR: 1.5
+
+V2NearestResistance: 427.43
+
+V2NearestResistanceRR: 0.9
+
+V2PrimaryTarget: 432.13
+
+V2PrimaryTargetRR: 1.18
+
+V2RiskPerShare: 16.84
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 412.26
+
+Stop: 396.78
+
+Target1: 432.13
+
+Target2: 447.17
+
+RR: 1.28
+
+Shares: 64
+
+==================================================
+
+
+==================================================
+
+Ticker: NET
+
+Classification: A
+
+Score: 78.72
+
+BreakoutRank: 48.97
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 291.0
+
+V2Stage: INITIAL_BREAKOUT
+
+V2Distance: 3.19%
+
+V2ClosesAbove: 1
+
+V2Retest: False
+
+V2BreakoutAge: 0
+
+V2Quality: 69.5
+
+V2Classification: B
+
+EntryQuality: 35
+
+EntryClassification: AVOID
+
+FinalBreakoutRank: 55.7
+
+V2ValidSetup: True
+
+BreakoutRVOL: 2.48
+
+DistanceToPOC: 44.76%
+
+Distance50EMA: 16.23%
+
+Extension: VERY_EXTENDED
+
+Setup: NONE
+
+Signal: BUY
+
+V2Entry: 300.27
+
+V2Stop: 288.82
+
+V2FixedTarget1: 317.45
+
+V2FixedTarget2: 328.9
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 11.45
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 300.27
+
+Stop: 276.74
+
+Target1: 324.73
+
+Target2: 331.31
+
+RR: 1.04
+
+Shares: 42
+
+==================================================
+
+Saved scanner_results.csv
+Email sent.

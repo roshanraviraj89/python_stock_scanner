@@ -1,0 +1,269 @@
+$MMC: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MMC']: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+================================================================================
+🚀 PROFESSIONAL CISD STOCK SCANNER
+================================================================================
+
+Loaded 249 symbols
+
+Scanning AAPL    ... ❌ No CISD
+Scanning ABBV    ... ❌ No CISD
+Scanning ABNB    ... ❌ No volume surge
+Scanning ABT     ... ❌ No volume surge
+Scanning ADBE    ... ❌ No volume surge
+Scanning ADP     ... ❌ No CISD
+Scanning AEM     ... ❌ No CISD
+Scanning AGG     ... ❌ No CISD
+Scanning AIQ     ... ❌ No CISD
+Scanning AMAT    ... ❌ No CISD
+Scanning AMD     ... ❌ No CISD
+Scanning AMZN    ... ❌ No CISD
+Scanning ANET    ... ❌ No volume surge
+Scanning APD     ... ❌ No CISD
+Scanning ARKF    ... ❌ Low volume
+Scanning ARKG    ... ❌ No CISD
+Scanning ARKK    ... ❌ No CISD
+Scanning ARKQ    ... ❌ No CISD
+Scanning ARKW    ... ❌ Low volume
+Scanning ASML    ... ❌ No CISD
+Scanning AVGO    ... ❌ No CISD
+Scanning AXP     ... ❌ No volume surge
+Scanning BABA    ... ❌ No volume surge
+Scanning BAC     ... ❌ No volume surge
+Scanning BDX     ... ❌ No volume surge
+Scanning BHP     ... ❌ No CISD
+Scanning BIL     ... ❌ No CISD
+Scanning BITO    ... ❌ No CISD
+Scanning BKNG    ... ❌ RSI sell filter failed
+Scanning BLK     ... ❌ No CISD
+Scanning BLOK    ... ❌ No CISD
+Scanning BND     ... ❌ No volume surge
+Scanning BOTZ    ... ❌ No CISD
+Scanning BRK-B   ... ❌ No CISD
+Scanning C       ... ❌ No CISD
+Scanning CAT     ... ❌ No CISD
+Scanning CI      ... ❌ No CISD
+Scanning CIBR    ... ❌ No CISD
+Scanning CL      ... ❌ No CISD
+Scanning CMCSA   ... ❌ No CISD
+Scanning COP     ... ❌ No volume surge
+Scanning CORN    ... ❌ No volume surge
+Scanning COST    ... ❌ No CISD
+Scanning CRM     ... ❌ No volume surge
+Scanning CRWD    ... ❌ No CISD
+Scanning CSCO    ... ❌ No CISD
+Scanning CSPX.L  ... ❌ Low volume
+Scanning CVX     ... ❌ No volume surge
+Scanning DBA     ... ❌ No CISD
+Scanning DBC     ... ❌ No volume surge
+Scanning DE      ... ❌ No CISD
+Scanning DGRO    ... ❌ No bearish trend alignment
+Scanning DHR     ... ❌ No volume surge
+Scanning DIA     ... ❌ No bearish trend alignment
+Scanning DIS     ... ❌ No CISD
+Scanning EEM     ... ❌ No CISD
+Scanning ELV     ... ❌ No volume surge
+Scanning EMB     ... ❌ No CISD
+Scanning EMIM.L  ... ❌ No CISD
+Scanning EOG     ... ❌ No volume surge
+Scanning EQQQ.L  ... ❌ Low volume
+Scanning ETHA    ... ❌ No CISD
+Scanning ETN     ... ❌ No volume surge
+Scanning EWJ     ... ❌ No CISD
+Scanning EWZ     ... ❌ No volume surge
+Scanning FBTC    ... ❌ No CISD
+Scanning FCX     ... ❌ No CISD
+Scanning FDN     ... ❌ Low volume
+Scanning FDX     ... ❌ No CISD
+Scanning FXI     ... ❌ No CISD
+Scanning GDX     ... ❌ No CISD
+Scanning GDXJ    ... ❌ No CISD
+Scanning GE      ... ❌ No volume surge
+Scanning GILD    ... ❌ No CISD
+Scanning GIS     ... ❌ No CISD
+Scanning GLD     ... ❌ No CISD
+Scanning GOOGL   ... ❌ No CISD
+Scanning GS      ... ❌ No bearish trend alignment
+Scanning HACK    ... ❌ Low volume
+Scanning HD      ... ❌ No volume surge
+Scanning HDV     ... ❌ No CISD
+Scanning HON     ... ❌ No CISD
+Scanning HYG     ... ❌ No CISD
+Scanning IAU     ... ❌ No CISD
+Scanning IBB     ... ❌ No volume surge
+Scanning IBIT    ... ❌ No CISD
+Scanning IBM     ... ❌ No CISD
+Scanning ICE     ... ❌ No CISD
+Scanning ICLN    ... ❌ No CISD
+Scanning IEF     ... ❌ No CISD
+Scanning IITU.L  ... ❌ Low volume
+Scanning IJH     ... ❌ No CISD
+Scanning IJR     ... ❌ No volume surge
+Scanning INDA    ... ❌ No CISD
+Scanning INRG.L  ... ❌ No volume surge
+Scanning INTC    ... ❌ No CISD
+Scanning INTU    ... ❌ No volume surge
+Scanning ISRG    ... ❌ No CISD
+Scanning IVV     ... ❌ No CISD
+Scanning IWDA.L  ... ❌ Low volume
+Scanning IWF     ... ❌ No CISD
+Scanning IWM     ... ❌ No CISD
+Scanning JD      ... ❌ No volume surge
+Scanning JEPI    ... ❌ No volume surge
+Scanning JEPQ    ... ❌ No CISD
+Scanning JPM     ... ❌ No CISD
+Scanning KHC     ... ❌ No volume surge
+Scanning KLAC    ... ❌ No CISD
+Scanning KMB     ... ❌ No CISD
+Scanning KO      ... ❌ No CISD
+Scanning KRE     ... ❌ No CISD
+Scanning KWEB    ... ❌ No volume surge
+Scanning LIN     ... ❌ No CISD
+Scanning LIT     ... ❌ No volume surge
+Scanning LLY     ... ❌ No CISD
+Scanning LOW     ... ❌ No volume surge
+Scanning LQD     ... ❌ No CISD
+Scanning LRCX    ... ❌ No CISD
+Scanning MA      ... ❌ No CISD
+Scanning MAR     ... ❌ No CISD
+Scanning MCD     ... ❌ No CISD
+Scanning MDT     ... ❌ No CISD
+Scanning MDY     ... ❌ No volume surge
+Scanning MELI    ... ❌ No volume surge
+Scanning META    ... ❌ No CISD
+Scanning MGK     ... ❌ No CISD
+Scanning MMC     ... ❌ Insufficient data
+Scanning MO      ... ❌ No CISD
+Scanning MPC     ... ❌ No volume surge
+Scanning MRK     ... ❌ No CISD
+Scanning MS      ... ❌ No CISD
+Scanning MSFT    ... ❌ No volume surge
+Scanning MU      ... ❌ No CISD
+Scanning MUB     ... ❌ No volume surge
+Scanning NEM     ... ❌ No CISD
+Scanning NET     ... ❌ No volume surge
+Scanning NFLX    ... ❌ No CISD
+Scanning NKE     ... ❌ No volume surge
+Scanning NOW     ... ❌ No volume surge
+Scanning NSC     ... ❌ No CISD
+Scanning NVDA    ... ❌ No CISD
+Scanning ONEQ    ... ❌ No CISD
+Scanning ORCL    ... ❌ No CISD
+Scanning OXY     ... ❌ No volume surge
+Scanning PANW    ... ❌ No volume surge
+Scanning PAVE    ... ❌ No CISD
+Scanning PDD     ... ❌ No volume surge
+Scanning PEP     ... ❌ No CISD
+Scanning PFE     ... ❌ No volume surge
+Scanning PG      ... ❌ No CISD
+Scanning PH      ... ❌ No CISD
+Scanning PLTR    ... ❌ No volume surge
+Scanning PM      ... ❌ No volume surge
+Scanning PSX     ... ❌ No volume surge
+Scanning PYPL    ... ❌ No CISD
+Scanning QCOM    ... ❌ No volume surge
+Scanning QQQ     ... ❌ No CISD
+Scanning QQQM    ... ❌ No CISD
+Scanning RACE    ... ❌ No volume surge
+Scanning REET    ... ❌ No volume surge
+Scanning REGN    ... ❌ No volume surge
+Scanning REM     ... ❌ No volume surge
+Scanning RIO     ... ❌ No CISD
+Scanning ROBO    ... ❌ No CISD
+Scanning ROK     ... ❌ No CISD
+Scanning RSP     ... ❌ No CISD
+Scanning SAP     ... ❌ No CISD
+Scanning SBUX    ... ❌ No CISD
+Scanning SCHD    ... ❌ No CISD
+Scanning SCHG    ... ❌ No CISD
+Scanning SCHW    ... ❌ No volume surge
+Scanning SCHX    ... ❌ No CISD
+Scanning SGOV    ... ❌ No CISD
+Scanning SHOP    ... ❌ No volume surge
+Scanning SHV     ... ❌ No CISD
+Scanning SHW     ... ❌ No CISD
+Scanning SHY     ... ❌ No CISD
+Scanning SLB     ... ❌ No volume surge
+Scanning SLV     ... ❌ No CISD
+Scanning SMH     ... ❌ No CISD
+Scanning SNOW    ... ❌ No volume surge
+Scanning SONY    ... ❌ No volume surge
+Scanning SOXL    ... ❌ No CISD
+Scanning SOXX    ... ❌ No CISD
+Scanning SPGI    ... ❌ No CISD
+Scanning SPXL    ... ❌ No CISD
+Scanning SPY     ... ❌ No CISD
+Scanning SPYD    ... ❌ No volume surge
+Scanning SPYG    ... ❌ No CISD
+Scanning SQQQ    ... ❌ No CISD
+Scanning SVXY    ... ❌ No CISD
+Scanning SYK     ... ❌ No volume surge
+Scanning T       ... ❌ No CISD
+Scanning TAN     ... ❌ No CISD
+Scanning TGT     ... ❌ No volume surge
+Scanning TIP     ... ❌ No volume surge
+Scanning TJX     ... ❌ No volume surge
+Scanning TLT     ... ❌ No volume surge
+Scanning TMO     ... ❌ No volume surge
+Scanning TMUS    ... ❌ No CISD
+Scanning TQQQ    ... ❌ No CISD
+Scanning TSLA    ... ❌ No CISD
+Scanning TT      ... ❌ No volume surge
+Scanning TXN     ... ❌ No CISD
+Scanning UBER    ... ❌ No volume surge
+Scanning UL      ... ❌ No CISD
+Scanning UNG     ... ❌ No volume surge
+Scanning UNH     ... ❌ No CISD
+Scanning UPS     ... ❌ No volume surge
+Scanning URA     ... ❌ No CISD
+Scanning USO     ... ❌ No volume surge
+Scanning UVXY    ... ❌ No CISD
+Scanning V       ... ❌ No volume surge
+Scanning VB      ... ❌ No volume surge
+Scanning VEA     ... ❌ No CISD
+Scanning VGT     ... ❌ No CISD
+Scanning VHVG.L  ... ❌ Low volume
+Scanning VIG     ... ❌ No CISD
+Scanning VNQ     ... ❌ No CISD
+Scanning VO      ... ❌ No volume surge
+Scanning VOO     ... ❌ No CISD
+Scanning VRTX    ... ❌ No CISD
+Scanning VT      ... ❌ No CISD
+Scanning VTI     ... ❌ No CISD
+Scanning VUAG.L  ... ❌ No volume surge
+Scanning VUG     ... ❌ No CISD
+Scanning VWO     ... ❌ No CISD
+Scanning VWRL.L  ... ❌ Low volume
+Scanning VWRP.L  ... ❌ No CISD
+Scanning VXUS    ... ❌ No CISD
+Scanning VZ      ... ❌ No CISD
+Scanning WEAT    ... ❌ No volume surge
+Scanning WM      ... ❌ No volume surge
+Scanning WMT     ... ❌ No CISD
+Scanning XBI     ... ❌ No CISD
+Scanning XLB     ... ❌ No CISD
+Scanning XLC     ... ❌ No CISD
+Scanning XLE     ... ❌ No volume surge
+Scanning XLF     ... ❌ No CISD
+Scanning XLI     ... ❌ No CISD
+Scanning XLK     ... ❌ No CISD
+Scanning XLP     ... ❌ No CISD
+Scanning XLRE    ... ❌ No CISD
+Scanning XLU     ... ❌ No volume surge
+Scanning XLV     ... ❌ No CISD
+Scanning XLY     ... ❌ No CISD
+Scanning XME     ... ❌ No CISD
+Scanning XOM     ... ❌ No volume surge
+Scanning ZS      ... ❌ No volume surge
+
+================================================================================
+🔥 FINAL SIGNALS
+================================================================================
+No signals found.
+✅ Email sent successfully
+
+✅ Scan complete.
+

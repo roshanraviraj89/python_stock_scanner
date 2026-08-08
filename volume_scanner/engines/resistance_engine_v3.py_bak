@@ -1,0 +1,468 @@
+"""
+==========================================================
+Resistance Engine V3
+==========================================================
+
+Purpose
+
+Find the most important resistance zone using:
+
+- Swing Highs
+- Daily HVNs
+- Weekly HVNs
+- Anchored HVNs
+- Round Numbers
+
+This engine replaces V2's:
+
+find_breakout_resistance()
+
+==========================================================
+"""
+
+##import numpy as np
+# ==========================================================
+# SETTINGS
+# ==========================================================
+
+ZONE_CLUSTER_PERCENT = 0.50      # 0.5%
+
+ROUND_NUMBER_INTERVAL = 5
+
+MIN_TOUCHES = 2
+
+
+def create_level(
+        price,
+        source):
+
+    return {
+
+        "price": float(price),
+
+        "sources": [source],
+
+        "touches": 1,
+
+        "score": 0
+    }
+    
+def create_zone(level):
+
+    return {
+
+        "center": level["price"],
+
+        "zone_low": level["price"],
+
+        "zone_high": level["price"],
+
+        "levels": [level],
+
+        "touches": level["touches"],
+
+        "sources": list(level["sources"]),
+
+        "score": 0
+    }
+    
+def level_belongs_to_zone(
+        level,
+        zone):
+            
+    zone_mid = (
+
+        zone["zone_low"]
+
+        +
+
+        zone["zone_high"]
+
+    ) / 2
+
+    distance = abs(
+
+        level["price"]
+
+        -
+
+        zone_mid
+
+    )
+
+    pct = (
+
+        distance
+
+        /
+
+        zone_mid
+
+    ) * 100
+
+    return pct <= ZONE_CLUSTER_PERCENT        
+            
+
+def extract_swing_levels(
+        swing_highs):
+
+    levels = []
+
+    if swing_highs is None:
+
+        return levels
+
+    for _, price in swing_highs:
+
+        levels.append(
+
+            create_level(
+                price,
+                "Swing High"
+            )
+
+        )
+
+    return levels
+
+def extract_daily_hvn_levels(
+        daily_profile):
+
+    levels = []
+
+    if daily_profile is None:
+
+        return levels
+
+    for zone in daily_profile["HVN_ZONES"]:
+
+        midpoint = (
+
+            zone[0]
+
+            +
+
+            zone[1]
+
+        ) / 2
+
+        levels.append(
+
+            create_level(
+
+                midpoint,
+
+                "Daily HVN"
+
+            )
+
+        )
+
+    return levels
+
+
+def extract_weekly_hvn_levels(
+        weekly_profile):
+
+    levels = []
+
+    if weekly_profile is None:
+
+        return levels
+
+    for zone in weekly_profile["HVN_ZONES"]:
+
+        midpoint = (
+
+            zone[0]
+
+            +
+
+            zone[1]
+
+        ) / 2
+
+        levels.append(
+
+            create_level(
+
+                midpoint,
+
+                "Weekly HVN"
+
+            )
+
+        )
+
+    return levels
+
+def extract_anchored_hvn_levels(
+        anchored_profile):
+
+    levels = []
+
+    if anchored_profile is None:
+
+        return levels
+
+    for zone in anchored_profile["HVN_ZONES"]:
+
+        midpoint = (
+
+            zone[0]
+
+            +
+
+            zone[1]
+
+        ) / 2
+
+        levels.append(
+
+            create_level(
+
+                midpoint,
+
+                "Anchored HVN"
+
+            )
+
+        )
+
+    return levels
+
+
+def extract_round_numbers(
+        current_price):
+
+    levels = []
+
+    start = (
+
+        int(current_price)
+
+        - 50
+
+    )
+
+    end = (
+
+        int(current_price)
+
+        + 50
+
+    )
+
+    for price in range(
+
+            start,
+
+            end + 1):
+
+        if (
+
+            price
+
+            %
+
+            ROUND_NUMBER_INTERVAL
+
+            == 0
+
+        ):
+
+            levels.append(
+
+                create_level(
+
+                    price,
+
+                    "Round Number"
+
+                )
+
+            )
+
+    return levels
+
+
+def collect_levels(
+
+        current_price,
+
+        swing_highs,
+
+        daily_profile,
+
+        weekly_profile,
+
+        anchored_profile):
+
+    levels = []
+
+    levels.extend(
+        extract_swing_levels(
+            swing_highs
+        )
+    )
+
+    levels.extend(
+        extract_daily_hvn_levels(
+            daily_profile
+        )
+    )
+
+    levels.extend(
+        extract_weekly_hvn_levels(
+            weekly_profile
+        )
+    )
+
+    levels.extend(
+        extract_anchored_hvn_levels(
+            anchored_profile
+        )
+    )
+
+    levels.extend(
+        extract_round_numbers(
+            current_price
+        )
+    )
+
+    return levels
+    
+
+def find_major_resistance(
+        current_price,
+        swing_highs,
+        daily_profile,
+        weekly_profile,
+        anchored_profile):
+
+    levels = collect_levels(
+        current_price,
+        swing_highs,
+        daily_profile,
+        weekly_profile,
+        anchored_profile
+    )
+
+    if not levels:
+        return None
+
+    zones = cluster_levels(levels)
+
+    for zone in zones:
+        score_zone(zone)
+
+    zones.sort(
+        key=lambda z: z["score"],
+        reverse=True
+    )
+
+    return zones[0]
+    
+def cluster_levels(levels):
+
+    zones = []
+
+    levels = sorted(
+
+        levels,
+
+        key=lambda x:x["price"]
+
+    )
+
+    for level in levels:
+
+        added = False
+
+        for zone in zones:
+
+            if level_belongs_to_zone(
+                    level,
+                    zone):
+
+                zone["levels"].append(level)
+
+                zone["touches"] += 1
+
+                for source in level["sources"]:
+                    if source not in zone["sources"]:
+                        zone["sources"].append(source)
+
+                prices = [
+
+                    x["price"]
+
+                    for x
+
+                    in zone["levels"]
+
+                ]
+
+                zone["zone_low"] = min(prices)
+
+                zone["zone_high"] = max(prices)
+
+                zone["center"] = (
+
+                    sum(prices)
+
+                    /
+
+                    len(prices)
+
+                )
+
+                added = True
+
+                break
+
+        if not added:
+
+            zones.append(
+
+                create_zone(level)
+
+            )
+
+    return zones
+    
+def score_zone(zone):
+
+    score = 0
+    
+    score += min(
+
+        zone["touches"] * 8,
+
+        30
+
+    )
+    
+    if "Swing High" in zone["sources"]:
+
+        score += 25
+
+    if "Weekly HVN" in zone["sources"]:
+
+        score += 20
+
+    if "Anchored HVN" in zone["sources"]:
+
+        score += 20
+
+    if "Daily HVN" in zone["sources"]:
+
+        score += 15
+
+    if "Round Number" in zone["sources"]:
+
+        score += 5
+        
+    zone["score"] = min(score,100)
+
+    return zone

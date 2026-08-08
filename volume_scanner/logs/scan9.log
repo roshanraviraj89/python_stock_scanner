@@ -1,0 +1,2696 @@
+Downloading SPY...
+Loaded 186 symbols
+[1/186] Scanning AAPL
+Downloaded AAPL
+AAPL Price=313.33 POC=309.89 VAH=315.83 VAL=270.25
+[2/186] Scanning ABBV
+Downloaded ABBV
+ABBV Price=246.04 POC=204.23 VAH=245.61 VAL=194.09
+[3/186] Scanning ABNB
+Downloaded ABNB
+ABNB Price=178.07 POC=139.74 VAH=150.56 VAL=132.90
+[4/186] Scanning ABT
+Downloaded ABT
+ABT Price=107.81 POC=87.12 VAH=96.29 VAL=82.82
+[5/186] Scanning ADBE
+Downloaded ADBE
+ADBE Price=265.21 POC=244.72 VAH=261.79 VAL=217.42
+[6/186] Scanning ADP
+Downloaded ADP
+ADP Price=271.32 POC=217.71 VAH=229.91 VAL=192.37
+[7/186] Scanning AEM
+Downloaded AEM
+AEM Price=178.82 POC=145.11 VAH=181.77 VAL=135.27
+[8/186] Scanning AMAT
+Downloaded AMAT
+AMAT Price=539.14 POC=387.25 VAH=582.12 VAL=374.81
+[9/186] Scanning AMD
+Downloaded AMD
+AMD Price=483.36 POC=503.18 VAH=580.85 VAL=351.74
+[10/186] Scanning AMZN
+Downloaded AMZN
+AMZN Price=274.48 POC=245.67 VAH=263.94 VAL=225.74
+[11/186] Scanning ANET
+Downloaded ANET
+ANET Price=188.67 POC=140.81 VAH=171.03 VAL=137.89
+[12/186] Scanning APD
+Downloaded APD
+APD Price=303.44 POC=296.30 VAH=303.26 VAL=281.44
+[13/186] Scanning ARKG
+Downloaded ARKG
+ARKG Price=43.04 POC=29.91 VAH=38.91 VAL=26.27
+[14/186] Scanning ARKK
+Downloaded ARKK
+ARKK Price=79.43 POC=77.20 VAH=80.57 VAL=73.63
+[15/186] Scanning ARKQ
+Downloaded ARKQ
+ARKQ Price=127.85 POC=129.62 VAH=137.20 VAL=118.43
+[16/186] Scanning ASML
+Downloaded ASML
+ASML Price=1740.99 POC=1771.21 VAH=1887.94 VAL=1472.08
+[17/186] Scanning AVGO
+Downloaded AVGO
+AVGO Price=427.76 POC=383.14 VAH=420.83 VAL=369.26
+[18/186] Scanning AXP
+Downloaded AXP
+AXP Price=340.91 POC=312.48 VAH=338.16 VAL=298.92
+[19/186] Scanning BABA
+Downloaded BABA
+BABA Price=128.41 POC=131.61 VAH=142.32 VAL=112.87
+[20/186] Scanning BAC
+Downloaded BAC
+BAC Price=63.17 POC=51.84 VAH=57.91 VAL=47.80
+[21/186] Scanning BDX
+Downloaded BDX
+BDX Price=176.86 POC=153.86 VAH=157.79 VAL=144.43
+[22/186] Scanning BHP
+Downloaded BHP
+BHP Price=90.41 POC=84.13 VAH=86.44 VAL=76.74
+[23/186] Scanning BITO
+Downloaded BITO
+BITO Price=8.79 POC=8.65 VAH=9.12 VAL=7.85
+[24/186] Scanning BKNG
+Downloaded BKNG
+BKNG Price=214.42 POC=167.56 VAH=185.36 VAL=162.95
+[25/186] Scanning BLK
+Downloaded BLK
+BLK Price=1136.39 POC=1043.96 VAH=1091.47 VAL=994.18
+[26/186] Scanning BRK-B
+Downloaded BRK-B
+BRK-B Price=521.80 POC=478.75 VAH=496.57 VAL=472.00
+[27/186] Scanning C
+Downloaded C
+C Price=135.00 POC=131.24 VAH=138.43 VAL=120.47
+[28/186] Scanning CAT
+Downloaded CAT
+CAT Price=842.19 POC=890.58 VAH=958.91 VAL=786.06
+[29/186] Scanning CI
+Downloaded CI
+CI Price=282.49 POC=282.45 VAH=290.28 VAL=273.15
+[30/186] Scanning CIBR
+Downloaded CIBR
+CIBR Price=97.85 POC=84.15 VAH=99.57 VAL=73.87
+[31/186] Scanning CL
+Downloaded CL
+CL Price=93.27 POC=90.23 VAH=93.48 VAL=85.14
+[32/186] Scanning CMCSA
+Downloaded CMCSA
+CMCSA Price=25.36 POC=23.77 VAH=25.32 VAL=21.90
+[33/186] Scanning COP
+Downloaded COP
+COP Price=117.61 POC=117.19 VAH=124.75 VAL=110.88
+[34/186] Scanning COST
+Downloaded COST
+COST Price=947.82 POC=949.24 VAH=1007.82 VAL=936.01
+[35/186] Scanning CRM
+Downloaded CRM
+CRM Price=192.74 POC=183.07 VAH=187.58 VAL=162.44
+[36/186] Scanning CRWD
+Downloaded CRWD
+CRWD Price=214.42 POC=168.06 VAH=216.79 VAL=120.61
+[37/186] Scanning CSCO
+Downloaded CSCO
+CSCO Price=121.43 POC=116.86 VAH=128.80 VAL=108.72
+[38/186] Scanning CVX
+Downloaded CVX
+CVX Price=186.56 POC=189.36 VAH=194.93 VAL=178.23
+[39/186] Scanning DE
+Downloaded DE
+DE Price=620.83 POC=585.41 VAH=615.35 VAL=558.08
+[40/186] Scanning DHR
+Downloaded DHR
+DHR Price=204.76 POC=176.37 VAH=195.60 VAL=169.47
+[41/186] Scanning DIA
+Downloaded DIA
+DIA Price=539.62 POC=518.58 VAH=527.97 VAL=492.29
+[42/186] Scanning DIS
+Downloaded DIS
+DIS Price=104.91 POC=97.29 VAH=102.61 VAL=95.58
+[43/186] Scanning EEM
+Downloaded EEM
+EEM Price=65.64 POC=65.12 VAH=68.01 VAL=61.89
+[44/186] Scanning ELV
+Downloaded ELV
+ELV Price=394.20 POC=389.32 VAH=418.08 VAL=365.10
+[45/186] Scanning EOG
+Downloaded EOG
+EOG Price=134.74 POC=131.08 VAH=139.03 VAL=128.52
+[46/186] Scanning ETHA
+Downloaded ETHA
+ETHA Price=14.47 POC=14.44 VAH=16.08 VAL=11.60
+[47/186] Scanning ETN
+Downloaded ETN
+ETN Price=448.68 POC=402.72 VAH=421.83 VAL=389.24
+[48/186] Scanning EWJ
+Downloaded EWJ
+EWJ Price=96.90 POC=91.68 VAH=93.73 VAL=87.57
+[49/186] Scanning EWZ
+Downloaded EWZ
+EWZ Price=35.34 POC=35.90 VAH=38.26 VAL=33.30
+[50/186] Scanning FBTC
+Downloaded FBTC
+FBTC Price=56.53 POC=55.53 VAH=64.16 VAL=50.48
+[51/186] Scanning FCX
+Downloaded FCX
+FCX Price=69.62 POC=61.89 VAH=65.41 VAL=56.36
+[52/186] Scanning FDN
+Downloaded FDN
+FDN Price=289.38 POC=266.86 VAH=274.71 VAL=257.06
+[53/186] Scanning FDX
+Downloaded FDX
+FDX Price=318.57 POC=313.65 VAH=331.91 VAL=302.83
+[54/186] Scanning FXI
+Downloaded FXI
+FXI Price=36.17 POC=36.00 VAH=36.96 VAL=33.87
+[55/186] Scanning GDX
+Downloaded GDX
+GDX Price=89.89 POC=86.72 VAH=101.08 VAL=77.58
+[56/186] Scanning GDXJ
+Downloaded GDXJ
+GDXJ Price=117.62 POC=97.31 VAH=117.39 VAL=94.03
+[57/186] Scanning GE
+Downloaded GE
+GE Price=370.08 POC=285.41 VAH=347.95 VAL=268.58
+[58/186] Scanning GILD
+Downloaded GILD
+GILD Price=133.21 POC=129.39 VAH=135.39 VAL=126.17
+[59/186] Scanning GIS
+Downloaded GIS
+GIS Price=36.89 POC=33.05 VAH=35.97 VAL=32.38
+[60/186] Scanning GLD
+Downloaded GLD
+GLD Price=398.47 POC=371.00 VAH=421.38 VAL=363.32
+[61/186] Scanning GOOGL
+Downloaded GOOGL
+GOOGL Price=354.30 POC=357.10 VAH=383.39 VAL=329.50
+[62/186] Scanning GS
+Downloaded GS
+GS Price=1039.61 POC=924.61 VAH=1060.15 VAL=882.91
+[63/186] Scanning HACK
+Downloaded HACK
+HACK Price=115.42 POC=108.04 VAH=116.32 VAL=91.50
+[64/186] Scanning HD
+Downloaded HD
+HD Price=355.62 POC=335.12 VAH=350.22 VAL=314.27
+[65/186] Scanning HON
+Downloaded HON
+HON Price=246.21 POC=225.39 VAH=241.06 VAL=218.46
+[66/186] Scanning HYG
+Downloaded HYG
+HYG Price=79.61 POC=78.87 VAH=79.37 VAL=78.67
+[67/186] Scanning IBB
+Downloaded IBB
+IBB Price=197.71 POC=170.20 VAH=187.21 VAL=162.06
+[68/186] Scanning IBIT
+Downloaded IBIT
+IBIT Price=36.80 POC=36.13 VAH=42.17 VAL=32.84
+[69/186] Scanning IBM
+Downloaded IBM
+IBM Price=237.28 POC=224.51 VAH=264.49 VAL=204.52
+[70/186] Scanning ICE
+Downloaded ICE
+ICE Price=150.30 POC=155.21 VAH=164.83 VAL=138.27
+[71/186] Scanning IEF
+Downloaded IEF
+IEF Price=93.17 POC=93.75 VAH=94.14 VAL=93.04
+[72/186] Scanning IGV
+Downloaded IGV
+IGV Price=102.69 POC=92.68 VAH=94.73 VAL=82.11
+[73/186] Scanning INDA
+Downloaded INDA
+INDA Price=50.37 POC=49.37 VAH=50.13 VAL=47.85
+[74/186] Scanning INTC
+Downloaded INTC
+INTC Price=101.65 POC=106.08 VAH=132.28 VAL=86.94
+[75/186] Scanning INTU
+Downloaded INTU
+INTU Price=325.25 POC=313.47 VAH=329.81 VAL=255.36
+[76/186] Scanning ISRG
+Downloaded ISRG
+ISRG Price=378.81 POC=404.98 VAH=473.27 VAL=377.34
+[77/186] Scanning ITA
+Downloaded ITA
+ITA Price=250.75 POC=230.54 VAH=240.43 VAL=217.96
+[78/186] Scanning IVV
+Downloaded IVV
+IVV Price=776.73 POC=750.93 VAH=759.42 VAL=731.13
+[79/186] Scanning IWM
+Downloaded IWM
+IWM Price=301.56 POC=295.69 VAH=300.60 VAL=276.05
+[80/186] Scanning JD
+Downloaded JD
+JD Price=32.97 POC=30.30 VAH=33.13 VAL=28.35
+[81/186] Scanning JPM
+Downloaded JPM
+JPM Price=357.52 POC=308.07 VAH=332.31 VAL=282.23
+[82/186] Scanning KBE
+Downloaded KBE
+KBE Price=69.97 POC=63.09 VAH=68.24 VAL=61.19
+[83/186] Scanning KHC
+Downloaded KHC
+KHC Price=25.32 POC=22.71 VAH=24.32 VAL=21.36
+[84/186] Scanning KLAC
+Downloaded KLAC
+KLAC Price=198.11 POC=178.36 VAH=230.30 VAL=166.63
+[85/186] Scanning KMB
+Downloaded KMB
+KMB Price=109.68 POC=96.04 VAH=107.33 VAL=91.94
+[86/186] Scanning KO
+Downloaded KO
+KO Price=87.05 POC=81.15 VAH=84.35 VAL=77.27
+[87/186] Scanning KRE
+Downloaded KRE
+KRE Price=76.21 POC=68.70 VAH=74.84 VAL=66.65
+[88/186] Scanning KWEB
+Downloaded KWEB
+KWEB Price=28.66 POC=28.49 VAH=29.46 VAL=26.08
+[89/186] Scanning LIN
+Downloaded LIN
+LIN Price=489.98 POC=510.79 VAH=518.92 VAL=492.09
+[90/186] Scanning LLY
+Downloaded LLY
+LLY Price=1185.71 POC=1137.34 VAH=1245.45 VAL=969.17
+[91/186] Scanning LOW
+Downloaded LOW
+LOW Price=223.35 POC=219.71 VAH=224.65 VAL=202.69
+[92/186] Scanning LQD
+Downloaded LQD
+LQD Price=106.55 POC=107.25 VAH=108.32 VAL=106.58
+[93/186] Scanning LRCX
+Downloaded LRCX
+LRCX Price=311.35 POC=318.33 VAH=351.32 VAL=245.28
+[94/186] Scanning MA
+Downloaded MA
+MA Price=562.95 POC=491.34 VAH=521.33 VAL=482.94
+$MMC: possibly delisted; no price data found  (period=2y) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MMC']: possibly delisted; no price data found  (period=2y) (Yahoo error = "No data found, symbol may be delisted")
+Traceback (most recent call last):
+  File "/home/opc/python_stock_scanner_project/python_stock_scanner/volume_scanner/volume_profile_scanner_v2.py", line 5590, in scan_watchlist
+    result = scan_symbol(
+  File "/home/opc/python_stock_scanner_project/python_stock_scanner/volume_scanner/volume_profile_scanner_v2.py", line 4847, in scan_symbol
+    trade_plan = create_trade_plan(
+  File "/home/opc/python_stock_scanner_project/python_stock_scanner/volume_scanner/volume_profile_scanner_v2.py", line 4000, in create_trade_plan
+    (
+ValueError: not enough values to unpack (expected 6, got 3)
+[95/186] Scanning MAR
+Downloaded MAR
+MAR Price=353.91 POC=372.99 VAH=383.85 VAL=349.48
+[96/186] Scanning MCD
+Downloaded MCD
+MCD Price=274.48 POC=272.83 VAH=284.71 VAL=265.91
+[97/186] Scanning MDT
+Downloaded MDT
+MDT Price=87.16 POC=79.84 VAH=83.92 VAL=74.61
+[98/186] Scanning MELI
+Downloaded MELI
+MELI Price=1820.69 POC=1621.00 VAH=1809.99 VAL=1535.50
+[99/186] Scanning META
+Downloaded META
+META Price=592.10 POC=607.68 VAH=634.31 VAL=559.43
+[100/186] Scanning MMC
+Downloaded MMC
+[101/186] Scanning MO
+Downloaded MO
+MO Price=68.35 POC=72.05 VAH=73.62 VAL=67.32
+[102/186] Scanning MPC
+Downloaded MPC
+MPC Price=298.20 POC=250.82 VAH=270.72 VAL=220.38
+[103/186] Scanning MRK
+Downloaded MRK
+MRK Price=128.58 POC=119.41 VAH=124.72 VAL=109.92
+[104/186] Scanning MS
+Downloaded MS
+MS Price=216.33 POC=189.34 VAH=218.56 VAL=184.23
+[105/186] Scanning MSFT
+Downloaded MSFT
+MSFT Price=499.99 POC=414.71 VAH=427.19 VAL=369.48
+[106/186] Scanning MU
+Downloaded MU
+MU Price=877.57 POC=896.33 VAH=1188.77 VAL=698.22
+[107/186] Scanning NEM
+Downloaded NEM
+NEM Price=112.98 POC=94.02 VAH=110.18 VAL=88.75
+[108/186] Scanning NET
+Downloaded NET
+NET Price=300.27 POC=207.43 VAH=260.46 VAL=181.72
+[109/186] Scanning NFLX
+Downloaded NFLX
+NFLX Price=74.14 POC=73.42 VAH=88.33 VAL=65.08
+[110/186] Scanning NKE
+Downloaded NKE
+NKE Price=41.70 POC=43.16 VAH=44.55 VAL=41.14
+[111/186] Scanning NOW
+Downloaded NOW
+NOW Price=124.88 POC=103.26 VAH=107.90 VAL=87.04
+[112/186] Scanning NSC
+Downloaded NSC
+NSC Price=334.36 POC=312.08 VAH=325.30 VAL=290.30
+[113/186] Scanning NVDA
+Downloaded NVDA
+NVDA Price=223.96 POC=199.43 VAH=217.50 VAL=193.18
+[114/186] Scanning ORCL
+Downloaded ORCL
+ORCL Price=147.02 POC=142.83 VAH=179.24 VAL=114.50
+[115/186] Scanning OXY
+Downloaded OXY
+OXY Price=55.91 POC=56.10 VAH=59.78 VAL=53.19
+[116/186] Scanning PANW
+Downloaded PANW
+PANW Price=363.86 POC=160.31 VAH=297.99 VAL=151.28
+[117/186] Scanning PAVE
+Downloaded PAVE
+PAVE Price=58.69 POC=56.44 VAH=58.17 VAL=54.72
+[118/186] Scanning PDD
+Downloaded PDD
+PDD Price=91.76 POC=84.64 VAH=96.62 VAL=73.03
+[119/186] Scanning PEP
+Downloaded PEP
+PEP Price=139.02 POC=142.35 VAH=147.77 VAL=134.47
+[120/186] Scanning PFE
+Downloaded PFE
+PFE Price=26.76 POC=25.37 VAH=26.42 VAL=24.41
+[121/186] Scanning PG
+Downloaded PG
+PG Price=145.79 POC=147.18 VAH=149.72 VAL=141.79
+[122/186] Scanning PH
+Downloaded PH
+PH Price=1073.87 POC=963.17 VAH=1003.06 VAL=877.69
+[123/186] Scanning PLTR
+Downloaded PLTR
+PLTR Price=172.01 POC=134.11 VAH=147.98 VAL=124.86
+[124/186] Scanning PM
+Downloaded PM
+PM Price=189.57 POC=180.22 VAH=195.14 VAL=167.60
+[125/186] Scanning PSX
+Downloaded PSX
+PSX Price=203.91 POC=174.10 VAH=185.55 VAL=157.56
+[126/186] Scanning PYPL
+Downloaded PYPL
+PYPL Price=59.07 POC=44.36 VAH=50.10 VAL=40.40
+[127/186] Scanning QCOM
+Downloaded QCOM
+QCOM Price=167.86 POC=199.87 VAH=236.98 VAL=162.77
+[128/186] Scanning QQQ
+Downloaded QQQ
+QQQ Price=723.03 POC=709.14 VAH=744.14 VAL=675.98
+[129/186] Scanning RACE
+Downloaded RACE
+RACE Price=412.26 POC=350.06 VAH=368.07 VAL=322.56
+[130/186] Scanning REET
+Downloaded REET
+REET Price=28.23 POC=27.28 VAH=28.28 VAL=26.54
+[131/186] Scanning REGN
+Downloaded REGN
+REGN Price=784.36 POC=609.02 VAH=708.20 VAL=593.46
+[132/186] Scanning RIO
+Downloaded RIO
+RIO Price=101.10 POC=99.65 VAH=101.72 VAL=88.53
+[133/186] Scanning ROK
+Downloaded ROK
+ROK Price=441.04 POC=457.23 VAH=483.98 VAL=437.91
+[134/186] Scanning SAP
+Downloaded SAP
+SAP Price=206.16 POC=168.12 VAH=180.00 VAL=155.61
+[135/186] Scanning SBUX
+Downloaded SBUX
+SBUX Price=105.58 POC=104.11 VAH=107.89 VAL=99.43
+[136/186] Scanning SCHW
+Downloaded SCHW
+SCHW Price=107.60 POC=91.49 VAH=95.25 VAL=85.47
+[137/186] Scanning SHOP
+Downloaded SHOP
+SHOP Price=151.57 POC=107.77 VAH=126.34 VAL=104.78
+[138/186] Scanning SHW
+Downloaded SHW
+SHW Price=369.73 POC=319.49 VAH=337.59 VAL=298.91
+[139/186] Scanning SHY
+Downloaded SHY
+SHY Price=81.92 POC=81.48 VAH=81.67 VAL=81.36
+[140/186] Scanning SLB
+Downloaded SLB
+SLB Price=50.53 POC=47.24 VAH=54.75 VAL=45.84
+[141/186] Scanning SLV
+Downloaded SLV
+SLV Price=57.50 POC=68.36 VAH=77.42 VAL=57.11
+[142/186] Scanning SMH
+Downloaded SMH
+SMH Price=582.70 POC=565.52 VAH=638.42 VAL=532.11
+[143/186] Scanning SNOW
+Downloaded SNOW
+SNOW Price=330.49 POC=150.27 VAH=246.16 VAL=118.30
+
+ERROR SCANNING SNOW
+[144/186] Scanning SONY
+Downloaded SONY
+SONY Price=23.46 POC=20.76 VAH=22.12 VAL=19.46
+[145/186] Scanning SOXX
+Downloaded SOXX
+SOXX Price=543.27 POC=529.70 VAH=611.59 VAL=485.34
+[146/186] Scanning SPGI
+Downloaded SPGI
+SPGI Price=408.19 POC=397.09 VAH=418.73 VAL=384.46
+[147/186] Scanning SPY
+Downloaded SPY
+SPY Price=773.26 POC=747.34 VAH=757.18 VAL=712.22
+[148/186] Scanning SYK
+Downloaded SYK
+SYK Price=339.03 POC=309.87 VAH=333.71 VAL=299.03
+[149/186] Scanning T
+Downloaded T
+T Price=23.79 POC=21.97 VAH=25.36 VAL=21.19
+[150/186] Scanning TGT
+Downloaded TGT
+TGT Price=149.70 POC=126.38 VAH=132.56 VAL=117.45
+[151/186] Scanning TJX
+Downloaded TJX
+TJX Price=161.36 POC=159.78 VAH=161.24 VAL=150.77
+[152/186] Scanning TLT
+Downloaded TLT
+TLT Price=82.76 POC=85.06 VAH=85.84 VAL=82.95
+[153/186] Scanning TMO
+Downloaded TMO
+TMO Price=594.00 POC=469.91 VAH=519.33 VAL=442.81
+[154/186] Scanning TMUS
+Downloaded TMUS
+TMUS Price=177.19 POC=188.60 VAH=194.82 VAL=178.09
+[155/186] Scanning TSLA
+Downloaded TSLA
+TSLA Price=328.58 POC=392.55 VAH=430.00 VAL=364.47
+[156/186] Scanning TT
+Downloaded TT
+TT Price=482.31 POC=482.48 VAH=485.53 VAL=454.01
+[157/186] Scanning TXN
+Downloaded TXN
+TXN Price=286.08 POC=279.85 VAH=310.46 VAL=272.56
+[158/186] Scanning UBER
+Downloaded UBER
+UBER Price=75.02 POC=71.73 VAH=75.28 VAL=69.88
+[159/186] Scanning UL
+Downloaded UL
+UL Price=62.96 POC=57.07 VAH=60.04 VAL=53.97
+[160/186] Scanning UNG
+Downloaded UNG
+UNG Price=9.74 POC=10.49 VAH=11.61 VAL=10.22
+[161/186] Scanning UNH
+Downloaded UNH
+UNH Price=407.08 POC=405.48 VAH=435.55 VAL=359.36
+[162/186] Scanning UPS
+Downloaded UPS
+UPS Price=104.50 POC=105.16 VAH=111.05 VAL=98.04
+[163/186] Scanning USO
+Downloaded USO
+USO Price=117.98 POC=124.12 VAH=140.65 VAL=119.47
+[164/186] Scanning V
+Downloaded V
+V Price=362.50 POC=331.21 VAH=345.73 VAL=299.74
+[165/186] Scanning VGT
+Downloaded VGT
+VGT Price=121.45 POC=114.68 VAH=122.95 VAL=108.47
+[166/186] Scanning VNQ
+Downloaded VNQ
+VNQ Price=98.43 POC=97.33 VAH=98.52 VAL=93.60
+[167/186] Scanning VOO
+Downloaded VOO
+VOO Price=710.71 POC=686.99 VAH=696.05 VAL=666.30
+[168/186] Scanning VRTX
+Downloaded VRTX
+VRTX Price=496.07 POC=436.55 VAH=481.47 VAL=420.77
+[169/186] Scanning VTI
+Downloaded VTI
+VTI Price=381.78 POC=370.10 VAH=373.57 VAL=351.35
+[170/186] Scanning VZ
+Downloaded VZ
+VZ Price=47.06 POC=46.51 VAH=47.67 VAL=44.10
+[171/186] Scanning WM
+Downloaded WM
+WM Price=227.68 POC=224.39 VAH=229.70 VAL=213.77
+[172/186] Scanning WMT
+Downloaded WMT
+WMT Price=111.85 POC=117.85 VAH=123.81 VAL=107.92
+[173/186] Scanning XBI
+Downloaded XBI
+XBI Price=157.37 POC=132.96 VAH=149.77 VAL=122.62
+[174/186] Scanning XLB
+Downloaded XLB
+XLB Price=52.86 POC=51.44 VAH=52.01 VAL=50.29
+[175/186] Scanning XLC
+Downloaded XLC
+XLC Price=111.25 POC=111.39 VAH=114.36 VAL=105.17
+[176/186] Scanning XLE
+Downloaded XLE
+XLE Price=57.50 POC=58.48 VAH=59.26 VAL=54.86
+[177/186] Scanning XLF
+Downloaded XLF
+XLF Price=57.60 POC=51.26 VAH=55.59 VAL=50.25
+[178/186] Scanning XLI
+Downloaded XLI
+XLI Price=185.18 POC=172.32 VAH=180.86 VAL=168.35
+[179/186] Scanning XLK
+Downloaded XLK
+XLK Price=187.97 POC=185.26 VAH=195.71 VAL=169.93
+[180/186] Scanning XLP
+Downloaded XLP
+XLP Price=85.12 POC=84.61 VAH=85.32 VAL=81.86
+[181/186] Scanning XLRE
+Downloaded XLRE
+XLRE Price=44.98 POC=44.13 VAH=45.23 VAL=43.23
+[182/186] Scanning XLU
+Downloaded XLU
+XLU Price=43.61 POC=45.79 VAH=46.16 VAL=44.18
+[183/186] Scanning XLV
+Downloaded XLV
+XLV Price=165.68 POC=145.42 VAH=159.02 VAL=141.35
+[184/186] Scanning XLY
+Downloaded XLY
+XLY Price=119.86 POC=117.08 VAH=119.59 VAL=114.09
+[185/186] Scanning XOM
+Downloaded XOM
+XOM Price=153.04 POC=153.31 VAH=158.67 VAL=141.07
+[186/186] Scanning ZS
+Downloaded ZS
+ZS Price=168.68 POC=125.35 VAH=147.57 VAL=120.76
+
+==================================================
+
+Ticker: NET
+
+Price: 300.27
+
+Score: 78.72
+
+Classification: A
+
+BreakoutScore: 20
+
+DistanceToPOC: 44.76%
+
+BreakoutRVOL: 2.48
+
+ResistanceScore: 100
+
+AcceptanceScore: 54.84
+
+Signal: BUY
+
+Setup: NONE
+
+Entry: 300.27
+
+Stop: 276.74
+
+Target1: 301.96
+
+Target2: 315.91
+
+RR: 0.07
+
+Shares: 42
+
+Distance50EMA: 16.23%
+
+Distance200EMA: 35.73%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: ABNB
+
+Price: 178.07
+
+Score: 77.6
+
+Classification: A
+
+BreakoutScore: 0
+
+DistanceToPOC: 27.43%
+
+BreakoutRVOL: 3.69
+
+ResistanceScore: 100
+
+AcceptanceScore: 60
+
+Signal: BUY
+
+Setup: NONE
+
+Entry: 178.07
+
+Stop: 168.98
+
+Target1: 190.12
+
+Target2: 202.24
+
+RR: 1.33
+
+Shares: 110
+
+Distance50EMA: 22.47%
+
+Distance200EMA: 30.69%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: ARKG
+
+Price: 43.04
+
+Score: 70.51
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 43.9%
+
+BreakoutRVOL: 0.91
+
+ResistanceScore: 67.95
+
+AcceptanceScore: 39.06
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 43.04
+
+Stop: 40.77
+
+Target1: 44.47
+
+Target2: 46.6
+
+RR: 0.63
+
+Shares: 440
+
+Distance50EMA: 13.37%
+
+Distance200EMA: 32.44%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: TGT
+
+Price: 149.7
+
+Score: 68.35
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 18.45%
+
+BreakoutRVOL: 0.82
+
+ResistanceScore: 100
+
+AcceptanceScore: 48.17
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 149.7
+
+Stop: 143.89
+
+Target1: 150.6
+
+Target2: 156.1
+
+RR: 0.15
+
+Shares: 172
+
+Distance50EMA: 9.82%
+
+Distance200EMA: 24.41%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: PYPL
+
+Price: 59.07
+
+Score: 67.39
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 33.16%
+
+BreakoutRVOL: 0.45
+
+ResistanceScore: 93.27
+
+AcceptanceScore: 34.45
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 59.07
+
+Stop: 56.87
+
+Target1: 59.47
+
+Target2: 60.7
+
+RR: 0.18
+
+Shares: 454
+
+Distance50EMA: 15.28%
+
+Distance200EMA: 12.65%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: BKNG
+
+Price: 214.42
+
+Score: 66.88
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 27.97%
+
+BreakoutRVOL: 1.12
+
+ResistanceScore: 100
+
+AcceptanceScore: 41.17
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 214.42
+
+Stop: 202.18
+
+Target1: 218.43
+
+Target2: 229.86
+
+RR: 0.33
+
+Shares: 81
+
+Distance50EMA: 17.23%
+
+Distance200EMA: 16.48%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: SHOP
+
+Price: 151.57
+
+Score: 66.88
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 40.64%
+
+BreakoutRVOL: 1.16
+
+ResistanceScore: 100
+
+AcceptanceScore: 41.64
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 151.57
+
+Stop: 138.91
+
+Target1: 156.85
+
+Target2: 169.69
+
+RR: 0.42
+
+Shares: 78
+
+Distance50EMA: 24.23%
+
+Distance200EMA: 21.29%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: TMO
+
+Price: 594.0
+
+Score: 66.17
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 26.41%
+
+BreakoutRVOL: 0.96
+
+ResistanceScore: 100
+
+AcceptanceScore: 39.62
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 594.0
+
+Stop: 563.76
+
+Target1: 596.88
+
+Target2: 613.87
+
+RR: 0.1
+
+Shares: 33
+
+Distance50EMA: 12.13%
+
+Distance200EMA: 15.51%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: CRWD
+
+Price: 214.42
+
+Score: 66.13
+
+Classification: B
+
+BreakoutScore: 0
+
+DistanceToPOC: 27.59%
+
+BreakoutRVOL: 0.72
+
+ResistanceScore: 85.84
+
+AcceptanceScore: 37.16
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 214.42
+
+Stop: 200.99
+
+Target1: 217.5
+
+Target2: 229.29
+
+RR: 0.23
+
+Shares: 74
+
+Distance50EMA: 17.6%
+
+Distance200EMA: 48.81%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: CIBR
+
+Price: 97.85
+
+Score: 65.51
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 16.28%
+
+BreakoutRVOL: 0.85
+
+ResistanceScore: 100
+
+AcceptanceScore: 48.45
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 97.85
+
+Stop: 94.19
+
+Target1: 98.44
+
+Target2: 101.6
+
+RR: 0.16
+
+Shares: 273
+
+Distance50EMA: 10.59%
+
+Distance200EMA: 25.46%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: SCHW
+
+Price: 107.6
+
+Score: 65.0
+
+Classification: B
+
+BreakoutScore: 20
+
+DistanceToPOC: 17.61%
+
+BreakoutRVOL: 0.85
+
+ResistanceScore: 100
+
+AcceptanceScore: 48.5
+
+Signal: WATCH
+
+Setup: NONE
+
+Entry: 107.6
+
+Stop: 104.31
+
+Target1: 108.52
+
+Target2: 111.33
+
+RR: 0.28
+
+Shares: 303
+
+Distance50EMA: 8.27%
+
+Distance200EMA: 13.46%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: ZS
+
+Price: 168.68
+
+Score: 64.12
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 34.57%
+
+BreakoutRVOL: 0.96
+
+ResistanceScore: 0
+
+AcceptanceScore: 39.56
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 168.68
+
+Stop: 157.89
+
+Target1: 175.69
+
+Target2: 185.68
+
+RR: 0.65
+
+Shares: 92
+
+Distance50EMA: 14.28%
+
+Distance200EMA: -4.02%
+
+Extension: EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: GE
+
+Price: 370.08
+
+Score: 63.64
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 29.67%
+
+BreakoutRVOL: 0.65
+
+ResistanceScore: 67.55
+
+AcceptanceScore: 36.47
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 370.08
+
+Stop: 358.19
+
+Target1: 379.61
+
+Target2: 395.0
+
+RR: 0.8
+
+Shares: 84
+
+Distance50EMA: 5.89%
+
+Distance200EMA: 17.14%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: XLV
+
+Price: 165.68
+
+Score: 63.33
+
+Classification: C
+
+BreakoutScore: 60
+
+DistanceToPOC: 13.93%
+
+BreakoutRVOL: 0.81
+
+ResistanceScore: 83.09
+
+AcceptanceScore: 48.11
+
+Signal: NEUTRAL
+
+Setup: LVN_EXPANSION
+
+Entry: 165.68
+
+Stop: 162.15
+
+Target1: 167.29
+
+Target2: 170.65
+
+RR: 0.46
+
+Shares: 283
+
+Distance50EMA: 4.54%
+
+Distance200EMA: 9.61%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: BAC
+
+Price: 63.17
+
+Score: 63.05
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 21.86%
+
+BreakoutRVOL: 0.68
+
+ResistanceScore: 100
+
+AcceptanceScore: 36.85
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 63.17
+
+Stop: 61.65
+
+Target1: 63.72
+
+Target2: 64.66
+
+RR: 0.36
+
+Shares: 657
+
+Distance50EMA: 7.22%
+
+Distance200EMA: 17.72%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: AMAT
+
+Price: 539.14
+
+Score: 62.23
+
+Classification: C
+
+BreakoutScore: 0
+
+DistanceToPOC: 39.22%
+
+BreakoutRVOL: 0.62
+
+ResistanceScore: 0
+
+AcceptanceScore: 36.16
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 539.14
+
+Stop: 495.29
+
+Target1: 544.8
+
+Target2: 582.12
+
+RR: 0.13
+
+Shares: 22
+
+Distance50EMA: 1.92%
+
+Distance200EMA: 32.02%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: HON
+
+Price: 246.21
+
+Score: 61.85
+
+Classification: C
+
+BreakoutScore: 80
+
+DistanceToPOC: 9.24%
+
+BreakoutRVOL: 0.84
+
+ResistanceScore: 77.02
+
+AcceptanceScore: 58.44
+
+Signal: NEUTRAL
+
+Setup: POC_BREAKOUT
+
+Entry: 246.21
+
+Stop: 237.0
+
+Target1: 247.02
+
+Target2: 254.94
+
+RR: 0.09
+
+Shares: 108
+
+Distance50EMA: 4.39%
+
+Distance200EMA: 7.6%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: NOW
+
+Price: 124.88
+
+Score: 61.08
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 20.94%
+
+BreakoutRVOL: 1.04
+
+ResistanceScore: 0
+
+AcceptanceScore: 40.42
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 124.88
+
+Stop: 114.08
+
+Target1: 126.67
+
+Target2: 136.63
+
+RR: 0.17
+
+Shares: 92
+
+Distance50EMA: 16.8%
+
+Distance200EMA: 2.17%
+
+Extension: VERY_EXTENDED
+
+==================================================
+
+
+==================================================
+
+Ticker: XBI
+
+Price: 157.37
+
+Score: 60.72
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 18.36%
+
+BreakoutRVOL: 1.02
+
+ResistanceScore: 49.67
+
+AcceptanceScore: 50.16
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 157.37
+
+Stop: 152.13
+
+Target1: 158.05
+
+Target2: 165.71
+
+RR: 0.13
+
+Shares: 190
+
+Distance50EMA: 6.33%
+
+Distance200EMA: 20.51%
+
+Extension: NORMAL
+
+==================================================
+
+
+==================================================
+
+Ticker: JPM
+
+Price: 357.52
+
+Score: 60.37
+
+Classification: C
+
+BreakoutScore: 20
+
+DistanceToPOC: 16.05%
+
+BreakoutRVOL: 0.56
+
+ResistanceScore: 100
+
+AcceptanceScore: 45.64
+
+Signal: NEUTRAL
+
+Setup: NONE
+
+Entry: 357.52
+
+Stop: 349.15
+
+Target1: 358.7
+
+Target2: 372.18
+
+RR: 0.14
+
+Shares: 119
+
+Distance50EMA: 6.39%
+
+Distance200EMA: 14.75%
+
+Extension: NORMAL
+
+==================================================
+
+
+TOP BREAKOUT SETUPS
+
+
+==================================================
+
+Ticker: BRK-B
+
+Classification: C
+
+Score: 55.49
+
+BreakoutRank: 73.68
+
+BreakoutScore: 80
+
+ResistanceScore: 100
+
+V2Resistance: 512.58
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.8%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 4
+
+V2Quality: 79.0
+
+V2Classification: A
+
+EntryQuality: 85
+
+EntryClassification: EXCELLENT
+
+FinalBreakoutRank: 81.4
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.87
+
+DistanceToPOC: 8.99%
+
+Distance50EMA: 4.79%
+
+Extension: NORMAL
+
+Setup: POC_BREAKOUT
+
+Signal: NEUTRAL
+
+V2Entry: 521.8
+
+V2Stop: 508.74
+
+V2FixedTarget1: 541.4
+
+V2FixedTarget2: 554.46
+
+V2FixedRR: 1.5
+
+V2NearestResistance: 536.52
+
+V2NearestResistanceRR: 1.13
+
+V2PrimaryTarget: 536.52
+
+V2PrimaryTargetRR: 1.13
+
+V2RiskPerShare: 13.06
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 521.8
+
+Stop: 510.62
+
+Target1: 527.74
+
+Target2: 536.52
+
+RR: 0.53
+
+Shares: 89
+
+==================================================
+
+
+==================================================
+
+Ticker: XLF
+
+Classification: D
+
+Score: 52.59
+
+BreakoutRank: 48.01
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 56.94
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.16%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 4
+
+V2Quality: 76.0
+
+V2Classification: A
+
+EntryQuality: 80
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 77.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.62
+
+DistanceToPOC: 12.37%
+
+Distance50EMA: 4.37%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 57.6
+
+V2Stop: 56.51
+
+V2FixedTarget1: 59.23
+
+V2FixedTarget2: 60.32
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 1.09
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 57.6
+
+Stop: 56.74
+
+Target1: 57.86
+
+Target2: 58.43
+
+RR: 0.3
+
+Shares: 1162
+
+==================================================
+
+
+==================================================
+
+Ticker: BAC
+
+Classification: C
+
+Score: 63.05
+
+BreakoutRank: 46.35
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 62.99
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 0.29%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 2
+
+V2Quality: 76.0
+
+V2Classification: A
+
+EntryQuality: 75
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 75.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.68
+
+DistanceToPOC: 21.86%
+
+Distance50EMA: 7.22%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 63.17
+
+V2Stop: 62.52
+
+V2FixedTarget1: 64.15
+
+V2FixedTarget2: 64.8
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 0.65
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 63.17
+
+Stop: 61.65
+
+Target1: 63.72
+
+Target2: 64.66
+
+RR: 0.36
+
+Shares: 657
+
+==================================================
+
+
+==================================================
+
+Ticker: JPM
+
+Classification: C
+
+Score: 60.37
+
+BreakoutRank: 47.03
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 351.24
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.79%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 5
+
+V2Quality: 76.0
+
+V2Classification: A
+
+EntryQuality: 75
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 75.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.56
+
+DistanceToPOC: 16.05%
+
+Distance50EMA: 6.39%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 357.52
+
+V2Stop: 348.61
+
+V2FixedTarget1: 370.89
+
+V2FixedTarget2: 379.81
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 8.91
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 357.52
+
+Stop: 349.15
+
+Target1: 358.7
+
+Target2: 372.18
+
+RR: 0.14
+
+Shares: 119
+
+==================================================
+
+
+==================================================
+
+Ticker: DIA
+
+Classification: D
+
+Score: 46.38
+
+BreakoutRank: 65.43
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 532.39
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.36%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 71.0
+
+V2Classification: B
+
+EntryQuality: 80
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 74.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.56
+
+DistanceToPOC: 4.06%
+
+Distance50EMA: 3.94%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: SELL WATCH
+
+V2Entry: 539.62
+
+V2Stop: 528.4
+
+V2FixedTarget1: 556.45
+
+V2FixedTarget2: 567.68
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 11.22
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 539.62
+
+Stop: 529.71
+
+Target1: 540.84
+
+Target2: 548.91
+
+RR: 0.12
+
+Shares: 100
+
+==================================================
+
+
+==================================================
+
+Ticker: MA
+
+Classification: IGNORE
+
+Score: 25.62
+
+BreakoutRank: 48.97
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 560.02
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 0.52%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 8
+
+V2Quality: 71.0
+
+V2Classification: B
+
+EntryQuality: 80
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 74.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.97
+
+DistanceToPOC: 14.57%
+
+Distance50EMA: 5.62%
+
+Extension: NORMAL
+
+Setup: NONE
+
+Signal: SELL
+
+V2Entry: 562.95
+
+V2Stop: 555.82
+
+V2FixedTarget1: 573.65
+
+V2FixedTarget2: 580.78
+
+V2FixedRR: 1.5
+
+V2NearestResistance: 566.45
+
+V2NearestResistanceRR: 0.49
+
+V2PrimaryTarget: 570.91
+
+V2PrimaryTargetRR: 1.12
+
+V2RiskPerShare: 7.13
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 562.95
+
+Stop: 548.36
+
+Target1: 563.15
+
+Target2: 575.85
+
+RR: 0.01
+
+Shares: 68
+
+==================================================
+
+
+==================================================
+
+Ticker: IVV
+
+Classification: D
+
+Score: 48.67
+
+BreakoutRank: 66.83
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 761.95
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.94%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 67.0
+
+V2Classification: B
+
+EntryQuality: 85
+
+EntryClassification: EXCELLENT
+
+FinalBreakoutRank: 74.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.88
+
+DistanceToPOC: 3.44%
+
+Distance50EMA: 3.95%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: SELL WATCH
+
+V2Entry: 776.73
+
+V2Stop: 756.24
+
+V2FixedTarget1: 807.47
+
+V2FixedTarget2: 827.97
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 20.49
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 776.73
+
+Stop: 762.86
+
+Target1: 778.41
+
+Target2: 785.68
+
+RR: 0.12
+
+Shares: 72
+
+==================================================
+
+
+==================================================
+
+Ticker: SPY
+
+Classification: D
+
+Score: 49.21
+
+BreakoutRank: 66.83
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 758.45
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.95%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 67.0
+
+V2Classification: B
+
+EntryQuality: 85
+
+EntryClassification: EXCELLENT
+
+FinalBreakoutRank: 74.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.88
+
+DistanceToPOC: 3.47%
+
+Distance50EMA: 3.95%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: SELL WATCH
+
+V2Entry: 773.26
+
+V2Stop: 752.76
+
+V2FixedTarget1: 804.01
+
+V2FixedTarget2: 824.51
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 20.5
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 773.26
+
+Stop: 759.56
+
+Target1: 774.88
+
+Target2: 782.06
+
+RR: 0.12
+
+Shares: 72
+
+==================================================
+
+
+==================================================
+
+Ticker: VOO
+
+Classification: D
+
+Score: 48.62
+
+BreakoutRank: 66.67
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 697.12
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.95%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 67.0
+
+V2Classification: B
+
+EntryQuality: 85
+
+EntryClassification: EXCELLENT
+
+FinalBreakoutRank: 74.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.84
+
+DistanceToPOC: 3.45%
+
+Distance50EMA: 3.95%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: SELL WATCH
+
+V2Entry: 710.71
+
+V2Stop: 691.89
+
+V2FixedTarget1: 738.94
+
+V2FixedTarget2: 757.76
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 18.82
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 710.71
+
+Stop: 698.12
+
+Target1: 712.22
+
+Target2: 718.84
+
+RR: 0.12
+
+Shares: 79
+
+==================================================
+
+
+==================================================
+
+Ticker: VTI
+
+Classification: D
+
+Score: 47.98
+
+BreakoutRank: 66.49
+
+BreakoutScore: 60
+
+ResistanceScore: 100
+
+V2Resistance: 373.63
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 2.18%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 4
+
+V2Quality: 67.0
+
+V2Classification: B
+
+EntryQuality: 75
+
+EntryClassification: GOOD
+
+FinalBreakoutRank: 70.2
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.78
+
+DistanceToPOC: 3.16%
+
+Distance50EMA: 3.98%
+
+Extension: NORMAL
+
+Setup: LVN_EXPANSION
+
+Signal: SELL WATCH
+
+V2Entry: 381.78
+
+V2Stop: 370.83
+
+V2FixedTarget1: 398.21
+
+V2FixedTarget2: 409.16
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 10.95
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 381.78
+
+Stop: 374.98
+
+Target1: 382.27
+
+Target2: 385.74
+
+RR: 0.07
+
+Shares: 147
+
+==================================================
+
+
+==================================================
+
+Ticker: CIBR
+
+Classification: B
+
+Score: 65.51
+
+BreakoutRank: 48.14
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 95.96
+
+V2Stage: BREAKOUT_RETEST
+
+V2Distance: 1.97%
+
+V2ClosesAbove: 2
+
+V2Retest: True
+
+V2BreakoutAge: 3
+
+V2Quality: 76.0
+
+V2Classification: A
+
+EntryQuality: 55
+
+EntryClassification: ACCEPTABLE
+
+FinalBreakoutRank: 67.6
+
+V2ValidSetup: True
+
+BreakoutRVOL: 0.85
+
+DistanceToPOC: 16.28%
+
+Distance50EMA: 10.59%
+
+Extension: EXTENDED
+
+Setup: NONE
+
+Signal: WATCH
+
+V2Entry: 97.85
+
+V2Stop: 95.24
+
+V2FixedTarget1: 101.76
+
+V2FixedTarget2: 104.37
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 2.61
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 97.85
+
+Stop: 94.19
+
+Target1: 98.44
+
+Target2: 101.6
+
+RR: 0.16
+
+Shares: 273
+
+==================================================
+
+
+==================================================
+
+Ticker: PH
+
+Classification: D
+
+Score: 50.13
+
+BreakoutRank: 50.66
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 1032.63
+
+V2Stage: CONFIRMED_BREAKOUT
+
+V2Distance: 3.99%
+
+V2ClosesAbove: 2
+
+V2Retest: False
+
+V2BreakoutAge: 1
+
+V2Quality: 67.5
+
+V2Classification: B
+
+EntryQuality: 39
+
+EntryClassification: AVOID
+
+FinalBreakoutRank: 56.1
+
+V2ValidSetup: True
+
+BreakoutRVOL: 1.24
+
+DistanceToPOC: 11.49%
+
+Distance50EMA: 11.82%
+
+Extension: EXTENDED
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 1073.87
+
+V2Stop: 1024.89
+
+V2FixedTarget1: 1147.35
+
+V2FixedTarget2: 1196.33
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 48.98
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 1073.87
+
+Stop: 1028.53
+
+Target1: 1095.21
+
+Target2: 1155.67
+
+RR: 0.47
+
+Shares: 22
+
+==================================================
+
+
+==================================================
+
+Ticker: RACE
+
+Classification: C
+
+Score: 55.07
+
+BreakoutRank: 49.33
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 398.41
+
+V2Stage: CONFIRMED_BREAKOUT
+
+V2Distance: 3.48%
+
+V2ClosesAbove: 2
+
+V2Retest: False
+
+V2BreakoutAge: 4
+
+V2Quality: 67.5
+
+V2Classification: B
+
+EntryQuality: 39
+
+EntryClassification: AVOID
+
+FinalBreakoutRank: 56.1
+
+V2ValidSetup: True
+
+BreakoutRVOL: 1.22
+
+DistanceToPOC: 17.77%
+
+Distance50EMA: 10.23%
+
+Extension: EXTENDED
+
+Setup: NONE
+
+Signal: NEUTRAL
+
+V2Entry: 412.26
+
+V2Stop: 395.42
+
+V2FixedTarget1: 437.52
+
+V2FixedTarget2: 454.36
+
+V2FixedRR: 1.5
+
+V2NearestResistance: 427.43
+
+V2NearestResistanceRR: 0.9
+
+V2PrimaryTarget: 432.13
+
+V2PrimaryTargetRR: 1.18
+
+V2RiskPerShare: 16.84
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 412.26
+
+Stop: 396.78
+
+Target1: 416.81
+
+Target2: 427.43
+
+RR: 0.29
+
+Shares: 64
+
+==================================================
+
+
+==================================================
+
+Ticker: NET
+
+Classification: A
+
+Score: 78.72
+
+BreakoutRank: 48.97
+
+BreakoutScore: 20
+
+ResistanceScore: 100
+
+V2Resistance: 291.0
+
+V2Stage: INITIAL_BREAKOUT
+
+V2Distance: 3.19%
+
+V2ClosesAbove: 1
+
+V2Retest: False
+
+V2BreakoutAge: 0
+
+V2Quality: 69.5
+
+V2Classification: B
+
+EntryQuality: 35
+
+EntryClassification: AVOID
+
+FinalBreakoutRank: 55.7
+
+V2ValidSetup: True
+
+BreakoutRVOL: 2.48
+
+DistanceToPOC: 44.76%
+
+Distance50EMA: 16.23%
+
+Extension: VERY_EXTENDED
+
+Setup: NONE
+
+Signal: BUY
+
+V2Entry: 300.27
+
+V2Stop: 288.82
+
+V2FixedTarget1: 317.45
+
+V2FixedTarget2: 328.9
+
+V2FixedRR: 1.5
+
+V2NearestResistance: None
+
+V2NearestResistanceRR: None
+
+V2PrimaryTarget: None
+
+V2PrimaryTargetRR: None
+
+V2RiskPerShare: 11.45
+
+--- OLD TRADE PLAN BELOW ---
+
+Entry: 300.27
+
+Stop: 276.74
+
+Target1: 301.96
+
+Target2: 315.91
+
+RR: 0.07
+
+Shares: 42
+
+==================================================
+
+Saved scanner_results.csv
+Email sent.
